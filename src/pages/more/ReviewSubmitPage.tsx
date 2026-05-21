@@ -8,7 +8,7 @@ export default function ReviewSubmitPage() {
   const [feedback, setFeedback] = useState("");
 
   return (
-    <div className="flex flex-col min-h-screen bg-white">
+    <div className="flex flex-col h-screen bg-white">
       <TopBar title="만족도 평가" showBackButton />
 
       <div className="flex-1 flex flex-col items-center px-[16px] py-[36px] gap-[24px] overflow-y-auto">
@@ -55,12 +55,15 @@ export default function ReviewSubmitPage() {
             className="w-full min-h-[120px] bg-[#EDEEF0] rounded-[8px] px-[20px] py-[14px] text-body-2 text-[#4A5568] resize-none outline-none"
           />
         </div>
-      </div>
 
-      <div className="px-[16px] pb-[12px] shrink-0">
         <button
           onClick={() => navigate("/more/review-done")}
-          className="w-full h-[56px] bg-[#1E53FF] rounded-[15px] flex items-center justify-center"
+          className="
+            w-full h-[56px]
+            rounded-[15px]
+            bg-[#1E53FF]
+            flex items-center justify-center shrink-0
+          "
         >
           <span className="text-heading-3 text-white">제출하기</span>
         </button>
