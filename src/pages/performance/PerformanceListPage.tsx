@@ -1,11 +1,12 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useLocation, useNavigate, Link } from "react-router-dom";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
-import { ALL_PERFORMANCES } from "../../mocks/dummyPerformances";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
+import { getPerformances } from "../../apis/performance"; 
+import { Performance } from "../../apis/types/performance";
 
 const DAY_TABS = [
   { id: "songdo", label: "5/27 송도" },
@@ -32,6 +33,27 @@ function PerformanceListPage() {
   const activeDay = new URLSearchParams(location.search).get("day") || "songdo";
   const [activeLocation, setActiveLocation] = useState("all");
 
+  const [performances, setPerformances] = useState<Performance[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchPerformances = async () => {
+      try {
+        const result = await getPerformances();
+
+        if (result) {
+          setPerformances(result);
+        }
+      } catch (error) {
+        console.error("공연 목록을 불러오지 못했습니다.", error);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    fetchPerformances();
+  }, []);
+
   const isSinchon = activeDay === "sinchon1" || activeDay === "sinchon2";
   const currentMap = isSinchon
     ? MAP_IMAGES[activeLocation]
@@ -42,7 +64,13 @@ function PerformanceListPage() {
     setActiveLocation("all"); // 날짜 바뀌면 장소 탭 초기화
   };
 
-  const livePerformance = ALL_PERFORMANCES.find((perf) => perf.isLive);
+  const livePerformance = performances.find(
+    (perf) => perf.performancseStatus === "ONGOING"
+  );
+
+  if (isLoading) {
+    return <div className="flex h-screen items-center justify-center">로딩 중...</div>;
+  }
 
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -68,11 +96,11 @@ function PerformanceListPage() {
                 className="block active:opacity-70 transition-opacity"
               >
                 <PerformanceCard
-                  title={livePerformance.title}
-                  time={livePerformance.time}
-                  location={livePerformance.location}
-                  tags={livePerformance.tags}
-                  isLive={livePerformance.isLive}
+                  title={livePerformance.performanceName}
+                  time={`${livePerformance.startTime} ~ ${livePerformance.endTime}`}
+                  location={livePerformance.locationName}
+                  tags={[livePerformance.hashtag1, livePerformance.hashtag2, livePerformance.hashtag3].filter(Boolean) as string[]} // null 값 제거
+                  isLive={true}
                 />
               </Link>
             </div>
@@ -114,33 +142,35 @@ function PerformanceListPage() {
 
         {/* 공연 리스트 섹션 */}
         <section className="flex flex-col pt-4">
-          {ALL_PERFORMANCES.map((perf) => (
+          {performances.map((perf) => (
+            const isLive = perf.performanceStatus === "ONGOING";
+
             <div
               key={perf.id}
               className={`flex w-full flex-col py-4 border-l-[4px] ${
-                perf.isLive
+                isLive
                   ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]"
                   : "border-[#868D9A] bg-white"
               }`}
 
               style={{
-                borderImage: perf.isLive 
+                borderImage: isLive
                   ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' 
                   : 'none',
               }}
             >
               <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                <p className="text-[#4A5568] text-caption">{perf.time}</p>
+                <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
                 <Link
                   to={`/performance/${perf.id}`}
                   className="block active:opacity-70 transition-opacity"
                 >
                   <PerformanceCard
-                    title={perf.title}
-                    time={perf.time}
-                    location={perf.location}
-                    tags={perf.tags}
-                    isLive={perf.isLive}
+                    title={perf.performanceName}
+                    time={`${perf.startTime} ~ ${perf.endTime}`}
+                    location={perf.locationName}
+                    tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
+                    isLive={isLive}
                   />
                 </Link>
               </div>
