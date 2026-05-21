@@ -26,7 +26,7 @@ export default function BarrierFree() {
   ];
 
   return (
-    <div className="w-full h-screen bg-white flex flex-col relative">
+    <div className="w-full h-screen bg-white flex flex-col">
       {/* TopBar */}
       <TopBar title="배리어프리 안내" showBackButton={true} />
 
