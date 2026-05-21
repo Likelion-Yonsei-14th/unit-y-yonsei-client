@@ -27,3 +27,34 @@ export type BoothListResponse = {
     message: string;
   } | null;
 };
+
+
+export type BoothDetailResponse = BoothResponse & {
+  representativeMenus: string[];
+  thumbnailUrl: string;
+  mapLocation: {
+    id: number;
+    locationName: string;
+    sector: string;
+    mapX: number;
+    mapY: number;
+    width: number;
+    height: number;
+    locationType: string;
+    displayOrder: number;
+    displayStatus: string;
+    createdAt: string;
+    updatedAt: string;
+  };
+  isFoodTruck: boolean;
+  notice: string;
+};
+
+export type BoothDetailApiResponse = {
+  success: boolean;
+  data: BoothDetailResponse;
+  error: {
+    code: string;
+    message: string;
+  } | null;
+};
