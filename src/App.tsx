@@ -15,6 +15,8 @@ import ReservationFormPage from "./pages/booth/reservation/ReservationFormPage";
 import ReservationCompletePage from "./pages/booth/reservation/ReservationCompletePage";
 import ReservationCheckPage from "./pages/booth/reservation/ReservationCheckPage";
 import MyReservationPage from "./pages/booth/reservation/MyReservationPage";
+import PerformanceDetailPage from "./pages/performance/PerformanceDetailPage";
+import PerformanceListPage from "./pages/performance/PerformanceListPage";
 
 
 
@@ -28,6 +30,11 @@ function App() {
             <Route path="/home" element={<Home />} />
             <Route path="/booth" element={<BoothList />} />
             <Route path="/reservation" element={<AvailableBoothListPage />} />
+            <Route path="/performance" element={<PerformanceListPage />} />
+            <Route
+              path="/performance/:id"
+              element={<PerformanceDetailPage />}
+            />
             <Route path="/booths/:id" element={<BoothDetailPage />} />
             <Route path="/more/lost-found" element={<LostFound />} />
             <Route path="/more/barrier-free" element={<BarrierFree />} />
