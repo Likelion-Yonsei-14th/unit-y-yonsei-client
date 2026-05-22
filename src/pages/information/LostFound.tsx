@@ -1,5 +1,4 @@
 ﻿import { useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import BottomNav from "../../components/common/BottomNav";
 import SearchBar from "../../components/common/SearchBar";
 import TopBar from "../../components/common/TopBar";
@@ -66,10 +65,10 @@ function LostFoundCard({ item }: { item: LostItem }) {
         </div>
         {/* ------------------------- */}
 
-        <div className="flex flex-1 flex-col gap-[8px] h-full items-start justify-center p-[12px] min-w-0">
+        <div className="flex flex-1 flex-col gap-[8px] h-full items-start justify-center p-[12px]">
           
           {/* 수정된 부분: 제목과 배지를 한 줄로, 위치를 그 아래로 배치 */}
-          <div className="flex flex-col justify-center w-full min-w-0 h-[46px]">
+          <div className="flex flex-col justify-center w-full h-[46px]">
             <div className="flex items-center justify-between w-full gap-2">
               <p className="text-body-1 text-[#0D0F12] truncate">
                 {item.title}
@@ -95,7 +94,6 @@ function LostFoundCard({ item }: { item: LostItem }) {
 }
 
 export default function LostFound() {
-  const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
 
   const filteredItems = useMemo(

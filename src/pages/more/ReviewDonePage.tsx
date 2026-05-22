@@ -3,7 +3,7 @@ import BottomNav from "../../components/common/BottomNav";
 
 export default function ReviewDonePage() {
   return (
-    <div className="flex flex-col min-h-screen bg-white">
+    <div className="flex flex-col h-screen bg-white">
       <TopBar title="리뷰 완료" showBackButton />
 
       <div className="flex-1 flex flex-col items-center px-[16px] py-[36px] gap-[24px] overflow-y-auto">
