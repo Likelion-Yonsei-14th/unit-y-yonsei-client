@@ -105,7 +105,7 @@ function BoothCard({
         {showArrow && (
           <div className="mt-11 mr-4">
             <img
-              src="booth/chevron-right-gray.svg"
+              src="/booth/chevron-right-gray.svg"
               alt=""
               className="w-1 h-2"
             />
