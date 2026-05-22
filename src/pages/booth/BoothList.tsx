@@ -44,15 +44,15 @@ function BoothList() {
   const [booths, setBooths] = useState<BoothResponse[]>([]);
   const [activeTab, setActiveTab] = useState<string | null>(null);
 
-  const mapType =
-  !activeTab || activeTab === "2"
-    ? undefined
-    : activeLocation === "백양로"
-      ? "baekyang"
-      : activeLocation === "한글탑"
-        ? "hangul"
-        : undefined;
-        
+  const mapImage =
+    !activeTab || activeTab === "2"
+      ? undefined
+      : activeLocation === "백양로"
+        ? "/map/map-b.svg"
+        : activeLocation === "한글탑"
+          ? "/map/map-h.svg"
+          : undefined;
+
   useEffect(() => {
   const fetchFestivalDay = async () => {
     try {
@@ -164,7 +164,10 @@ function BoothList() {
 
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
 
-          <MapAccordion mapType={mapType} />
+          <MapAccordion
+            title="부스 안내 지도"
+            imageSrc={mapImage}
+          />
         </div>
 
         <div className="px-5 pt-3 pb-3 flex gap-2">
