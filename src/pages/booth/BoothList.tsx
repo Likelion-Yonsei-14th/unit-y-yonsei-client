@@ -7,7 +7,7 @@ import BoothCard from "../../components/booth/BoothCard";
 import BottomNav from "../../components/common/BottomNav";
 import { useNavigate } from "react-router-dom";
 import MapAccordion from "../../components/common/MapAccordion";
-import { getBooths } from "../../apis/booth";
+import { getBooths, searchBooths } from "../../apis/booth";
 import type { BoothResponse } from "../../apis/types/booth";
 
 
@@ -62,6 +62,23 @@ function BoothList() {
             : activeLocation === "all"
               ? undefined
               : activeLocation;
+
+        if (searchQuery.trim()) {
+        const data = await searchBooths(searchQuery.trim());
+
+        const filteredData = data
+        .filter((booth) => booth.date === Number(activeTab))
+        .filter((booth) =>
+          sector ? booth.sector === sector : true
+        )
+        .filter((booth) =>
+          activeFilter === "all"
+            ? true
+            : booth.isFoodTruck === (activeFilter === "foodtruck")
+        );
+        setBooths(filteredData);
+        return;
+      }
               
         const data = await getBooths({
           date: Number(activeTab),
@@ -79,13 +96,10 @@ function BoothList() {
     };
 
     fetchBooths();
-  }, [activeTab, activeLocation, activeFilter]);
+  }, [activeTab, activeLocation, activeFilter, searchQuery]);
 
   const locationChips = LOCATION_CHIPS[activeTab] ?? [];
 
-  const filteredBooths = booths.filter((booth) =>
-    booth.name.toLowerCase().includes(searchQuery.toLowerCase())
-  );
 
   return (
     <div className="flex flex-col h-screen bg-white">
@@ -124,7 +138,7 @@ function BoothList() {
         </div>
 
         <div className="px-5 pb-6">
-          {filteredBooths.length === 0 ? (
+          {booths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">
               <img
                 src="/character/no-result-character.svg"
@@ -142,7 +156,7 @@ function BoothList() {
             </div>
           ) : (
             <div className="flex flex-col gap-2">
-              {filteredBooths.map((booth) => (
+              {booths.map((booth) => (
                 <BoothCard
                   key={booth.id}
                   title={booth.name}
@@ -154,10 +168,16 @@ function BoothList() {
                   department={booth.organization}
                   boothNumber={`${booth.location}`}
                   tags={booth.representativeMenus}
-                  location={booth.mapLocation.locationName}
+                  location={booth.sector}
                   imageUrl={booth.thumbnailUrl}
                   showArrow
-                  onClick={() => navigate(`/booths/${booth.id}`)}
+                  onClick={() =>
+                    navigate(`/booths/${booth.id}`, {
+                      state: {
+                        listBooth: booth,
+                      },
+                    })
+                  }
                 />
               ))}
             </div>

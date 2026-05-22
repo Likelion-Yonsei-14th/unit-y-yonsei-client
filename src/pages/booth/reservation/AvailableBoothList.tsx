@@ -7,7 +7,7 @@ import FilterChip from "../../../components/common/FilterChip";
 import { useLocation, useNavigate } from "react-router-dom";
 import TabBar from "../../../components/common/TabBar";
 import SearchBar from "../../../components/common/SearchBar";
-import { getReservableBooths } from "../../../apis/booth";
+import { getReservableBooths, searchBooths } from "../../../apis/booth";
 import type { ReservableBoothResponse } from "../../../apis/types/booth";
 
 type Booth = {
@@ -19,6 +19,8 @@ type Booth = {
   boothNumber: string;
   tags: string[];
 };
+
+type TabId = "2" | "3" | "4" | "reservation";
 
 function AvailableBoothListPage() {
   const navigate = useNavigate();
@@ -38,18 +40,32 @@ function AvailableBoothListPage() {
   const selectedFilter = selectedFilters[activeTab];
     const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
 
-useEffect(() => {
-  const fetchReservableBooths = async () => {
-    try {
-      const data = await getReservableBooths();
-      setReservableBooths(data);
-    } catch (error) {
-      console.error(error);
-    }
-  };
+  useEffect(() => {
+    const fetchReservableBooths = async () => {
+      try {
+        if (searchtext.trim()) {
+          const data = await searchBooths(searchtext.trim());
 
-  fetchReservableBooths();
-}, []);
+          const filteredData = data
+            .filter((booth) => booth.isReservable)
+            .filter((booth) => booth.date === Number(activeTab))
+            .filter((booth) =>
+              selectedFilter === "전체" ? true : booth.sector === selectedFilter
+            );
+
+          setReservableBooths(filteredData);
+          return;
+        }
+
+        const data = await getReservableBooths();
+        setReservableBooths(data);
+      } catch (error) {
+        console.error("예약 가능 부스 목록 조회 실패", error);
+      }
+    };
+
+    fetchReservableBooths();
+  }, [activeTab, selectedFilter, searchtext]);
 
 const filteredBooths = reservableBooths
   .filter((booth) =>
@@ -57,14 +73,8 @@ const filteredBooths = reservableBooths
   )
   .filter((booth) =>
     selectedFilter === "전체" ? true : booth.sector === selectedFilter
-  )
-  .filter((booth) =>
-    booth.name.toLowerCase().includes(searchtext.toLowerCase())
   );
    
-        
-  type TabId = "2" | "3" | "4" | "reservation";
-
   const tabs = [
     { id: "2", label: "5/27 송도" },
     { id: "3", label: "5/28 신촌" },
@@ -134,7 +144,25 @@ const filteredBooths = reservableBooths
       </div>
       )}
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide px-[1rem]">
+      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px]">
+         <div className="pb-6">
+          {filteredBooths.length === 0 ? (
+            <div className="flex flex-col items-center pt-10">
+              <img
+                src="/character/no-result-character.svg"
+                alt=""
+                className="w-[148px] h-[150px]"
+              />
+
+              <p className="mt-4 text-heading-2 text-[#4A5568]">
+                검색 결과가 없어요
+              </p>
+
+              <p className="mt-1 text-caption text-[#9CA3AF]">
+                다른 키워드로 검색해보세요
+              </p>
+            </div>
+          ) : (
         <div className="mb-[1.25rem] flex flex-col gap-[0.75rem]">
           {filteredBooths.map((booth) => (
             <BoothCard
@@ -155,6 +183,9 @@ const filteredBooths = reservableBooths
               }
             />
           ))}
+        </div>
+          )}
+          
 
           {activeTab === "reservation" && (
           <div className="mb-[10px] px-[1rem] text-center">

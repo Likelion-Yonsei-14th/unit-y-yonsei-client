@@ -125,3 +125,16 @@ export const updateReservation = async ({
 
   return response.data.data;
 };
+
+export const searchBooths = async (keyword: string) => {
+  const response = await axiosInstance.get<BoothListResponse>(
+    "/api/booths/search",
+    {
+      params: {
+        keyword,
+      },
+    }
+  );
+
+  return response.data.data;
+};

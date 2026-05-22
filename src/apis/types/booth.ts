@@ -102,3 +102,16 @@ type MyReservationResponse = {
     thumbnailUrl: string;
   };
 };
+
+export const searchBooths = async (keyword: string) => {
+  const response = await axiosInstance.get<BoothListResponse>(
+    "/api/booths/search",
+    {
+      params: {
+        keyword,
+      },
+    }
+  );
+
+  return response.data.data;
+};

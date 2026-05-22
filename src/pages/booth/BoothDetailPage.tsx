@@ -15,7 +15,10 @@ function BoothDetailPage() {
   const fromMyReservation = location.state?.fromMyReservation;
   const { reservation, reservationStatus, pin } = location.state ?? {};
   const listBooth = location.state?.listBooth;
-  const waitingCount = listBooth?.waitingCount ?? booth?.waitingCount;
+  const waitingCount =
+    reservation?.booth?.waitingCount ??
+    listBooth?.waitingCount ??
+    booth?.waitingCount;
 
 const handleCancelReservation = async () => {
   try {
@@ -109,7 +112,7 @@ const getButtonText = () => {
             </div>
 
             <p className="mt-[16px] text-heading-3 text-[#4A5568]">
-              {booth.organization} · {booth.mapLocation.locationName} 부스 #{booth.location}
+              {booth.organization} · {booth.sector} 부스 #{booth.location}
             </p>
 
             <p className="mt-[8px] text-body-2 text-[#4A5568]">
