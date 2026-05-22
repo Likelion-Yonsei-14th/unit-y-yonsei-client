@@ -146,3 +146,15 @@ export const getBoothMenus = async (boothId: number) => {
 
   return response.data.data;
 };
+
+export const getFestivalDay = async () => {
+  const response = await axiosInstance.get("/api/booths/festival-day");
+
+  return response.data.data;
+};
+
+export const postBoothClick = async (boothId: number) => {
+  const response = await axiosInstance.post(`/api/booths/${boothId}/clicks`);
+
+  return response.data.data;
+};
