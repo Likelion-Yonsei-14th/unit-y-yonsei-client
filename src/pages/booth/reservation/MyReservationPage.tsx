@@ -8,8 +8,6 @@ import FilterChip from "../../../components/common/FilterChip";
 import TabBar from "../../../components/common/TabBar";
 import { getMyReservations } from "../../../apis/booth";
 
-type TabId = "2" | "3" | "4" | "reservation";
-
 type ReservationStatus = "PENDING" | "CANCELED" | "CANCELLED" | "COMPLETED";
 
 type MyReservationResponse = {

@@ -78,31 +78,6 @@ export interface ReservableBoothResponse {
   notice: string;
 }
 
-type ReservationStatus = "PENDING" | "CANCELED" | "COMPLETED";
-
-type MyReservationResponse = {
-  id: number;
-  reservationNumber: number;
-  bookerName: string;
-  phoneNumber: string;
-  partySize: number;
-  status: ReservationStatus;
-  createdAt: string;
-  updatedAt: string;
-  aheadOfMe: number;
-  booth: {
-    id: number;
-    name: string;
-    organization: string;
-    date: number;
-    sector: string;
-    location: number;
-    waitingCount: number;
-    representativeMenus: string[];
-    thumbnailUrl: string;
-  };
-};
-
 export type MenuResponse = {
   id: number;
   boothId: number;
