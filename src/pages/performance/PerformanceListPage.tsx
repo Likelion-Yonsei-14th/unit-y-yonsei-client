@@ -5,8 +5,8 @@ import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
-import { getPerformances } from "../../apis/performance"; 
-import { Performance } from "../../apis/types/performance";
+import { getPerformances, getCurrentPerformance } from "../../apis/performance"; 
+import type { Performance } from "../../apis/types/performance";
 
 const DAY_TABS = [
   { id: "songdo", label: "5/27 송도" },
@@ -34,18 +34,22 @@ function PerformanceListPage() {
   const [activeLocation, setActiveLocation] = useState("all");
 
   const [performances, setPerformances] = useState<Performance[]>([]);
+  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     const fetchPerformances = async () => {
       try {
-        const result = await getPerformances();
+        const [listResult, currentResult] = await Promise.all([
+          getPerformances(),
+          getCurrentPerformance()
+        ]);
 
-        if (result) {
-          setPerformances(result);
-        }
+        if (currentResult) setLivePerformance(currentResult);
+        if (listResult) setPerformances(listResult);
+
       } catch (error) {
-        console.error("공연 목록을 불러오지 못했습니다.", error);
+        console.error("데이터를 불러오지 못했습니다.", error);
       } finally {
         setIsLoading(false);
       }
@@ -64,9 +68,19 @@ function PerformanceListPage() {
     setActiveLocation("all"); // 날짜 바뀌면 장소 탭 초기화
   };
 
-  const livePerformance = performances.find(
-    (perf) => perf.performancseStatus === "ONGOING"
-  );
+  const filteredPerformances = performances.filter((perf) => {
+    const matchDay =
+      activeDay === "songdo" ? perf.performanceCategory === 1 :
+      activeDay === "sinchon1" ? perf.performanceCategory === 2 :
+      activeDay === "sinchon2" ? perf.performanceCategory === 3 : true;
+
+      const matchLocation =
+        activeLocation === "all" ? true :
+        activeLocation === "nocheon" ? perf.locationName === "노천극장" :
+        activeLocation === "dongmun" ? perf.locationName === "동문광장" : true;
+
+    return matchDay && matchLocation;
+  });
 
   if (isLoading) {
     return <div className="flex h-screen items-center justify-center">로딩 중...</div>;
@@ -142,40 +156,43 @@ function PerformanceListPage() {
 
         {/* 공연 리스트 섹션 */}
         <section className="flex flex-col pt-4">
-          {performances.map((perf) => (
+          {filteredPerformances.map((perf) => {
             const isLive = perf.performanceStatus === "ONGOING";
 
-            <div
-              key={perf.id}
-              className={`flex w-full flex-col py-4 border-l-[4px] ${
-                isLive
-                  ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]"
-                  : "border-[#868D9A] bg-white"
-              }`}
+            return(
 
-              style={{
-                borderImage: isLive
-                  ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' 
-                  : 'none',
-              }}
-            >
-              <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
-                <Link
-                  to={`/performance/${perf.id}`}
-                  className="block active:opacity-70 transition-opacity"
-                >
-                  <PerformanceCard
-                    title={perf.performanceName}
-                    time={`${perf.startTime} ~ ${perf.endTime}`}
-                    location={perf.locationName}
-                    tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
-                    isLive={isLive}
-                  />
-                </Link>
+              <div
+                key={perf.id}
+                className={`flex w-full flex-col py-4 border-l-[4px] ${
+                  isLive
+                    ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]"
+                    : "border-[#868D9A] bg-white"
+                }`}
+
+                style={{
+                  borderImage: isLive
+                    ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' 
+                    : 'none',
+                }}
+              >
+                <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
+                  <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
+                  <Link
+                    to={`/performance/${perf.id}`}
+                    className="block active:opacity-70 transition-opacity"
+                  >
+                    <PerformanceCard
+                      title={perf.performanceName}
+                      time={`${perf.startTime} ~ ${perf.endTime}`}
+                      location={perf.locationName}
+                      tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
+                      isLive={isLive}
+                    />
+                  </Link>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </section>
       </main>
 

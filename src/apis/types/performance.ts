@@ -1,5 +1,5 @@
 // 공연 정보 1개에 대한 타입
-export type Performance {
+export type Performance = {
   id: number;
   performanceName: string;
   performanceDate: number;
@@ -21,5 +21,11 @@ export type Performance {
 export type PerformanceResponse = {
   success: boolean;
   data: Performance[]; // data 안에 Performance 배열이 들어있음
+  error: { code: string; message: string } | null;
+}
+
+export type CurrentPerformanceResponse = {
+  success: boolean;
+  data: Performance | null; 
   error: { code: string; message: string } | null;
 }
