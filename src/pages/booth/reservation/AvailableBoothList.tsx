@@ -4,10 +4,10 @@ import BoothCard from "../../../components/booth/BoothCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
 import FilterChip from "../../../components/common/FilterChip";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import TabBar from "../../../components/common/TabBar";
 import SearchBar from "../../../components/common/SearchBar";
-import { getReservableBooths, searchBooths } from "../../../apis/booth";
+import { getFestivalDay, getReservableBooths, postBoothClick, searchBooths } from "../../../apis/booth";
 import type { ReservableBoothResponse } from "../../../apis/types/booth";
 
 type TabId = "2" | "3" | "4" | "reservation";
@@ -15,10 +15,7 @@ type TabId = "2" | "3" | "4" | "reservation";
 function AvailableBoothListPage() {
   const navigate = useNavigate();
   const [searchtext, setSearchtext] = useState("");
-  const location = useLocation();
-  const [activeTab, setActiveTab] = useState<TabId>(
-  location.state?.activeTab ?? "2"
-);
+  const [activeTab, setActiveTab] = useState<TabId | null>(null);
 
   const [selectedFilters, setSelectedFilters] = useState<Record<TabId, string>>({
     "2": "전체",
@@ -27,8 +24,21 @@ function AvailableBoothListPage() {
     "reservation": "전체",
   })
 
-  const selectedFilter = selectedFilters[activeTab];
-    const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
+  useEffect(() => {
+  const fetchFestivalDay = async () => {
+    try {
+      const day = await getFestivalDay();
+      setActiveTab(String(day) as TabId);
+    } catch (error) {
+      console.error("축제 날짜 조회 실패", error);
+      setActiveTab("2");
+    }
+  };
+
+  fetchFestivalDay();
+}, []);
+
+  const selectedFilter = activeTab ? selectedFilters[activeTab] : "전체";    const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
 
   useEffect(() => {
     const fetchReservableBooths = async () => {
@@ -79,9 +89,24 @@ const filteredBooths = reservableBooths
     "reservation": ["전체", "대기중", "예약 취소", "입장 완료"],
   }
 
-  const currentFilters = filterMap[activeTab];
-  
+  const currentFilters = activeTab ? filterMap[activeTab] : [];  
+  if (!activeTab) return null;  
 
+  const handleBoothClick = async (
+  booth: ReservableBoothResponse
+) => {
+  try {
+    await postBoothClick(booth.id);
+  } catch (error) {
+    console.error("부스 클릭 로그 저장 실패", error);
+  }
+
+  navigate(`/booths/${booth.id}`, {
+    state: {
+      listBooth: booth,
+    },
+  });
+};
 
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -164,13 +189,7 @@ const filteredBooths = reservableBooths
               tags={booth.representativeMenus}
               location={booth.sector}
               showArrow
-              onClick={() =>
-                navigate(`/booths/${booth.id}`, {
-                  state: {
-                    listBooth: booth,
-                  },
-                })
-              }
+              onClick={() => handleBoothClick(booth)}
             />
           ))}
         </div>

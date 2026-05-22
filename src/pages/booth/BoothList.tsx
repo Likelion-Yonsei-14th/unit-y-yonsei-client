@@ -7,7 +7,7 @@ import BoothCard from "../../components/booth/BoothCard";
 import BottomNav from "../../components/common/BottomNav";
 import { useNavigate } from "react-router-dom";
 import MapAccordion from "../../components/common/MapAccordion";
-import { getBooths, searchBooths } from "../../apis/booth";
+import { getBooths, getFestivalDay, postBoothClick, searchBooths } from "../../apis/booth";
 import type { BoothResponse } from "../../apis/types/booth";
 
 
@@ -38,13 +38,41 @@ const LOCATION_CHIPS: Record<string, { id: string; label: string }[]> = {
 };
 
 function BoothList() {
-  const [activeTab, setActiveTab] = useState("2");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
   const [activeLocation, setActiveLocation] = useState("all");
   const [booths, setBooths] = useState<BoothResponse[]>([]);
+  const [activeTab, setActiveTab] = useState<string | null>(null);
+
+  useEffect(() => {
+  const fetchFestivalDay = async () => {
+    try {
+      const day = await getFestivalDay();
+      setActiveTab(String(day));
+    } catch (error) {
+      console.error("축제 날짜 조회 실패", error);
+      setActiveTab("2");
+    }
+  };
+
+  fetchFestivalDay();
+}, []);
 
   const navigate = useNavigate();
+
+  const handleBoothClick = async (booth: BoothResponse) => {
+  try {
+    await postBoothClick(booth.id);
+  } catch (error) {
+    console.error("부스 클릭 로그 저장 실패", error);
+  }
+
+  navigate(`/booths/${booth.id}`, {
+    state: {
+      listBooth: booth,
+    },
+  });
+};
 
   function handleTabChange(tab: string) {
     setActiveTab(tab);
@@ -54,6 +82,8 @@ function BoothList() {
 
   useEffect(() => {
     const fetchBooths = async () => {
+      if (!activeTab) return;
+
       try {
 
         const sector =
@@ -98,7 +128,9 @@ function BoothList() {
     fetchBooths();
   }, [activeTab, activeLocation, activeFilter, searchQuery]);
 
-  const locationChips = LOCATION_CHIPS[activeTab] ?? [];
+  const locationChips = activeTab ? LOCATION_CHIPS[activeTab] ?? [] : [];
+
+  if (!activeTab) return null;
 
 
   return (
@@ -171,13 +203,7 @@ function BoothList() {
                   location={booth.sector}
                   imageUrl={booth.thumbnailUrl}
                   showArrow
-                  onClick={() =>
-                    navigate(`/booths/${booth.id}`, {
-                      state: {
-                        listBooth: booth,
-                      },
-                    })
-                  }
+                  onClick={() => handleBoothClick(booth)}
                 />
               ))}
             </div>

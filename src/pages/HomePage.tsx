@@ -85,7 +85,11 @@ function Home() {
                     <BoothCard
                         key={booth.boothId}
                         title={booth.name}
-                        waiting={`대기 ${booth.waitingCount}팀`}
+                        waiting={
+                                booth.isReservable
+                                    ? `대기 ${booth.waitingCount}팀`
+                                    : undefined
+                                }
                         department={booth.organization}
                         boothNumber={`B-${booth.location}`}
                         tags={booth.representativeMenus}
