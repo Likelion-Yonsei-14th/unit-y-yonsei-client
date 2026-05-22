@@ -6,6 +6,7 @@ import WaitingStatusCard from "../../components/booth/reservation/WaitingStatusC
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
+import CancelConfirmModal from "../../components/CancelConfirmModal";
 
 function BoothDetailPage() {
   const { id } = useParams();
@@ -20,6 +21,7 @@ function BoothDetailPage() {
     listBooth?.waitingCount ??
     booth?.waitingCount;
   const [menus, setMenus] = useState<MenuResponse[]>([]);
+  const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
 
 const handleCancelReservation = async () => {
   try {
@@ -173,11 +175,18 @@ const getButtonText = () => {
           <div className="mt-[6px] flex gap-[8px]">
             <button
               type="button"
-              onClick={handleCancelReservation}
+              onClick={() => setIsCancelModalOpen(true)}
               className="h-[56px] w-[40%] rounded-[15px] bg-[#FF5A36] text-body-1 text-white"
             >
               예약 취소
             </button>
+
+            {isCancelModalOpen && (
+              <CancelConfirmModal
+                onCancel={handleCancelReservation}
+                onKeep={() => setIsCancelModalOpen(false)}
+              />
+            )}
 
             <button
               type="button"
