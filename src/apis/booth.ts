@@ -1,9 +1,10 @@
 import { axiosInstance } from "./axiosInstance";
-import type { BoothListResponse } from "./types/booth";
+import type { BoothDetailApiResponse, BoothListResponse, MenuListResponse } from "./types/booth";
 
 type GetBoothsParams = {
   date?: number;
   sector?: string;
+  isFoodTruck?: boolean;
   isFood?: boolean;
 };
 
@@ -15,13 +16,132 @@ export const getBooths = async (params: GetBoothsParams) => {
   return response.data.data;
 };
 
-import type {
-  BoothDetailApiResponse,
-} from "./types/booth";
-
 export const getBoothDetail = async (id: number) => {
   const response = await axiosInstance.get<BoothDetailApiResponse>(
     `/api/booths/${id}`
+  );
+
+  return response.data.data;
+};
+
+export const getReservableBooths = async () => {
+  const response = await axiosInstance.get("/api/booths/reservable");
+
+  return response.data.data;
+};
+
+export const getMyReservations = async ({
+  bookerName,
+  phoneNumber,
+  pin,
+}: {
+  bookerName: string;
+  phoneNumber: string;
+  pin?: string;
+}) => {
+  const response = await axiosInstance.post("/api/reservations/my", {
+    bookerName,
+    phoneNumber,
+    pin,
+  });
+
+  return response.data.data;
+};
+
+export const createReservation = async ({
+  boothId,
+  bookerName,
+  phoneNumber,
+  partySize,
+  pin,
+  privacyConsent,
+}: {
+  boothId: number;
+  bookerName: string;
+  phoneNumber: string;
+  partySize: number;
+  pin?: string;
+  privacyConsent: boolean;
+}) => {
+  const response = await axiosInstance.post(
+    `/api/reservations/booths/${boothId}`,
+    {
+      bookerName,
+      phoneNumber,
+      partySize,
+      pin,
+      privacyConsent,
+    }
+  );
+
+  return response.data.data;
+};
+
+export const cancelReservation = async ({
+  id,
+  bookerName,
+  phoneNumber,
+  pin,
+}: {
+  id: number;
+  bookerName: string;
+  phoneNumber: string;
+  pin?: string;
+}) => {
+  const response = await axiosInstance.patch(`/api/reservations/${id}/status`, {
+    bookerName,
+    phoneNumber,
+    pin,
+  });
+
+  return response.data.data;
+};
+
+export const updateReservation = async ({
+  id,
+  bookerName,
+  phoneNumber,
+  pin,
+  newBookerName,
+  newPhoneNumber,
+  newPartySize,
+}: {
+  id: number;
+  bookerName: string;
+  phoneNumber: string;
+  pin?: string;
+  newBookerName?: string;
+  newPhoneNumber?: string;
+  newPartySize?: number;
+}) => {
+  const response = await axiosInstance.patch(`/api/reservations/${id}`, {
+    bookerName,
+    phoneNumber,
+    pin,
+    newBookerName,
+    newPhoneNumber,
+    newPartySize,
+  });
+
+  return response.data.data;
+};
+
+export const searchBooths = async (keyword: string) => {
+  const response = await axiosInstance.get<BoothListResponse>(
+    "/api/booths/search",
+    {
+      params: {
+        keyword,
+      },
+    }
+  );
+
+  return response.data.data;
+};
+
+export const getBoothMenus = async (boothId: number) => {
+  const response = await axiosInstance.get<MenuListResponse>(
+    `/api/booths/${boothId}/menus`
   );
 
   return response.data.data;
