@@ -12,7 +12,7 @@ const BASE_URL = 'https://api.jellyu-yonsei.com/api';
  * 공지사항 전체 목록 조회
  */
 export const getNotices = async () => {
-  const response = await axios.get<NoticeListResponse>(`${BASE_URL}/notices`);
+  const response = await axiosInstance.get<NoticeListResponse>(`${BASE_URL}/notices`);
   return response.data;
 };
 
@@ -20,7 +20,7 @@ export const getNotices = async () => {
  * 분실물 전체 목록 조회
  */
 export const getLostItems = async () => {
-  const response = await axios.get<LostItemListResponse>(`${BASE_URL}/lost-items`);
+  const response = await axiosInstance.get<LostItemListResponse>(`${BASE_URL}/lost-items`);
   return response.data;
 };
 
@@ -34,6 +34,6 @@ export const getBarrierFreeInfos = async (facilityType?: string) => {
     ? `${BASE_URL}/barrier-free-infos?facilityType=${facilityType}`
     : `${BASE_URL}/barrier-free-infos`;
     
-  const response = await axios.get<BarrierFreeListResponse>(url);
+  const response = await axiosInstance.get<BarrierFreeListResponse>(url);
   return response.data;
 };
