@@ -14,3 +14,15 @@ export const getBooths = async (params: GetBoothsParams) => {
 
   return response.data.data;
 };
+
+import type {
+  BoothDetailApiResponse,
+} from "./types/booth";
+
+export const getBoothDetail = async (id: number) => {
+  const response = await axiosInstance.get<BoothDetailApiResponse>(
+    `/api/booths/${id}`
+  );
+
+  return response.data.data;
+};
