@@ -44,6 +44,15 @@ function BoothList() {
   const [booths, setBooths] = useState<BoothResponse[]>([]);
   const [activeTab, setActiveTab] = useState<string | null>(null);
 
+  const mapType =
+  !activeTab || activeTab === "2"
+    ? undefined
+    : activeLocation === "백양로"
+      ? "baekyang"
+      : activeLocation === "한글탑"
+        ? "hangul"
+        : undefined;
+        
   useEffect(() => {
   const fetchFestivalDay = async () => {
     try {
@@ -155,7 +164,7 @@ function BoothList() {
 
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
 
-          <MapAccordion/>
+          <MapAccordion mapType={mapType} />
         </div>
 
         <div className="px-5 pt-3 pb-3 flex gap-2">

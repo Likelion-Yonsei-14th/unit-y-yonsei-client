@@ -108,6 +108,7 @@ const filteredBooths = reservableBooths
   });
 };
 
+
   return (
     <div className="flex h-screen flex-col bg-white">
       <TopBar title="부스 예약" />

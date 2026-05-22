@@ -1,46 +1,41 @@
 import { useState } from "react";
 
+type MapType = "baekyang" | "hangul";
+
 type MapAccordionProps = {
   title?: string;
-  children?: React.ReactNode;
   defaultOpen?: boolean;
+  mapType?: MapType;
+};
+
+const MAP_IMAGE: Record<MapType, string> = {
+  baekyang: "/map/map-b.svg",
+  hangul: "/map/map-h.svg",
 };
 
 export default function MapAccordion({
   title = "부스 안내 지도",
-  children,
   defaultOpen = false,
+  mapType,
 }: MapAccordionProps) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
+  const [isFullMapOpen, setIsFullMapOpen] = useState(false);
+
+  if (!mapType) return null;
 
   return (
     <div className="flex w-full flex-col gap-[8px]">
       <button
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
-        className="
-          flex
-          h-[45px]
-          w-full
-          items-center
-          justify-between
-          self-stretch
-          rounded-[10px]
-          border
-          border-[#EDEEF0]
-          bg-white
-          px-[14px]
-          py-[12px]
-        "
+        className="flex h-[45px] w-full items-center justify-between rounded-[10px] border border-[#EDEEF0] bg-white px-[14px] py-[12px]"
       >
         <div className="flex w-full items-center">
           <img src="/map.svg" alt="Map" className="shrink-0" />
-
-          <span className="text-body-2 ml-[8px]">{title}</span>
+          <span className="ml-[8px] text-body-2">{title}</span>
         </div>
 
         <svg
-          xmlns="http://www.w3.org/2000/svg"
           width="16"
           height="16"
           viewBox="0 0 16 16"
@@ -52,17 +47,44 @@ export default function MapAccordion({
       </button>
 
       {isOpen && (
-        <div
-          className="
-      w-full
-      rounded-[14px]
-      border
-      border-[#EDEEF0]
-      bg-white
-      overflow-hidden
-    "
-        >
-          {children}
+        <div className="relative h-[180px] w-full overflow-hidden rounded-[14px] border border-[#EDEEF0] bg-white">
+          <img
+            src={MAP_IMAGE[mapType]}
+            alt={title}
+            className="h-full w-full object-cover object-center"
+          />
+
+          <button
+            type="button"
+            onClick={() => setIsFullMapOpen(true)}
+            className="absolute bottom-[12px] right-[12px]"
+          >
+            <img
+              src="/map/Expand.svg"
+              alt="전체 지도 보기"
+              className="h-[24px] w-[24px]"
+            />
+          </button>
+        </div>
+      )}
+
+      {isFullMapOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 px-[16px]">
+          <div className="relative max-h-[90vh] w-full overflow-auto rounded-[16px] bg-white p-[12px]">
+            <button
+              type="button"
+              onClick={() => setIsFullMapOpen(false)}
+            className="absolute right-[12px] top-[12px] z-10 rounded-[12px] bg-white px-[10px] py-[6px] text-body-2 shadow"
+            >
+              닫기
+            </button>
+
+            <img
+              src={MAP_IMAGE[mapType]}
+              alt={title}
+              className="h-full w-full object-cover object-center"
+            />
+          </div>
         </div>
       )}
     </div>
