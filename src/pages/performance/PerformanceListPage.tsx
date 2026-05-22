@@ -3,6 +3,7 @@ import { useLocation, useNavigate, Link } from "react-router-dom";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
+import ArtistCard from "../../components/performance/ArtistCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
 import { getPerformances, getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
@@ -81,6 +82,7 @@ function PerformanceListPage() {
 
     return matchDay && matchLocation;
   });
+  
 
   if (isLoading) {
     return <div className="flex h-screen items-center justify-center">로딩 중...</div>;
@@ -109,13 +111,23 @@ function PerformanceListPage() {
                 to={`/performance/${livePerformance.id}`}
                 className="block active:opacity-70 transition-opacity"
               >
-                <PerformanceCard
+                {livePerformance.performanceCategory === "ARTIST" ? (
+
+                  <ArtistCard
+                    performanceId={livePerformance.id}
+                    artistNameKor={livePerformance.performanceName}
+                    artistNameEng={livePerformance.lineupName}
+                    isLive={true}
+                  />
+                ) : (
+                  <PerformanceCard
                   title={livePerformance.performanceName}
                   time={`${livePerformance.startTime} ~ ${livePerformance.endTime}`}
                   location={livePerformance.locationName}
                   tags={[livePerformance.hashtag1, livePerformance.hashtag2, livePerformance.hashtag3].filter(Boolean) as string[]} // null 값 제거
                   isLive={true}
                 />
+                )}
               </Link>
             </div>
           </section>
@@ -158,39 +170,48 @@ function PerformanceListPage() {
         <section className="flex flex-col pt-4">
           {filteredPerformances.map((perf) => {
             const isLive = perf.performanceStatus === "ONGOING";
+            const isArtist = perf.performanceCategory === "ARTIST";
 
             return(
-
-              <div
+              <Link
                 key={perf.id}
-                className={`flex w-full flex-col py-4 border-l-[4px] ${
-                  isLive
-                    ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]"
-                    : "border-[#868D9A] bg-white"
-                }`}
-
-                style={{
-                  borderImage: isLive
-                    ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' 
-                    : 'none',
-                }}
-              >
-                <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                  <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
-                  <Link
-                    to={`/performance/${perf.id}`}
-                    className="block active:opacity-70 transition-opacity"
-                  >
-                    <PerformanceCard
-                      title={perf.performanceName}
-                      time={`${perf.startTime} ~ ${perf.endTime}`}
-                      location={perf.locationName}
-                      tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
+                to={`/performance/${perf.id}`}
+                className="block active:opacity-70 transition-opacity">
+                {isArtist ? (
+                  <div className="flex flex-col gap-[8px]">
+                    <ArtistCard
+                      performanceId={perf.id}
+                      artistNameKor={perf.performanceName}
+                      artistNameEng={perf.lineupName}
                       isLive={isLive}
                     />
-                  </Link>
-                </div>
-              </div>
+
+                  </div>
+                ) : (
+                  <div
+                    className={`flex w-full flex-col py-4 border-l-[4px] ${
+                      isLive ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]" : "border-[#868D9A] bg-white"
+                    }`}
+                    style={{
+                      borderImage: isLive ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' : 'none',
+                    }}
+                  >
+                    <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
+                      <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
+                      <PerformanceCard
+                        title={perf.performanceName}
+                        time={`${perf.startTime} ~ ${perf.endTime}`} 
+                        location={perf.locationName}
+                        tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]} // null 값 제거
+                        isLive={isLive}
+                      />
+
+                    </div>
+
+                  </div>
+                )}
+                </Link>
+              
             );
           })}
         </section>
