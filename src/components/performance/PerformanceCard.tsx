@@ -1,6 +1,6 @@
 export const JellyU3 = () => (
   <img
-    src="/public/performance/jellyu-pose-3.svg"
+    src="/performance/jellyu-pose-3.svg"
     alt="젤리유 포즈 3"
     className="w-[58px] h-[53px] shrink-0 aspect-[58/53]"
   />
