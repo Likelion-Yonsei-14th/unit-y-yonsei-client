@@ -1,14 +1,15 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import BoothCard, { type WaitingStatus } from "../../../components/booth/BoothCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
 import FilterChip from "../../../components/common/FilterChip";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import TabBar from "../../../components/common/TabBar";
 import SearchBar from "../../../components/common/SearchBar";
+import { getReservableBooths } from "../../../apis/booth";
+import type { ReservableBoothResponse } from "../../../apis/types/booth";
 
-type TabId = "songdo" | "sinchon1" | "sinchon2" | "reservation";
 type Booth = {
   title: string;
   location: string;
@@ -19,100 +20,68 @@ type Booth = {
   tags: string[];
 };
 
-const booths: Booth[] = [
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "B-07",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "한글탑",
-    waiting: "대기 1팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "H-07",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "B-05",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "B-09",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "입장 완료",
-    department: "사회학과",
-    boothNumber: "B-10",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "예약 취소",
-    department: "사회학과",
-    boothNumber: "B-11",
-    tags: ["파전", "막걸리"],
-  },
-];
-
 function AvailableBoothListPage() {
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState<TabId>("songdo");
+  const [searchtext, setSearchtext] = useState("");
+  const location = useLocation();
+  const [activeTab, setActiveTab] = useState<TabId>(
+  location.state?.activeTab ?? "2"
+);
 
   const [selectedFilters, setSelectedFilters] = useState<Record<TabId, string>>({
-    songdo: "전체",
-    sinchon1: "전체",
-    sinchon2: "전체",
-    reservation: "전체",
+    "2": "전체",
+    "3": "전체",
+    "4": "전체",
+    "reservation": "전체",
   })
 
   const selectedFilter = selectedFilters[activeTab];
+    const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
 
-  const filteredBooths =
-    selectedFilter === "전체"
-      ? booths
-      : activeTab === "reservation"
-        ? booths.filter((booth) => booth.waitingStatus === selectedFilter)
-        : booths.filter((booth) => booth.location === selectedFilter);
+useEffect(() => {
+  const fetchReservableBooths = async () => {
+    try {
+      const data = await getReservableBooths();
+      setReservableBooths(data);
+    } catch (error) {
+      console.error(error);
+    }
+  };
 
-   const tabs = [
-    { id: "songdo", label: "5/27 송도" },
-    { id: "sinchon1", label: "5/28 신촌" },
-    { id: "sinchon2", label: "5/29 신촌" },
+  fetchReservableBooths();
+}, []);
+
+const filteredBooths = reservableBooths
+  .filter((booth) =>
+    activeTab === "reservation" ? true : booth.date === Number(activeTab)
+  )
+  .filter((booth) =>
+    selectedFilter === "전체" ? true : booth.sector === selectedFilter
+  )
+  .filter((booth) =>
+    booth.name.toLowerCase().includes(searchtext.toLowerCase())
+  );
+   
+        
+  type TabId = "2" | "3" | "4" | "reservation";
+
+  const tabs = [
+    { id: "2", label: "5/27 송도" },
+    { id: "3", label: "5/28 신촌" },
+    { id: "4", label: "5/29 신촌" },
     { id: "reservation", label: "내 예약" },
   ];
 
   const filterMap: Record<TabId, string[]> = {
-    songdo: [],
-    sinchon1: ["전체", "백양로", "한글탑"],
-    sinchon2: ["전체", "백양로", "한글탑"],
-    reservation: ["전체", "대기중", "예약 취소", "입장 완료"],
+    "2": [],
+    "3": ["전체", "백양로", "한글탑"],
+    "4": ["전체", "백양로", "한글탑"],
+    "reservation": ["전체", "대기중", "예약 취소", "입장 완료"],
   }
 
   const currentFilters = filterMap[activeTab];
   
-  const [searchtext, setSearchtext] = useState("");
+
 
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -122,7 +91,14 @@ function AvailableBoothListPage() {
           <TabBar
             tabs={tabs}
             activeTab={activeTab}
-            onTabChange={(tab) => setActiveTab(tab as TabId)}
+            onTabChange={(tab) => {
+              if (tab === "reservation") {
+                navigate("/reservations/check");
+                return;
+              }
+
+              setActiveTab(tab as TabId);
+            }}
           />
         </div>
       
@@ -162,17 +138,15 @@ function AvailableBoothListPage() {
         <div className="mb-[1.25rem] flex flex-col gap-[0.75rem]">
           {filteredBooths.map((booth) => (
             <BoothCard
-              key={booth.boothNumber}
-              title={booth.title}
-              waiting={activeTab === "reservation" ? undefined :booth.waiting}
-              waitingStatus={
-                activeTab === "reservation" ? booth.waitingStatus : undefined
-              }
-              department={booth.department}
-              boothNumber={booth.boothNumber}
-              tags={booth.tags}
+              key={booth.id}
+              title={booth.name}
+              waiting={activeTab === "reservation" ? undefined : `대기 ${booth.waitingCount}팀`}
+              department={booth.organization}
+              boothNumber={`${booth.location}`}
+              tags={booth.representativeMenus}
+              location={booth.sector}
               showArrow
-              onClick={() => navigate(`/booths/${booth.boothNumber}`)}
+              onClick={() => navigate(`/booths/${booth.id}`)}
             />
           ))}
 

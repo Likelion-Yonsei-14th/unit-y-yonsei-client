@@ -66,7 +66,7 @@ function BoothList() {
         const data = await getBooths({
           date: Number(activeTab),
           sector,
-          isFood:
+          isFoodTruck:
             activeFilter === "all"
               ? undefined
               : activeFilter === "foodtruck",
@@ -149,8 +149,10 @@ function BoothList() {
                   waiting={`대기 ${booth.waitingCount}팀`}
                   department={booth.organization}
                   boothNumber={`${booth.location}`}
-                  tags={booth.isFood ? ["음식"] : ["부스"]}
-                  location={booth.sector}
+                  tags={booth.representativeMenus}
+                  location={booth.mapLocation.locationName}
+                  imageUrl={booth.thumbnailUrl}
+                  showArrow
                   onClick={() => navigate(`/booths/${booth.id}`)}
                 />
               ))}

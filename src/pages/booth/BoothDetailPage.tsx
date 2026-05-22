@@ -5,11 +5,15 @@ import MenuCard from "../../components/booth/MenuCard";
 import WaitingStatusCard from "../../components/booth/reservation/WaitingStatusCard";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
-import { useParams } from "react-router-dom";
+import { useLocation, useParams } from "react-router-dom";
 
 function BoothDetailPage() {
   const { id } = useParams();
-const [booth, setBooth] = useState<BoothDetailResponse | null>(null);
+  const location = useLocation();
+  const [booth, setBooth] = useState<BoothDetailResponse | null>(null);
+  const fromMyReservation = location.state?.fromMyReservation;
+  const reservationStatus = location.state?.reservationStatus;
+
 
 useEffect(() => {
   const fetchBoothDetail = async () => {
@@ -26,7 +30,27 @@ useEffect(() => {
   fetchBoothDetail();
 }, [id]);
 
-if (!booth) return null;
+if (!booth) {
+  return (
+    <div className="flex h-screen flex-col bg-white">
+      <TopBar title="부스 상세" showBackButton />
+      <div className="flex flex-1 items-center justify-center text-body-2 text-[#4A5568]">
+        불러오는 중...
+      </div>
+    </div>
+  );
+}
+
+
+const getButtonText = () => {
+  if (!fromMyReservation) return "예약하기";
+
+  if (reservationStatus === "PENDING") return "대기중";
+  if (reservationStatus === "COMPLETED") return "입장 완료";
+  if (reservationStatus === "CANCELED") return "예약하기";
+
+  return "예약하기";
+};
 
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -36,7 +60,7 @@ if (!booth) return null;
         <section>
           <div className="h-[260px] overflow-hidden bg-[#EDEEF0]">
             <img
-              src={booth.thumbnailUrl || "/character/booth-character.png"}
+              src={booth.thumbnailUrl || "/character/booth-character.svg"}
               alt=""
               className="h-full w-full object-cover"
             />
@@ -48,7 +72,13 @@ if (!booth) return null;
                 {booth.name}
               </h1>
 
-              <span className="rounded-full bg-[#E0FFF3] px-[10px] py-[4px] text-body-2 text-[#00C070]">
+              <span
+                className={`rounded-full px-[10px] py-[4px] text-body-2 ${
+                  booth.isReservable
+                    ? "bg-[#E0FFF3] text-[#00C070]"
+                    : "bg-[#FFF0EC] text-[#FF5A36]"
+                }`}
+              >
                 {booth.isReservable ? "예약 가능" : "예약 불가"}
               </span>
             </div>
@@ -96,9 +126,9 @@ if (!booth) return null;
 
           <button
             type="button"
-            className="mt-[6px] h-[58px] w-full rounded-[18px] bg-[#C9CDD4] text-body-1 font-bold text-white"
+            className="mt-[6px] h-[58px] w-full rounded-[18px] bg-[#1E53FF] text-body-1 font-bold text-white"
           >
-            입장 완료
+            {getButtonText()}
           </button>
         </section>
       </main>
