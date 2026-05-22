@@ -1,26 +1,31 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
-type Banner = {
-  id: number;
-  imageUrl: string;
-  linkUrl: string;
-  displayOrder: number;
-};
+const banners = [
+  {
+    id: 1,
+    image: "/home/banner1.svg",
+    link: "/",
+  },
+  {
+    id: 2,
+    image: "/home/banner2.svg",
+    link: "/booth",
+  },
+  {
+    id: 3,
+    image: "/home/banner3.svg",
+    link: "/performance",
+  },
+  {
+    id: 4,
+    image: "/home/banner4.svg",
+    link: "/reservation",
+  },
+];
 
 function HomeBanner() {
-  const [banners, setBanners] = useState<Banner[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [startX, setStartX] = useState(0);
-
-  useEffect(() => {
-    fetch("/api/home/banners")
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.success) {
-          setBanners(data.data);
-        }
-      });
-  }, []);
 
   const movePrev = () => {
     setCurrentIndex((prev) =>
@@ -34,13 +39,6 @@ function HomeBanner() {
     );
   };
 
-  const handleClick = () => {
-    const url = banners[currentIndex]?.linkUrl;
-    if (url) {
-      window.location.href = url;
-    }
-  };
-
   const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
     setStartX(e.touches[0].clientX);
   };
@@ -49,42 +47,42 @@ function HomeBanner() {
     const endX = e.changedTouches[0].clientX;
     const diff = startX - endX;
 
-    if (diff > 50) moveNext();
-    if (diff < -50) movePrev();
-  };
+    if (diff > 50) {
+      moveNext();
+    }
 
-  if (banners.length === 0) {
-    return null;
-  }
+    if (diff < -50) {
+      movePrev();
+    }
+  };
 
   return (
     <div
-      className="relative h-[17.5rem] overflow-hidden"
+      className="relative h-[280px] overflow-hidden"
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
       <div
         className="flex h-full transition-transform duration-300"
-        style={{ transform: `translateX(-${currentIndex * 100}%)` }}
+        style={{
+          transform: `translateX(-${currentIndex * 100}%)`,
+        }}
       >
         {banners.map((banner) => (
-          <button
+          <div
             key={banner.id}
-            type="button"
-            onClick={handleClick}
             className="h-full w-full shrink-0"
           >
             <img
-              src={banner.imageUrl}
-              alt="메인 배너"
+              src={banner.image}
+              alt="배너"
               className="h-full w-full object-cover"
             />
-          </button>
+          </div>
         ))}
       </div>
 
-      <div className="absolute bottom-6 left-6 flex items-center gap-[0.25rem]">
-        {banners.map((banner, index) => (
+    <div className="absolute bottom-[16px] left-[24px] flex items-center gap-[4px]">        {banners.map((banner, index) => (
           <button
             key={banner.id}
             type="button"
