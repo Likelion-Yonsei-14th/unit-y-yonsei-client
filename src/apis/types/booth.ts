@@ -103,15 +103,22 @@ type MyReservationResponse = {
   };
 };
 
-export const searchBooths = async (keyword: string) => {
-  const response = await axiosInstance.get<BoothListResponse>(
-    "/api/booths/search",
-    {
-      params: {
-        keyword,
-      },
-    }
-  );
+export type MenuResponse = {
+  id: number;
+  boothId: number;
+  name: string;
+  description: string;
+  price: number;
+  imageUrl: string;
+  isSoldOut: boolean;
+  displayOrder: number;
+};
 
-  return response.data.data;
+export type MenuListResponse = {
+  success: boolean;
+  data: MenuResponse[];
+  error: {
+    code: string;
+    message: string;
+  } | null;
 };

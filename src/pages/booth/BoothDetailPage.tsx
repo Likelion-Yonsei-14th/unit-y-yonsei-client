@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { cancelReservation, getBoothDetail } from "../../apis/booth";
-import type { BoothDetailResponse } from "../../apis/types/booth";
+import { cancelReservation, getBoothDetail, getBoothMenus } from "../../apis/booth";
+import type { BoothDetailResponse, MenuResponse } from "../../apis/types/booth";
 import MenuCard from "../../components/booth/MenuCard";
 import WaitingStatusCard from "../../components/booth/reservation/WaitingStatusCard";
 import BottomNav from "../../components/common/BottomNav";
@@ -19,6 +19,7 @@ function BoothDetailPage() {
     reservation?.booth?.waitingCount ??
     listBooth?.waitingCount ??
     booth?.waitingCount;
+  const [menus, setMenus] = useState<MenuResponse[]>([]);
 
 const handleCancelReservation = async () => {
   try {
@@ -55,9 +56,22 @@ useEffect(() => {
     }
   };
 
+   const fetchMenus = async () => {
+    if (!id) return;
+
+    try {
+      const data = await getBoothMenus(Number(id));
+      setMenus(data);
+    } catch (error) {
+      console.error("메뉴 조회 실패", error);
+    }
+  };
+
   fetchBoothDetail();
+  fetchMenus();
 }, [id]);
 
+ 
 if (!booth) {
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -135,13 +149,14 @@ const getButtonText = () => {
 
         <section className="px-[16px] py-[20px]">
           <div className="flex flex-col gap-[12px]">
-            {booth.representativeMenus.map((menu) => (
+            {menus.map((menu) => (
               <MenuCard
-                key={menu}
-                title={menu}
-                description=""
-                price={0}
-                Status="판매중"
+                key={menu.id}
+                title={menu.name}
+                description={menu.description}
+                price={menu.price}
+                imageUrl={menu.imageUrl}
+                Status={menu.isSoldOut ? "마감" : "판매중"}
               />
             ))}
           </div>

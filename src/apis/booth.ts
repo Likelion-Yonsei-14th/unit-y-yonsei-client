@@ -1,5 +1,5 @@
 import { axiosInstance } from "./axiosInstance";
-import type { BoothDetailApiResponse, BoothListResponse } from "./types/booth";
+import type { BoothDetailApiResponse, BoothListResponse, MenuListResponse } from "./types/booth";
 
 type GetBoothsParams = {
   date?: number;
@@ -134,6 +134,14 @@ export const searchBooths = async (keyword: string) => {
         keyword,
       },
     }
+  );
+
+  return response.data.data;
+};
+
+export const getBoothMenus = async (boothId: number) => {
+  const response = await axiosInstance.get<MenuListResponse>(
+    `/api/booths/${boothId}/menus`
   );
 
   return response.data.data;
