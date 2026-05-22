@@ -5,8 +5,6 @@ import TopBar from "../../../components/common/TopBar";
 import TabBar from "../../../components/common/TabBar";
 import BottomNav from "../../../components/common/BottomNav";
 
-type TabId = "2" | "3" | "4" | "reservation";
-
 function ReservationCheckPage() {
   const navigate = useNavigate();
 
