@@ -70,9 +70,9 @@ function PerformanceListPage() {
 
   const filteredPerformances = performances.filter((perf) => {
     const matchDay =
-      activeDay === "songdo" ? perf.performanceCategory === 1 :
-      activeDay === "sinchon1" ? perf.performanceCategory === 2 :
-      activeDay === "sinchon2" ? perf.performanceCategory === 3 : true;
+      activeDay === "songdo" ? perf.performanceDate === 1 :
+      activeDay === "sinchon1" ? perf.performanceDate === 2 :
+      activeDay === "sinchon2" ? perf.performanceDate === 3 : true;
 
       const matchLocation =
         activeLocation === "all" ? true :

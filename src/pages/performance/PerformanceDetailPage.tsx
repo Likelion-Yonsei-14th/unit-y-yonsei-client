@@ -1,60 +1,117 @@
-import { useParams } from "react-router-dom";
-import { useState } from "react";
+import { useParams, Link } from "react-router-dom";
+import { useState, useEffect } from "react";
 import BottomNav from "../../components/common/BottomNav";
-import { Link } from "react-router-dom";
-import { ALL_PERFORMANCES } from "../../mocks/dummyPerformances";
+import TopBar from "../../components/common/TopBar";
 
-function TopBar() {
-  return (
-    <div className="relative flex w-full h-[3.5rem] items-center justify-center bg-white shadow-[0px_2px_16px_0px_rgba(0,0,0,0.04)] shrink-0 font-suit">
-      <Link
-        to="/performance"
-        className="absolute left-4 w-6 h-6 flex items-center justify-center active:opacity-70 transition-opacity"
-      >
-        <img
-          src="/booth/chevron-left.svg"
-          alt="뒤로가기"
-          className="w-full h-full object-contain"
-        />
-      </Link>
-      <div className="text-heading-2 leading-6 text-[#1F242C]">
-        공연 상세
-      </div>
-    </div>
-  );
-}
+import { 
+  getPerformanceDetail, 
+  getPerformanceImages, 
+  getPerformanceSetlist,
+  postCheerMessage // 🟢 API 함수 로드
+} from "../../apis/performance";
+import type { 
+  Performance, 
+  PerformanceImage, 
+  PerformanceSetlist 
+} from "../../apis/types/performance";
+
+
 
 function PerformanceDetailPage() {
-  const { id } = useParams();
+  const { id } = useParams<{ id: string }>();
+  
+  // UI 관련 State
   const [isOpen, setIsOpen] = useState(false);
-  const [selectedSong, setSelectedSong] = useState("");
   const [isSent, setIsSent] = useState(false);
-  const [isReviewOpen, setIsReviewOpen] = useState(false); // 응원 섹션 오픈 상태 추가
+  const [isReviewOpen, setIsReviewOpen] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSend = () => {
-    setIsSent(true);
-    setTimeout(() => setIsSent(false), 5000);
+  // 응원 관련 입력 데이터 State (곡 정보는 ID와 제목을 함께 관리)
+  const [selectedSong, setSelectedSong] = useState<{ id: number; title: string } | null>(null);
+  const [cheerMessage, setCheerMessage] = useState("");
+
+  // 서버 데이터 State
+  const [detailData, setDetailData] = useState<Performance | null>(null);
+  const [images, setImages] = useState<PerformanceImage[]>([]);
+  const [setlists, setSetlists] = useState<PerformanceSetlist[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  // 데이터 통합 로드
+  useEffect(() => {
+    const fetchAllData = async () => {
+      if (!id) return;
+      setIsLoading(true);
+
+      try {
+        const [detailRes, imagesRes, setlistsRes] = await Promise.all([
+          getPerformanceDetail(Number(id)),
+          getPerformanceImages(Number(id)),
+          getPerformanceSetlist(Number(id)),
+        ]);
+
+        if (detailRes) setDetailData(detailRes);
+        if (imagesRes) setImages(imagesRes);
+        if (setlistsRes) setSetlists(setlistsRes);
+
+      } catch (error) {
+        console.error("데이터를 불러오는데 실패했습니다.", error);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    fetchAllData();
+  }, [id]);
+
+  // 메시지 전송 로직
+  const handleSend = async () => {
+    if (!selectedSong) {
+      alert("가장 좋았던 곡을 선택해주세요!");
+      return;
+    }
+    if (!cheerMessage.trim()) {
+      alert("응원 메시지를 입력해주세요!");
+      return;
+    }
+
+    setIsSubmitting(true);
+    try {
+      // 명세서 규격인 { setlistId, message } 형태로 body 구성하여 전송
+      await postCheerMessage(Number(id), {
+        setlistId: selectedSong.id,
+        message: cheerMessage
+      });
+      
+      // 전송 성공 후 인터랙션 처리
+      setIsSent(true);
+      setIsReviewOpen(false);
+      setCheerMessage(""); 
+      setSelectedSong(null); 
+      setTimeout(() => setIsSent(false), 5000);
+    } catch (error) {
+      console.error("응원 메시지 전송 실패:", error);
+      alert("메시지 전송에 실패했습니다. 다시 시도해주세요.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
-  const perf = ALL_PERFORMANCES.find((p) => p.id === Number(id));
-  
-  if (!perf) {
-  return <div>공연 정보를 찾을 수 없습니다.</div>;
-}
+  if (isLoading) return <div className="flex h-screen items-center justify-center">정보를 불러오는 중입니다...</div>;
+  if (!detailData) return <div className="flex h-screen items-center justify-center">공연 정보를 찾을 수 없습니다.</div>;
+
+  const tags = [detailData.hashtag1, detailData.hashtag2, detailData.hashtag3].filter(Boolean) as string[];
 
   return (
     <div className="flex h-screen flex-col bg-white">
-      <TopBar />
+      <TopBar title="공연 상세" />
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide">
+      <main className="flex-1 overflow-y-auto scrollbar-hide pb-10">
+        {/* 토스트 메시지 */}
         <div className="sticky top-4 z-50 px-4">
           <div
-            className={`transition-all duration-500
-      ${
-        isSent
-          ? "opacity-100 translate-y-0 h-auto mb-0"
-          : "opacity-0 -translate-y-2 pointer-events-none h-0 overflow-hidden"
-      }`}
+            className={`transition-all duration-500 ${
+              isSent ? "opacity-100 translate-y-0 h-auto mb-0" : "opacity-0 -translate-y-2 pointer-events-none h-0 overflow-hidden"
+            }`}
           >
             <div className="w-full px-6 py-5 bg-indigo-50 rounded-2xl shadow-[0px_1px_4px_0px_rgba(0,0,0,0.08)] outline outline-1 outline-offset-[-1px] outline-indigo-500 flex justify-start items-start gap-3">
               <span className="leading-6">💌</span>
@@ -64,19 +121,22 @@ function PerformanceDetailPage() {
             </div>
           </div>
         </div>
-        <img src={perf.photo} alt={`${perf.title}팀 사진`} className="w-full" />
+        
+        {/* 이미지 출력 */}
+        {images.length > 0 ? (
+          <img src={images[0].imageUrl} alt={`${detailData.performanceName} 사진`} className="w-full h-[240px] object-cover" />
+        ) : (
+          <div className="w-full h-[240px] bg-gray-200 flex items-center justify-center text-gray-400">이미지가 없습니다</div>
+        )}
 
+        {/* 정보 헤더 */}
         <div className="w-full px-4 py-6 bg-white flex flex-col gap-4 font-suit">
-          {/* 헤더 섹션: 타이틀 & 태그 */}
           <div className="flex flex-col gap-4">
             <div className="flex items-center gap-2">
-              <h2 className="text-heading-2">멋사 OB 밴드</h2>
+              <h2 className="text-heading-2">{detailData.performanceName}</h2>
               <div className="flex gap-1">
-                {perf.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="px-2.5 py-1 bg-[#FFECF6] rounded-full text-[#FF40A5] text-body-2"
-                  >
+                {tags.map((tag) => (
+                  <span key={tag} className="px-2.5 py-1 bg-[#FFECF6] rounded-full text-[#FF40A5] text-body-2">
                     #{tag}
                   </span>
                 ))}
@@ -84,143 +144,102 @@ function PerformanceDetailPage() {
             </div>
 
             <div className="flex flex-col gap-2">
-              <div className="text-heading-3 text-[#4A5568]">
-                {perf.location}
-              </div>
+              <div className="text-heading-3 text-[#4A5568]">{detailData.locationName}</div>
               <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568]">
-                <img src="/performance/icon-clock.svg" />
-                <span>{perf.time}</span>
+                <img src="/performance/icon-clock.svg" alt="시계" />
+                <span>{detailData.startTime} ~ {detailData.endTime}</span>
               </div>
 
               <div className="flex flex-col gap-1">
-                <div className="flex items-center gap-1">
-                  <img src="/performance/icon-instagram.svg" />
-                  <span className="px-2 py-0.5 bg-gray-100 rounded-full text-caption text-[#4A5568] ">
-                    {perf.instagram}
-                  </span>
-                </div>
-                <div className="flex items-center gap-1 pt-1.5">
-                  <img src="/performance/icon-youtube.svg" />
-                  <span className="px-2 py-0.5 bg-gray-100 rounded-full text-caption text-[#4A5568]">
-                    {perf.youtube}
-                  </span>
-                </div>
+                {detailData.instagramUrl && (
+                  <a href={detailData.instagramUrl} target="_blank" rel="noreferrer" className="flex items-center gap-1 w-fit">
+                    <img src="/performance/icon-instagram.svg" alt="인스타" />
+                    <span className="px-2 py-0.5 bg-gray-100 rounded-full text-caption text-[#4A5568] hover:bg-gray-200">Instagram</span>
+                  </a>
+                )}
+                {detailData.youtubeUrl && (
+                  <a href={detailData.youtubeUrl} target="_blank" rel="noreferrer" className="flex items-center gap-1 pt-1.5 w-fit">
+                    <img src="/performance/icon-youtube.svg" alt="유튜브" />
+                    <span className="px-2 py-0.5 bg-gray-100 rounded-full text-caption text-[#4A5568] hover:bg-gray-200">YouTube</span>
+                  </a>
+                )}
               </div>
             </div>
 
-            <p className="text-body-2 whitespace-pre-wrap">
-              {perf.description}
-            </p>
+            <p className="text-body-2 whitespace-pre-wrap">{detailData.performanceDescription}</p>
           </div>
         </div>
-        <div className="w-full h-[12px] bg-[var(---secondary,#EDEEF0)]"></div>
-        <div
-          data-속성-1="베리언트2"
-          className="w-full px-4 py-5 bg-white inline-flex flex-col justify-start items-start gap-3.5"
-        >
-          {/* 셋리스트 타이틀 */}
+        
+        <div className="w-full h-[12px] bg-[var(--secondary,#EDEEF0)]"></div>
+        
+        {/* 셋리스트 */}
+        <div className="w-full px-4 py-5 bg-white inline-flex flex-col justify-start items-start gap-3.5">
           <div className="justify-start text-heading-3">셋리스트</div>
 
-          <div className="flex flex-col justify-start w-full gap-1.5">
-            {perf.setlist.map((song, index) => {
-              const badgeStyles = [
-                { bg: "bg-[#E9EEFF]", text: "text-[#1E53FF]" },
-                { bg: "bg-[#F1EEFF]", text: "text-[#7052FF]" },
-                { bg: "bg-[#FFECF6]", text: "text-[#FF40A5]" },
-              ];
-              const { bg, text } = badgeStyles[index % 3];
+          {setlists.length > 0 ? (
+            <div className="flex flex-col justify-start w-full gap-1.5">
+              {setlists.map((song, index) => {
+                const badgeStyles = [
+                  { bg: "bg-[#E9EEFF]", text: "text-[#1E53FF]" },
+                  { bg: "bg-[#F1EEFF]", text: "text-[#7052FF]" },
+                  { bg: "bg-[#FFECF6]", text: "text-[#FF40A5]" },
+                ];
+                const { bg, text } = badgeStyles[index % 3];
 
-              return (
-                <div
-                  key={index}
-                  className="w-full px-4 py-3 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-[#EDEEF0] inline-flex justify-start items-center gap-3.5 overflow-hidden"
-                >
-                  {/* 번호 배지 */}
-                  <div
-                    className={`size-4 ${bg} rounded-full flex justify-center items-center gap-2.5`}
-                  >
-                    <div
-                      className={`text-center justify-start ${text} text-label leading-4`}
-                    >
-                      {index + 1}
+                return (
+                  <div key={song.id} className="w-full px-4 py-3 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-[#EDEEF0] inline-flex justify-start items-center gap-3.5 overflow-hidden">
+                    <div className={`size-4 ${bg} rounded-full flex justify-center items-center gap-2.5`}>
+                      <div className={`text-center justify-start ${text} text-label leading-4`}>{index + 1}</div>
+                    </div>
+                    <div className="inline-flex flex-col justify-start items-start">
+                      <div className="justify-start text-body-1">{song.songTitle}</div>
+                      <div className="justify-start text-caption">{song.singerName}</div>
                     </div>
                   </div>
-                  {/* 곡 정보 */}
-                  <div className="inline-flex flex-col justify-start items-start">
-                    <div className="justify-start text-body-1">
-                      {song.title}
-                    </div>
-                    <div className="justify-start text-caption">
-                      {song.artist}
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+                );
+              })}
+            </div>
+          ) : (
+            <p className="text-body-2 text-gray-500 py-2">등록된 셋리스트가 없습니다.</p>
+          )}
         </div>
 
-        {/* 응원 섹션 컨테이너 */}
-        <div className="inline-flex w-full flex-col items-center justify-start gap-4 bg-white px-4">
-          {/* 리뷰 카드 (isReviewOpen이 true일 때만 렌더링) */}
+        {/* 응원 구역 및 드롭다운 */}
+        <div className="inline-flex w-full flex-col items-center justify-start gap-4 bg-white px-4 mt-4">
           {isReviewOpen && (
             <div className="flex w-full overflow-hidden flex-col items-start justify-center gap-4 rounded-2xl bg-white p-6 shadow-[0px_1px_4px_0px_rgba(0,0,0,0.08)] outline outline-1 outline-offset-[-1px] outline-gray-100">
               <div className="flex self-stretch flex-col items-start justify-start gap-3">
-                <div className="flex w-full flex-col items-start justify-start gap-2">
-                  <div className="line-clamp-1 text-heading-3">
-                    💕 공연팀에게 응원 보내기
-                  </div>
-                </div>
+                <div className="line-clamp-1 text-heading-3">💕 공연팀에게 응원 보내기</div>
               </div>
 
-              {/* 곡 선택 드롭다운 영역 */}
               <div className="flex self-stretch flex-col items-start justify-start gap-2">
                 <div className="self-stretch text-body-1">가장 좋았던 곡</div>
                 <div className="relative inline-flex self-stretch items-center justify-start gap-4 rounded-[10px] bg-white">
                   <div className="flex flex-1 flex-col items-start justify-start gap-0.5">
-                    {/* 셀렉트 박스 상단 (클릭 시 isOpen 상태 변경) */}
                     <div
                       onClick={() => setIsOpen(!isOpen)}
                       className={`inline-flex self-stretch cursor-pointer items-center justify-between rounded-[10px] bg-white px-3.5 py-3 outline outline-1 outline-offset-[-1px] ${isOpen ? "outline-blue-600" : "outline-gray-100"}`}
                     >
-                      <div className="text-body-2 ">
-                        {selectedSong || "곡명 선택"}
-                      </div>
-                      <div
-                        className={`size-4 transition-transform ${isOpen ? "rotate-180" : ""}`}
-                      >
-                        <svg
-                          width="16"
-                          height="16"
-                          viewBox="0 0 16 16"
-                          fill="none"
-                        >
-                          <path
-                            d="M4 6L8 10L12 6"
-                            stroke="#A1A1AA"
-                            strokeWidth="1.2"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                          />
-                        </svg>
+                      {/* 상태 구조 변경에 따라 안전하게 표기 */}
+                      <div className="text-body-2 ">{selectedSong ? selectedSong.title : "곡명 선택"}</div>
+                      <div className={`size-4 transition-transform ${isOpen ? "rotate-180" : ""}`}>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="#A1A1AA" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
                       </div>
                     </div>
 
-                    {/* 드롭다운 리스트 (isOpen일 때만 곡명들 노출) */}
-                    {isOpen && (
+                    {isOpen && setlists.length > 0 && (
                       <div className="absolute top-[110%] z-10 flex self-stretch w-full flex-col items-center justify-start overflow-hidden rounded-[10px] bg-white outline outline-1 outline-offset-[-1px] outline-blue-600 shadow-lg">
-                        {perf.setlist.map((song, index) => (
+                        {setlists.map((song, index) => (
                           <div
-                            key={index}
+                            key={song.id}
                             onClick={() => {
-                              setSelectedSong(song.title);
+                              // 보낼 때 필요한 id와 화면용 제목을 통째로 꽂아 넣음
+                              setSelectedSong({ id: song.id, title: song.songTitle });
                               setIsOpen(false);
                             }}
-                            className={`flex self-stretch cursor-pointer items-start justify-start gap-4 px-3.5 py-3 hover:bg-indigo-50 ${index === 0 ? "rounded-t-[10px]" : ""} ${index === perf.setlist.length - 1 ? "rounded-b-[10px]" : ""}`}
+                            className={`flex self-stretch cursor-pointer items-start justify-start gap-4 px-3.5 py-3 hover:bg-indigo-50 ${index === 0 ? "rounded-t-[10px]" : ""} ${index === setlists.length - 1 ? "rounded-b-[10px]" : ""}`}
                           >
-                            <div className="text-body-2 leading-5">
-                              {song.title}
-                            </div>
+                            <div className="text-body-2 leading-5">{song.songTitle}</div>
                           </div>
                         ))}
                       </div>
@@ -229,13 +248,14 @@ function PerformanceDetailPage() {
                 </div>
               </div>
 
-              {/* 응원 메시지 입력 영역 */}
               <div className="flex self-stretch flex-col items-start justify-start gap-2">
                 <div className="self-stretch text-body-1">응원 메시지</div>
                 <div className="inline-flex self-stretch items-start justify-start gap-2 rounded-lg bg-gray-100 px-5 py-3.5">
                   <textarea
+                    value={cheerMessage}
+                    onChange={(e) => setCheerMessage(e.target.value)} // 양방향 바인딩
                     className="flex-1 bg-transparent text-body-2 placeholder:text-[#ACB1BA] focus:outline-none resize-none"
-                    placeholder="공연자에게 따뜻한 응원 메시지를 남겨주세요 (욕설·비방 등 부적절한 내용은 삭제 조치될 수 있습니다)"
+                    placeholder="공연자에게 따뜻한 응원 메시지를 남겨주세요"
                     rows={3}
                   />
                 </div>
@@ -243,19 +263,16 @@ function PerformanceDetailPage() {
             </div>
           )}
 
-          {/* 전송 버튼 (클릭 시 응원 섹션을 열거나, 열려있다면 전송 동작 실행) */}
           <button
+            disabled={isSubmitting}
             onClick={() => {
-              if (!isReviewOpen) {
-                setIsReviewOpen(true);
-              } else {
-                handleSend();
-              }
+              if (!isReviewOpen) setIsReviewOpen(true);
+              else handleSend();
             }}
-            className="inline-flex h-14 w-full items-center justify-center gap-2 rounded-2xl bg-indigo-500 px-5 py-2 transition-colors hover:bg-indigo-600"
+            className="inline-flex h-14 w-full items-center justify-center gap-2 rounded-2xl bg-indigo-500 px-5 py-2 transition-colors hover:bg-indigo-600 disabled:bg-indigo-300"
           >
             <div className="text-center text-heading-3 text-white">
-              ♥ 응원메세지 보내기
+              {isSubmitting ? "전송 중..." : "♥ 응원메세지 보내기"}
             </div>
           </button>
         </div>

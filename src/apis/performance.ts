@@ -1,4 +1,4 @@
-import type { PerformanceResponse, CurrentPerformanceResponse } from './types/performance'; 
+import type { PerformanceResponse, CurrentPerformanceResponse, PerformanceDetailResponse, PerformanceSetlistResponse, PerformanceImageResponse, CheerMessageRequest, CheerMessageResponse} from './types/performance'; 
 import { axiosInstance } from './axiosInstance'; 
 
 // 공연 목록 조회 API
@@ -13,4 +13,32 @@ export const getPerformances = async () => {
 export const getCurrentPerformance = async () => {
   const response = await axiosInstance.get<CurrentPerformanceResponse>('https://api.jellyu-yonsei.com/api/performances/current');
   return response.data.data;
-}
+};
+
+// 공연 상세 정보 조회 API
+
+export const getPerformanceDetail = async (id: number) => {
+  const response = await axiosInstance.get<PerformanceDetailResponse>(`https://api.jellyu-yonsei.com/api/performances/${id}`);
+  return response.data.data;
+};
+
+// 공연 셋리스트 목록 조회 API
+
+export const getPerformanceSetlist = async (id: number) => {
+  const response = await axiosInstance.get<PerformanceSetlistResponse>(`https://api.jellyu-yonsei.com/api/performances/${id}/setlist`);
+  return response.data.data;
+};
+
+// 공연 이미지 목록 조회 API
+
+export const getPerformanceImages = async (id: number) => {
+  const response = await axiosInstance.get<PerformanceImageResponse>(`https://api.jellyu-yonsei.com/api/performances/${id}/images`);
+  return response.data.data;
+};
+
+// 응원 메시지 등록 API
+
+export const postCheerMessage = async (id: number, body: CheerMessageRequest) => {
+  const response = await axiosInstance.post<CheerMessageResponse>(`https://api.jellyu-yonsei.com/api/performances/${id}/cheer-messages`, body);
+  return response.data.data;
+};
