@@ -37,6 +37,10 @@ function PerformanceDetailPage() {
   };
 
   const perf = ALL_PERFORMANCES.find((p) => p.id === Number(id));
+  
+  if (!perf) {
+  return <div>공연 정보를 찾을 수 없습니다.</div>;
+}
 
   return (
     <div className="flex h-screen flex-col bg-white">

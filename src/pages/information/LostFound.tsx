@@ -1,5 +1,4 @@
 ﻿import { useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
 import BottomNav from "../../components/common/BottomNav";
 import SearchBar from "../../components/common/SearchBar";
 import TopBar from "../../components/common/TopBar";
@@ -95,7 +94,6 @@ function LostFoundCard({ item }: { item: LostItem }) {
 }
 
 export default function LostFound() {
-  const navigate = useNavigate();
   const [searchTerm, setSearchTerm] = useState("");
 
   const filteredItems = useMemo(
