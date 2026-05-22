@@ -5,7 +5,7 @@ import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
-import { getPerformances, getCurrentPerformance } from "../../apis/performance"; 
+import { getPerformances, getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 
 const DAY_TABS = [
@@ -41,7 +41,7 @@ function PerformanceListPage() {
     const fetchPerformances = async () => {
       try {
         const [listResult, currentResult] = await Promise.all([
-          getPerformances(),
+          getPerformanceTimetable(),
           getCurrentPerformance()
         ]);
 

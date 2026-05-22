@@ -92,3 +92,11 @@ export type CheerMessageResponse = {
   };
   error: { code: string; message: string } | null;
 }
+
+
+// 공연 타임테이블 조회 API 응답 타입 
+export type PerformanceTimetableResponse = {
+  success: boolean;
+  data: Performance[]; // 공연 배열
+  error: { code: string; message: string } | null;
+}
