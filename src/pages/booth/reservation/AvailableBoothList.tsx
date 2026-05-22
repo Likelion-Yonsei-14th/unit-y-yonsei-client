@@ -146,7 +146,13 @@ const filteredBooths = reservableBooths
               tags={booth.representativeMenus}
               location={booth.sector}
               showArrow
-              onClick={() => navigate(`/booths/${booth.id}`)}
+              onClick={() =>
+                navigate(`/booths/${booth.id}`, {
+                  state: {
+                    listBooth: booth,
+                  },
+                })
+              }
             />
           ))}
 

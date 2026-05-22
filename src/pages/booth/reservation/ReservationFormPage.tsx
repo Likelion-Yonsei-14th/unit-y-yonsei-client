@@ -3,25 +3,24 @@ import TopBar from "../../../components/common/TopBar";
 import ReservationCard from "../../../components/booth/reservation/ReservationCard";
 import WaitingStatusCard from "../../../components/booth/reservation/WaitingStatusCard";
 import BottomNav from "../../../components/common/BottomNav";
+import { createReservation, updateReservation } from "../../../apis/booth";
+import { useLocation, useNavigate } from "react-router-dom";
 
 
   function WaitingFormPage() {
-  const [name, setName] = useState("");
-  const [phone, setPhone] = useState("");
-  const [peopleCount, setPeopleCount] = useState(1);
-  const [password, setPassword] = useState("");
   const [isAgreed, setIsAgreed] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
 
-  const waitingTeamCount = 7;
+  const { booth, reservation, isEdit, pin } = location.state ?? {};
 
-  const booth = 
-    {
-      id: 1,
-      title: "호프 한잔",
-      department: "사회학과",
-      boothNumber: "B-07",
-      location: "백양로",
-    };
+  const [name, setName] = useState(reservation?.bookerName ?? "");
+  const [phone, setPhone] = useState(reservation?.phoneNumber ?? "");
+  const [peopleCount, setPeopleCount] = useState<number>(Number(reservation?.partySize ?? 1));
+  const [password, setPassword] = useState(pin ?? "");
+
+
+  if (!booth) return null;
 
   const handleDecrease = () => {
     if (peopleCount <= 1) return;
@@ -33,22 +32,63 @@ import BottomNav from "../../../components/common/BottomNav";
     setPeopleCount((prev) => prev + 1);
   };
 
-  const handleSubmit = async () => {
-    if (!name || !phone || !isAgreed) {
-      alert("필수 정보를 입력해주세요.");
+const handleSubmit = async () => {
+  if (!name || !phone || !password || (!isEdit && !isAgreed)) {
+    alert("필수 정보를 입력해주세요.");
+    return;
+  }
+
+  try {
+    if (isEdit) {
+      await updateReservation({
+        id: reservation.id,
+        bookerName: reservation.bookerName,
+        phoneNumber: reservation.phoneNumber,
+        pin: password,
+        newBookerName: name,
+        newPhoneNumber: phone,
+        newPartySize: peopleCount,
+      });
+
+      navigate("/reservations/my", {
+        state: {
+          bookerName: name,
+          phoneNumber: phone,
+          pin: password,
+        },
+      });
+
       return;
     }
 
-    const requestBody = {
-      name,
-      phone,
-      peopleCount,
-      password,
-      privacyAgreement: isAgreed,
-    };
+    const newReservation = await createReservation({
+      boothId: booth.id,
+      bookerName: name,
+      phoneNumber: phone,
+      partySize: peopleCount,
+      pin: password,
+      privacyConsent: isAgreed,
+    });
 
-    console.log(requestBody);
-    alert("예약이 완료되었습니다!");};
+    navigate("/reservation-complete", {
+      state: {
+        reservation: newReservation,
+        booth,
+        pin: password,
+      },
+    });
+  } catch (error) {
+    console.error(error);
+
+    alert(
+      isEdit
+        ? "예약 수정에 실패했습니다."
+        : "예약 생성에 실패했습니다."
+    );
+  }
+};
+
+
 
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -59,13 +99,13 @@ import BottomNav from "../../../components/common/BottomNav";
       <main className="pt-[36px] overflow-y-auto no-scrollbar">
         <section className="px-[16px]">
           <ReservationCard
-            title={booth.title}
-            department={booth.department}
-            boothNumber={booth.boothNumber}
-            location={booth.location}
+            title={booth.name}
+            department={booth.organization}
+            boothNumber={booth.location}
+            location={booth.sector}
           />
 
-          <WaitingStatusCard count={waitingTeamCount} />
+          <WaitingStatusCard count={booth.waitingCount} />
         </section>
 
         <div className="mt-[36px] h-[12px] bg-[#EDEEF0]" />
@@ -177,7 +217,8 @@ import BottomNav from "../../../components/common/BottomNav";
 
             <div>
               <p className="text-caption text-[#4A5568]">
-                비밀번호 (선택)
+                비밀번호
+                <span className="text-[#FF5A36]"> *</span>
               </p>
 
               <input
@@ -245,7 +286,7 @@ import BottomNav from "../../../components/common/BottomNav";
                 mb-[36px]
               "
             >
-              예약 신청하기
+              {isEdit ? "예약 정보 수정하기" : "예약 신청하기"}
             </button>
           </div>
         </section>

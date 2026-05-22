@@ -108,7 +108,8 @@ function ReservationCheckPage() {
 
             <div className="py-[10px]">
               <p className="text-caption text-[#4A5568]">
-                비밀번호 (선택)
+                비밀번호
+                <span className="text-[#FF5A36]"> *</span>
               </p>
 
               <input

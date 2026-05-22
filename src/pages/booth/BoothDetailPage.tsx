@@ -1,18 +1,43 @@
 import { useEffect, useState } from "react";
-import { getBoothDetail } from "../../apis/booth";
+import { cancelReservation, getBoothDetail } from "../../apis/booth";
 import type { BoothDetailResponse } from "../../apis/types/booth";
 import MenuCard from "../../components/booth/MenuCard";
 import WaitingStatusCard from "../../components/booth/reservation/WaitingStatusCard";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
-import { useLocation, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 
 function BoothDetailPage() {
   const { id } = useParams();
   const location = useLocation();
+  const navigate = useNavigate();
   const [booth, setBooth] = useState<BoothDetailResponse | null>(null);
   const fromMyReservation = location.state?.fromMyReservation;
-  const reservationStatus = location.state?.reservationStatus;
+  const { reservation, reservationStatus, pin } = location.state ?? {};
+  const listBooth = location.state?.listBooth;
+  const waitingCount = listBooth?.waitingCount ?? booth?.waitingCount;
+
+const handleCancelReservation = async () => {
+  try {
+    await cancelReservation({
+      id: reservation.id,
+      bookerName: reservation.bookerName,
+      phoneNumber: reservation.phoneNumber,
+      pin,
+    });
+
+    navigate("/reservations/my", {
+      state: {
+        bookerName: reservation.bookerName,
+        phoneNumber: reservation.phoneNumber,
+        pin,
+      },
+    });
+  } catch (error) {
+    console.error("예약 취소 실패", error);
+    alert("예약 취소에 실패했습니다.");
+  }
+};
 
 
 useEffect(() => {
@@ -68,9 +93,9 @@ const getButtonText = () => {
 
           <div className="px-[16px] py-[20px]">
             <div className="flex items-center gap-[12px]">
-              <h1 className="text-heading-2 text-[#1F242C]">
+              <p className="text-heading-2 text-[#1F242C]">
                 {booth.name}
-              </h1>
+              </p>
 
               <span
                 className={`rounded-full px-[10px] py-[4px] text-body-2 ${
@@ -84,7 +109,7 @@ const getButtonText = () => {
             </div>
 
             <p className="mt-[16px] text-heading-3 text-[#4A5568]">
-              {booth.organization} · {booth.mapLocation.locationName} 부스 #{booth.id}
+              {booth.organization} · {booth.mapLocation.locationName} 부스 #{booth.location}
             </p>
 
             <p className="mt-[8px] text-body-2 text-[#4A5568]">
@@ -119,18 +144,51 @@ const getButtonText = () => {
           </div>
         </section>
 
+        {booth.isReservable && (
+        <>
         <div className="h-[12px] bg-[#EDEEF0]" />
 
         <section className="px-[16px] mt-[20px] mb-[20px]">
-          <WaitingStatusCard count={booth.waitingCount} />
+          <WaitingStatusCard count={waitingCount} />
 
+          {reservationStatus === "PENDING" ? (
+          <div className="mt-[6px] flex gap-[8px]">
+            <button
+              type="button"
+              onClick={handleCancelReservation}
+              className="h-[56px] w-[40%] rounded-[15px] bg-[#FF5A36] text-body-1 text-white"
+            >
+              예약 취소
+            </button>
+
+            <button
+              type="button"
+              disabled
+              className="h-[56px] flex-1 rounded-[15px] bg-[#C9CDD4] text-body-1 text-white"
+            >
+              대기 순서 {reservation.aheadOfMe + 1}번째
+            </button>
+          </div>
+        ) : (
           <button
             type="button"
-            className="mt-[6px] h-[58px] w-full rounded-[18px] bg-[#1E53FF] text-body-1 font-bold text-white"
+            onClick={() => {
+              if (getButtonText() !== "예약하기") return;
+
+              navigate(`/reservations/booths/${booth.id}`, {
+                state: {
+                  booth,
+                },
+              });
+            }}
+            className="mt-[6px] h-[56px] w-full rounded-[15px] bg-[#1E53FF] text-body-1 text-white"
           >
             {getButtonText()}
           </button>
+        )}
         </section>
+        </>
+        )}
       </main>
 
       <BottomNav />

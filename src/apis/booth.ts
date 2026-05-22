@@ -47,3 +47,81 @@ export const getMyReservations = async ({
 
   return response.data.data;
 };
+
+export const createReservation = async ({
+  boothId,
+  bookerName,
+  phoneNumber,
+  partySize,
+  pin,
+  privacyConsent,
+}: {
+  boothId: number;
+  bookerName: string;
+  phoneNumber: string;
+  partySize: number;
+  pin?: string;
+  privacyConsent: boolean;
+}) => {
+  const response = await axiosInstance.post(
+    `/api/reservations/booths/${boothId}`,
+    {
+      bookerName,
+      phoneNumber,
+      partySize,
+      pin,
+      privacyConsent,
+    }
+  );
+
+  return response.data.data;
+};
+
+export const cancelReservation = async ({
+  id,
+  bookerName,
+  phoneNumber,
+  pin,
+}: {
+  id: number;
+  bookerName: string;
+  phoneNumber: string;
+  pin?: string;
+}) => {
+  const response = await axiosInstance.patch(`/api/reservations/${id}/status`, {
+    bookerName,
+    phoneNumber,
+    pin,
+  });
+
+  return response.data.data;
+};
+
+export const updateReservation = async ({
+  id,
+  bookerName,
+  phoneNumber,
+  pin,
+  newBookerName,
+  newPhoneNumber,
+  newPartySize,
+}: {
+  id: number;
+  bookerName: string;
+  phoneNumber: string;
+  pin?: string;
+  newBookerName?: string;
+  newPhoneNumber?: string;
+  newPartySize?: number;
+}) => {
+  const response = await axiosInstance.patch(`/api/reservations/${id}`, {
+    bookerName,
+    phoneNumber,
+    pin,
+    newBookerName,
+    newPhoneNumber,
+    newPartySize,
+  });
+
+  return response.data.data;
+};

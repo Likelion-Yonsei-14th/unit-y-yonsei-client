@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
-import BoothCard from "../../../components/booth/BoothCard";
+import BoothCard, { type WaitingStatus } from "../../../components/booth/BoothCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
 import FilterChip from "../../../components/common/FilterChip";
@@ -10,7 +10,7 @@ import { getMyReservations } from "../../../apis/booth";
 
 type TabId = "2" | "3" | "4" | "reservation";
 
-type ReservationStatus = "PENDING" | "CANCELED" | "COMPLETED";
+type ReservationStatus = "PENDING" | "CANCELED" | "CANCELLED" | "COMPLETED";
 
 type MyReservationResponse = {
   id: number;
@@ -23,6 +23,8 @@ type MyReservationResponse = {
     sector: string;
     isFood: boolean;
     waitingCount: number;
+    representativeMenus: string[];
+    thumbnailUrl: string;
   };
 };
 
@@ -44,9 +46,10 @@ function MyReservationPage() {
 
   const filters = ["전체", "대기중", "예약 취소", "입장 완료"];
 
-  const statusLabelMap: Record<ReservationStatus, string> = {
+  const statusLabelMap: Record<ReservationStatus, WaitingStatus> = {
     PENDING: "대기중",
     CANCELED: "예약 취소",
+    CANCELLED: "예약 취소",
     COMPLETED: "입장 완료",
   };
 
@@ -124,19 +127,21 @@ function MyReservationPage() {
             filteredReservations.map((reservation) => (
                 <BoothCard
                 key={reservation.id}
-                title={reservation.name}
+                title={reservation.booth.name}
                 waitingStatus={statusLabelMap[reservation.status]}
-                department={reservation.organization}
-                boothNumber={`${reservation.location}`}
-                tags={reservation.representativeMenus}
-                location={reservation.sector}
-                imageUrl={reservation.thumbnailUrl}
+                department={reservation.booth.organization}
+                boothNumber={`${reservation.booth.location}`}
+                tags={reservation.booth.representativeMenus}
+                location=""
+                imageUrl={reservation.booth.thumbnailUrl}
                 showArrow
                 onClick={() =>
-                    navigate(`/booths/${reservation.boothId}`, {
+                    navigate(`/booths/${reservation.booth.id}`, {
                     state: {
                         fromMyReservation: true,
                         reservationStatus: reservation.status,
+                        reservation,
+                        pin,
                     },
                     })
                 }

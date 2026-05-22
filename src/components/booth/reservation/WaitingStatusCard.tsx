@@ -5,12 +5,12 @@ type WaitingStatusCardProps = {
 export default function WaitingStatusCard({
   count,
 }: WaitingStatusCardProps) {
+  const gaugePercent = Math.min((count / 20) * 100, 100);
   const getStatus = () => {
     if (count <= 5) {
       return {
         text: "여유",
         color: "#00C070",
-        gaugeWidth: "25%",
       };
     }
 
@@ -18,14 +18,12 @@ export default function WaitingStatusCard({
       return {
         text: "보통",
         color: "#FFB020",
-        gaugeWidth: "65%",
       };
     }
 
     return {
       text: "혼잡",
       color: "#FF5A36",
-      gaugeWidth: "100%",
     };
   };
 
@@ -62,7 +60,7 @@ export default function WaitingStatusCard({
         <div
           className="h-full rounded-full transition-all duration-300"
           style={{
-            width: status.gaugeWidth,
+            width: `${gaugePercent}%`,
             backgroundColor: status.color,
           }}
         />

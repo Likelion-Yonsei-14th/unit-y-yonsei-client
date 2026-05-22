@@ -36,7 +36,7 @@ function App() {
             <Route path="/more/review-submit" element={<ReviewSubmitPage />} />
             <Route path="/more/review-done" element={<ReviewDonePage />} />
             <Route path="/more/makers" element={<MakerPage />} />
-            <Route path="/reservation/:id" element={<ReservationFormPage />} />
+            <Route path="/reservations/booths/:id" element={<ReservationFormPage />} />
             <Route path="/reservation-complete" element={<ReservationCompletePage />} />
             <Route path="/reservations/check" element={<ReservationCheckPage />} />
             <Route path="/reservations/my" element={<MyReservationPage />} />

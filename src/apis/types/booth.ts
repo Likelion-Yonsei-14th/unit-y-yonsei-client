@@ -82,7 +82,6 @@ type ReservationStatus = "PENDING" | "CANCELED" | "COMPLETED";
 
 type MyReservationResponse = {
   id: number;
-  boothId: number;
   reservationNumber: number;
   bookerName: string;
   phoneNumber: string;
@@ -91,13 +90,15 @@ type MyReservationResponse = {
   createdAt: string;
   updatedAt: string;
   aheadOfMe: number;
-
-  name: string;
-  organization: string;
-  date: number;
-  sector: string;
-  location: number;
-  waitingCount: number;
-  representativeMenus: string[];
-  thumbnailUrl: string;
+  booth: {
+    id: number;
+    name: string;
+    organization: string;
+    date: number;
+    sector: string;
+    location: number;
+    waitingCount: number;
+    representativeMenus: string[];
+    thumbnailUrl: string;
+  };
 };
