@@ -38,6 +38,9 @@ function PerformanceListPage() {
   const [livePerformance, setLivePerformance] = useState<Performance | null>(null);
   const [isLoading, setIsLoading] = useState(true);
 
+  const [isStudentOpen, setIsStudentOpen] = useState(true);
+  const [isArtistOpen, setIsArtistOpen] = useState(true);
+
   useEffect(() => {
     const fetchPerformances = async () => {
       try {
@@ -83,6 +86,8 @@ function PerformanceListPage() {
     return matchDay && matchLocation;
   });
   
+  const studentPerformances = filteredPerformances.filter((perf) => perf.performanceCategory !== "ARTIST");
+  const artistPerformances = filteredPerformances.filter((perf) => perf.performanceCategory === "ARTIST");
 
   if (isLoading) {
     return <div className="flex h-screen items-center justify-center">로딩 중...</div>;
@@ -167,54 +172,101 @@ function PerformanceListPage() {
         </div>
 
         {/* 공연 리스트 섹션 */}
-        <section className="flex flex-col pt-4">
-          {filteredPerformances.map((perf) => {
-            const isLive = perf.performanceStatus === "ONGOING";
-            const isArtist = perf.performanceCategory === "ARTIST";
-
-            return(
-              <Link
-                key={perf.id}
-                to={`/performance/${perf.id}`}
-                className="block active:opacity-70 transition-opacity">
-                {isArtist ? (
-                  <div className="flex flex-col gap-[8px]">
-                    <ArtistCard
-                      performanceId={perf.id}
-                      artistNameKor={perf.performanceName}
-                      artistNameEng={perf.lineupName}
-                      isLive={isLive}
-                    />
-
-                  </div>
-                ) : (
-                  <div
-                    className={`flex w-full flex-col py-4 border-l-[4px] ${
-                      isLive ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]" : "border-[#868D9A] bg-white"
-                    }`}
-                    style={{
-                      borderImage: isLive ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' : 'none',
-                    }}
-                  >
-                    <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                      <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
-                      <PerformanceCard
-                        title={perf.performanceName}
-                        time={`${perf.startTime} ~ ${perf.endTime}`} 
-                        location={perf.locationName}
-                        tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]} // null 값 제거
-                        isLive={isLive}
-                      />
-
-                    </div>
-
-                  </div>
-                )}
-                </Link>
+        <section className="flex flex-col pt-4 pb-10">
+          
+          {/* 🎓 학생 공연 그룹 */}
+          {studentPerformances.length > 0 && (
+            <div className="flex flex-col w-full border-t-1 border-[#EDEEF0]">
+              {/* 학생 공연 토글 헤더 */}
+              <div className="flex items-center justify-between px-4 py-2 bg-white border-b-1 border-[#EDEEF0]">
+                <div className="text-heading-3 text-[#1F242C]">학생 공연</div>
+                <button onClick={() => setIsStudentOpen(!isStudentOpen)} className="active:opacity-70">
+                  <img
+                    src="/svg/Chevron_Down.svg"
+                    alt="toggle accordion"
+                    width={24}
+                    height={24}
+                    className={`transform transition-transform ${isStudentOpen ? "rotate-180" : ""}`}
+                  />
+                </button>
+              </div>
               
-            );
-          })}
-        </section>
+              {/* 학생 공연 리스트 본문 (isStudentOpen이 true일 때만 보임) */}
+              {isStudentOpen && (
+                <div className="flex flex-col px-4 pb-4">
+                  {studentPerformances.map((perf) => {
+                    const isLive = perf.performanceStatus === "ONGOING";
+                    return (
+                      <Link key={perf.id} to={`/performance/${perf.id}`} className="block active:opacity-70 transition-opacity">
+                        <div
+                          className={`flex w-full flex-col py-4 border-l-[4px] ${
+                            isLive ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]" : "border-[#868D9A] bg-white"
+                          }`}
+                          style={{
+                            borderImage: isLive ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' : 'none',
+                          }}
+                        >
+                          <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
+                            <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
+                            <PerformanceCard
+                              title={perf.performanceName}
+                              time={`${perf.startTime} ~ ${perf.endTime}`}
+                              location={perf.locationName}
+                              tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
+                              isLive={isLive}
+                            />
+                          </div>
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* 🎤 아티스트 공연 그룹 */}
+          {artistPerformances.length > 0 && (
+            <div className="flex flex-col w-full bg-gradient-to-b from-[#FFF0F8]/50 to-white mt-2 border-t-1 border-[#EDEEF0]">
+              {/* 아티스트 공연 토글 헤더 */}
+              <div className="flex items-center justify-between px-4 py-2 border-b-1 border-[#EDEEF0]">
+                <div className="text-heading-3 text-[#1F242C]">아티스트 공연</div>
+                <button onClick={() => setIsArtistOpen(!isArtistOpen)} className="active:opacity-70">
+                  <img
+                    src="/svg/Chevron_Down.svg"
+                    alt="toggle accordion"
+                    width={24}
+                    height={24}
+                    className={`transform transition-transform ${isArtistOpen ? "rotate-180" : ""}`}
+                  />
+                </button>
+              </div>
+              
+              {/* 아티스트 공연 리스트 본문 (isArtistOpen이 true일 때만 보임) */}
+              {isArtistOpen && (
+                <div className="flex flex-col px-4 gap-4 pb-6 pt-4">
+                  {artistPerformances.map((perf) => {
+                    const isLive = perf.performanceStatus === "ONGOING";
+                    return (
+                      <Link key={perf.id} to={`/performance/${perf.id}`} className="block active:opacity-70 transition-opacity">
+                        <div className="flex flex-col gap-[8px]">
+                          <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
+                          <ArtistCard
+                            performanceId={perf.id} 
+                            artistNameKor={perf.performanceName}
+                            artistNameEng={perf.lineupName}
+                            isLive={isLive}
+                          />
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          )}
+
+        </section>        
       </main>
 
       <BottomNav />
