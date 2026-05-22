@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import BoothCard, { type WaitingStatus } from "../../../components/booth/BoothCard";
+import BoothCard from "../../../components/booth/BoothCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
 import FilterChip from "../../../components/common/FilterChip";
@@ -9,16 +9,6 @@ import TabBar from "../../../components/common/TabBar";
 import SearchBar from "../../../components/common/SearchBar";
 import { getReservableBooths, searchBooths } from "../../../apis/booth";
 import type { ReservableBoothResponse } from "../../../apis/types/booth";
-
-type Booth = {
-  title: string;
-  location: string;
-  waiting: string;
-  waitingStatus: WaitingStatus;
-  department: string;
-  boothNumber: string;
-  tags: string[];
-};
 
 type TabId = "2" | "3" | "4" | "reservation";
 
