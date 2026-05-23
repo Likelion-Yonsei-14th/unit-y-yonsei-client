@@ -113,7 +113,6 @@ const filteredBooths = reservableBooths
     <div className="flex h-screen flex-col bg-white">
       <TopBar title="부스 예약" />
 
-      <div>
           <TabBar
             tabs={tabs}
             activeTab={activeTab}
@@ -126,7 +125,6 @@ const filteredBooths = reservableBooths
               setActiveTab(tab as TabId);
             }}
           />
-        </div>
       
       {activeTab !== "reservation" && (
         <div className="h-[4.125rem] bg-white px-[1rem] py-[1.25rem]">

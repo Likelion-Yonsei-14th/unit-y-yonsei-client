@@ -23,7 +23,7 @@ import PerformanceListPage from "./pages/performance/PerformanceListPage";
 function App() {
   return (
     <div className="min-h-screen bg-gray-100 flex justify-center">
-      <div className="w-full max-w-[430px] min-h-screen bg-white shadow-md">
+      <div className="w-full max-w-[430px] min-h-screen bg-white shadow-md pb-[60px]">
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Navigate to="/home" replace />} />
