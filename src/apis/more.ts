@@ -1,5 +1,5 @@
 // src/apis/more.ts
-import axiosInstance from './axiosInstance';
+import { axiosInstance } from './axiosInstance';
 import type{ 
   NoticeListResponse, 
   LostItemListResponse, 
