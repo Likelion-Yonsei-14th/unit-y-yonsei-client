@@ -47,7 +47,7 @@ function ReservationCheckPage() {
         }}
         />
 
-      <main className="flex-1 px-[16px] pt-[24px]">
+      <main className="flex-1 px-[16px] pt-[24px] pb-[83px]">
         <div className="mb-[16px] flex h-[63px] items-center rounded-[18px] border border-[#1E53FF] bg-[#E9EEFF] px-[24px]">
           <span className="mr-[10px] text-[15px]">👤</span>
           <p className="text-body-1">
