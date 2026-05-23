@@ -78,7 +78,7 @@ const formatKoreanTime = (dateString: string) => {
         title="예약 완료"
         showBackButton />
 
-      <main className="overflow-y-auto no-scrollbar pt-[26px] pb-[32px]">
+      <main className="overflow-y-auto no-scrollbar pt-[26px] pb-[83px]">
         <section className="flex flex-col items-center px-[16px]">
           <img
             src="/character/reservation-complete-character.svg"

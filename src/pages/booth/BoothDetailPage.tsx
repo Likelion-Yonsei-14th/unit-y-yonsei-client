@@ -100,7 +100,7 @@ const getButtonText = () => {
     <div className="flex h-screen flex-col bg-white">
       <TopBar title="부스 상세" showBackButton />
 
-      <main className="flex-1 overflow-y-auto no-scrollbar pb-[12px]">
+      <main className="flex-1 overflow-y-auto no-scrollbar pb-[83px]">
         <section>
           <div className="h-[260px] overflow-hidden bg-[#EDEEF0]">
             <img

@@ -113,7 +113,6 @@ const filteredBooths = reservableBooths
     <div className="flex h-screen flex-col bg-white">
       <TopBar title="부스 예약" />
 
-      <div>
           <TabBar
             tabs={tabs}
             activeTab={activeTab}
@@ -126,7 +125,6 @@ const filteredBooths = reservableBooths
               setActiveTab(tab as TabId);
             }}
           />
-        </div>
       
       {activeTab !== "reservation" && (
         <div className="h-[4.125rem] bg-white px-[1rem] py-[1.25rem]">
@@ -160,7 +158,7 @@ const filteredBooths = reservableBooths
       </div>
       )}
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px]">
+      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px] pb-[83px]">
          <div className="pb-6">
           {filteredBooths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">
