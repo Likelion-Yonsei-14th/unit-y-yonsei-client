@@ -26,8 +26,7 @@ function App() {
       <div className="w-full max-w-[430px] min-h-screen bg-white shadow-md">
         <BrowserRouter>
           <Routes>
-            <Route path="/" element={<Navigate to="/home" replace />} />
-            <Route path="/home" element={<Home />} />
+            <Route path="/" element={<Home />} />
             <Route path="/booth" element={<BoothList />} />
             <Route path="/reservation" element={<AvailableBoothListPage />} />
             <Route path="/performance" element={<PerformanceListPage />} />
