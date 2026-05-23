@@ -6,7 +6,7 @@ import PerformanceCard from "../../components/performance/PerformanceCard";
 import ArtistCard from "../../components/performance/ArtistCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
-import { getPerformances, getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
+import { getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 
 const DAY_TABS = [
@@ -21,9 +21,9 @@ const LOCATION_TABS = [
   { id: "dongmun", label: "동문광장" },
 ];
 
-const MAP_IMAGES: Record<string, string> = {
+const MAP_IMAGES: Record<string, string | undefined> = {
   songdo: "/performance/map-songdo.svg",
-  all: "/performance/map-sinchon-all.svg",
+  all: undefined,
   nocheon: "/performance/map-sinchon-nocheon.svg",
   dongmun: "/performance/map-sinchon-dongmun.svg",
 };
