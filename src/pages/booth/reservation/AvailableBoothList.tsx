@@ -158,7 +158,7 @@ const filteredBooths = reservableBooths
       </div>
       )}
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px]">
+      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px] pb-[83px]">
          <div className="pb-6">
           {filteredBooths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">

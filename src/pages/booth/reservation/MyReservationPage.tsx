@@ -112,7 +112,7 @@ function MyReservationPage() {
         ))}
       </div>
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px]">
+      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px] pb-[83px]">
         <div className="mb-[20px] flex flex-col gap-[12px]">
           {filteredReservations.length === 0 ? (
             <div className="flex flex-col items-center pt-[80px]">
