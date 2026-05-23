@@ -1,118 +1,113 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-import BoothCard, { type WaitingStatus } from "../../../components/booth/BoothCard";
+import BoothCard from "../../../components/booth/BoothCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
 import FilterChip from "../../../components/common/FilterChip";
 import { useNavigate } from "react-router-dom";
 import TabBar from "../../../components/common/TabBar";
 import SearchBar from "../../../components/common/SearchBar";
+import { getFestivalDay, getReservableBooths, postBoothClick, searchBooths } from "../../../apis/booth";
+import type { ReservableBoothResponse } from "../../../apis/types/booth";
 
-type TabId = "songdo" | "sinchon1" | "sinchon2" | "reservation";
-type Booth = {
-  title: string;
-  location: string;
-  waiting: string;
-  waitingStatus: WaitingStatus;
-  department: string;
-  boothNumber: string;
-  tags: string[];
-};
-
-const booths: Booth[] = [
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "B-07",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "한글탑",
-    waiting: "대기 1팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "H-07",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "B-05",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "대기중",
-    department: "사회학과",
-    boothNumber: "B-09",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "입장 완료",
-    department: "사회학과",
-    boothNumber: "B-10",
-    tags: ["파전", "막걸리"],
-  },
-  {
-    title: "호프 한잔",
-    location: "백양로",
-    waiting: "대기 2팀",
-    waitingStatus: "예약 취소",
-    department: "사회학과",
-    boothNumber: "B-11",
-    tags: ["파전", "막걸리"],
-  },
-];
+type TabId = "2" | "3" | "4" | "reservation";
 
 function AvailableBoothListPage() {
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState<TabId>("songdo");
+  const [searchtext, setSearchtext] = useState("");
+  const [activeTab, setActiveTab] = useState<TabId | null>(null);
 
   const [selectedFilters, setSelectedFilters] = useState<Record<TabId, string>>({
-    songdo: "전체",
-    sinchon1: "전체",
-    sinchon2: "전체",
-    reservation: "전체",
+    "2": "전체",
+    "3": "전체",
+    "4": "전체",
+    "reservation": "전체",
   })
 
-  const selectedFilter = selectedFilters[activeTab];
+  useEffect(() => {
+  const fetchFestivalDay = async () => {
+    try {
+      const day = await getFestivalDay();
+      setActiveTab(String(day) as TabId);
+    } catch (error) {
+      console.error("축제 날짜 조회 실패", error);
+      setActiveTab("2");
+    }
+  };
 
-  const filteredBooths =
-    selectedFilter === "전체"
-      ? booths
-      : activeTab === "reservation"
-        ? booths.filter((booth) => booth.waitingStatus === selectedFilter)
-        : booths.filter((booth) => booth.location === selectedFilter);
+  fetchFestivalDay();
+}, []);
 
-   const tabs = [
-    { id: "songdo", label: "5/27 송도" },
-    { id: "sinchon1", label: "5/28 신촌" },
-    { id: "sinchon2", label: "5/29 신촌" },
+  const selectedFilter = activeTab ? selectedFilters[activeTab] : "전체";    const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
+
+  useEffect(() => {
+    const fetchReservableBooths = async () => {
+      try {
+        if (searchtext.trim()) {
+          const data = await searchBooths(searchtext.trim());
+
+          const filteredData = data
+            .filter((booth) => booth.isReservable)
+            .filter((booth) => booth.date === Number(activeTab))
+            .filter((booth) =>
+              selectedFilter === "전체" ? true : booth.sector === selectedFilter
+            );
+
+          setReservableBooths(filteredData);
+          return;
+        }
+
+        const data = await getReservableBooths();
+        setReservableBooths(data);
+      } catch (error) {
+        console.error("예약 가능 부스 목록 조회 실패", error);
+      }
+    };
+
+    fetchReservableBooths();
+  }, [activeTab, selectedFilter, searchtext]);
+
+const filteredBooths = reservableBooths
+  .filter((booth) =>
+    activeTab === "reservation" ? true : booth.date === Number(activeTab)
+  )
+  .filter((booth) =>
+    selectedFilter === "전체" ? true : booth.sector === selectedFilter
+  );
+   
+  const tabs = [
+    { id: "2", label: "5/27 송도" },
+    { id: "3", label: "5/28 신촌" },
+    { id: "4", label: "5/29 신촌" },
     { id: "reservation", label: "내 예약" },
   ];
 
   const filterMap: Record<TabId, string[]> = {
-    songdo: [],
-    sinchon1: ["전체", "백양로", "한글탑"],
-    sinchon2: ["전체", "백양로", "한글탑"],
-    reservation: ["전체", "대기중", "예약 취소", "입장 완료"],
+    "2": [],
+    "3": ["전체", "백양로", "한글탑"],
+    "4": ["전체", "백양로", "한글탑"],
+    "reservation": ["전체", "대기중", "예약 취소", "입장 완료"],
   }
 
-  const currentFilters = filterMap[activeTab];
-  
-  const [searchtext, setSearchtext] = useState("");
+  const currentFilters = activeTab ? filterMap[activeTab] : [];  
+  if (!activeTab) return null;  
+
+  const handleBoothClick = async (
+  booth: ReservableBoothResponse
+) => {
+  try {
+    await postBoothClick(booth.id);
+  } catch (error) {
+    console.error("부스 클릭 로그 저장 실패", error);
+  }
+
+  navigate(`/booths/${booth.id}`, {
+    state: {
+      listBooth: booth,
+    },
+  });
+};
+
 
   return (
     <div className="flex h-screen flex-col bg-white">
@@ -122,7 +117,14 @@ function AvailableBoothListPage() {
           <TabBar
             tabs={tabs}
             activeTab={activeTab}
-            onTabChange={(tab) => setActiveTab(tab as TabId)}
+            onTabChange={(tab) => {
+              if (tab === "reservation") {
+                navigate("/reservations/check");
+                return;
+              }
+
+              setActiveTab(tab as TabId);
+            }}
           />
         </div>
       
@@ -158,23 +160,42 @@ function AvailableBoothListPage() {
       </div>
       )}
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide px-[1rem]">
+      <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px]">
+         <div className="pb-6">
+          {filteredBooths.length === 0 ? (
+            <div className="flex flex-col items-center pt-10">
+              <img
+                src="/character/no-result-character.svg"
+                alt=""
+                className="w-[148px] h-[150px]"
+              />
+
+              <p className="mt-4 text-heading-2 text-[#4A5568]">
+                검색 결과가 없어요
+              </p>
+
+              <p className="mt-1 text-caption text-[#9CA3AF]">
+                다른 키워드로 검색해보세요
+              </p>
+            </div>
+          ) : (
         <div className="mb-[1.25rem] flex flex-col gap-[0.75rem]">
           {filteredBooths.map((booth) => (
             <BoothCard
-              key={booth.boothNumber}
-              title={booth.title}
-              waiting={activeTab === "reservation" ? undefined :booth.waiting}
-              waitingStatus={
-                activeTab === "reservation" ? booth.waitingStatus : undefined
-              }
-              department={booth.department}
-              boothNumber={booth.boothNumber}
-              tags={booth.tags}
+              key={booth.id}
+              title={booth.name}
+              waiting={activeTab === "reservation" ? undefined : `대기 ${booth.waitingCount}팀`}
+              department={booth.organization}
+              boothNumber={`${booth.location}`}
+              tags={booth.representativeMenus}
+              location={booth.sector}
               showArrow
-              onClick={() => navigate(`/booths/${booth.boothNumber}`)}
+              onClick={() => handleBoothClick(booth)}
             />
           ))}
+        </div>
+          )}
+          
 
           {activeTab === "reservation" && (
           <div className="mb-[10px] px-[1rem] text-center">

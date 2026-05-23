@@ -1,19 +1,76 @@
+import { useLocation, useNavigate } from "react-router-dom";
 import ReservationCompleteCard from "../../../components/booth/reservation/ReservationCompleteCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
+import { cancelReservation } from "../../../apis/booth";
 
 function ReservationCompletePage() {
-  const reservation = {
-    boothName: "치킨 세상",
-    department: "경영학과",
-    boothNumber: "B-07",
-    waitingOrder: 2,
-    name: "홍길동",
-    phone: "010-0000-0000",
-    peopleCount: 2,
-    date: "5월 27일",
-    time: "14:30",
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const { reservation, booth, pin } = location.state ?? {};
+
+  if (!reservation || !booth) return null;
+
+  const maskName = (name: string) => {
+  if (name.length <= 1) return name;
+
+  return name[0] + "*".repeat(name.length - 1);
+};
+
+const maskPhoneNumber = (phone: string) => {
+  const numbers = phone.replace(/-/g, "");
+
+  if (numbers.length !== 11) return phone;
+
+  return `${numbers.slice(0, 3)}-****-${numbers.slice(7)}`;
+};
+
+const formatKoreanTime = (dateString: string) => {
+  return new Date(`${dateString}Z`).toLocaleTimeString("ko-KR", {
+    timeZone: "Asia/Seoul",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  });
+};
+
+  const reservationInfo = {
+    boothName: reservation.boothName ?? booth.name,
+    department: booth.organization,
+    boothNumber: `${booth.location}`,
+    waitingOrder: reservation.aheadOfMe + 1,
+    name: maskName(reservation.bookerName),
+    phone: maskPhoneNumber(reservation.phoneNumber),
+    peopleCount: reservation.partySize,
+    date: `${booth.date}일차`,
+    time: formatKoreanTime(reservation.createdAt),
   };
+  
+  const handleCancelReservation = async () => {
+  try {
+    await cancelReservation({
+      id: reservation.id,
+      bookerName: reservation.bookerName,
+      phoneNumber: reservation.phoneNumber,
+      pin,
+    });
+
+    alert("예약이 취소되었습니다.");
+
+    navigate("/reservations/reservations", {
+      state: {
+        bookerName: reservation.bookerName,
+        phoneNumber: reservation.phoneNumber,
+        pin,
+      },
+    });
+  } catch (error) {
+    console.error("예약 취소 실패", error);
+    alert("예약 취소에 실패했습니다.");
+  }
+};
+  
 
   return (
     <div className="flex flex-col h-screen bg-white">
@@ -29,9 +86,9 @@ function ReservationCompletePage() {
             className="h-[128px] w-[147px]"
           />
 
-          <h1 className="mt-[16px] text-heading-1 text-[#1E53FF]">
-            대기 순서 {reservation.waitingOrder}번째
-          </h1>
+          <p className="mt-[16px] text-heading-1 text-[#1E53FF]">
+            대기 순서 {reservationInfo.waitingOrder}번째
+          </p>
 
           <div className="mt-[24px] w-full rounded-[14px] border border-[#1E53FF] bg-[#E9EEFF] px-[24px] py-[20px] text-center">
             <p className="text-body-1">
@@ -45,19 +102,43 @@ function ReservationCompletePage() {
         <div className="mt-[36px] h-[12px] bg-[#EDEEF0]" />
 
         <section className="px-[16px] pt-[35px]">
-          <ReservationCompleteCard reservation={reservation} />
+          <ReservationCompleteCard reservation={reservationInfo} />
 
           <div className="mt-[24px] flex gap-[12px]">
-            <button className="h-[56px] px-[20px] py-[8px] flex-1 rounded-[18px] bg-[#1E53FF] text-heading-3 text-white">
+            <button
+              onClick={() =>
+                navigate(`/reservations/booths/${booth.id}`, {
+                  state: {
+                    booth,
+                    reservation,
+                    isEdit: true,
+                    pin,
+                  },
+                })
+              }
+              className="h-[56px] px-[20px] py-[8px] flex-1 rounded-[18px] bg-[#1E53FF] text-heading-3 text-white"
+            >
               예약 정보 수정
             </button>
 
-            <button className="h-[56px] px-[20px] py-[8px] flex-1 rounded-[18px] bg-[#FFF0EC] text-heading-3 text-[#FF5A36]">
+            <button 
+              onClick={handleCancelReservation}
+              className="h-[56px] px-[20px] py-[8px] flex-1 rounded-[18px] bg-[#FFF0EC] text-heading-3 text-[#FF5A36]">
               예약 취소
             </button>
           </div>
 
-          <button className="mt-[12px] h-[56px] w-full rounded-[15px] bg-[#EDEEF0] text-heading-3 mb-[36px]">
+          <button 
+          onClick={() =>
+            navigate("/reservations/my", {
+              state: {
+                bookerName: reservation.bookerName,
+                phoneNumber: reservation.phoneNumber,
+                pin,
+              },
+            })
+          }
+          className="mt-[12px] h-[56px] w-full rounded-[15px] bg-[#EDEEF0] text-heading-3 mb-[36px]">
             예약 목록으로
           </button>
         </section>

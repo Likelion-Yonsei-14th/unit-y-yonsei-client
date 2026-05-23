@@ -162,13 +162,10 @@ function PerformanceListPage() {
               ))}
             </div>
           )}
-          <MapAccordion title="공연 장소 안내 지도">
-            <img
-              src={currentMap}
-              alt="공연 장소 안내 지도"
-              className="w-full object-cover"
-            />
-          </MapAccordion>
+          <MapAccordion
+            title="공연 안내 지도"
+            imageSrc={currentMap}
+          />
         </div>
 
         {/* 공연 리스트 섹션 */}

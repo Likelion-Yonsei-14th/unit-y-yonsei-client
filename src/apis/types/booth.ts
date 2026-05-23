@@ -14,24 +14,14 @@ export type BoothResponse = {
   instagram: string;
   isReservable: boolean;
   account: string;
-  locationId: number;
   profileComplete: boolean;
-  waitingCount: number;
-};
 
-export type BoothListResponse = {
-  success: boolean;
-  data: BoothResponse[];
-  error: {
-    code: string;
-    message: string;
-  } | null;
-};
-
-
-export type BoothDetailResponse = BoothResponse & {
   representativeMenus: string[];
+  waitingCount: number;
   thumbnailUrl: string;
+  isFoodTruck: boolean;
+  notice: string;
+
   mapLocation: {
     id: number;
     locationName: string;
@@ -46,13 +36,62 @@ export type BoothDetailResponse = BoothResponse & {
     createdAt: string;
     updatedAt: string;
   };
-  isFoodTruck: boolean;
-  notice: string;
 };
+
+export type BoothListResponse = {
+  success: boolean;
+  data: BoothResponse[];
+  error: {
+    code: string;
+    message: string;
+  } | null;
+};
+
+
+export type BoothDetailResponse = BoothResponse;
 
 export type BoothDetailApiResponse = {
   success: boolean;
   data: BoothDetailResponse;
+  error: {
+    code: string;
+    message: string;
+  } | null;
+};
+
+export interface ReservableBoothResponse {
+  id: number;
+  name: string;
+  organization: string;
+  description: string;
+  date: number;
+  openTime: string;
+  closeTime: string;
+  sector: string;
+  location: number;
+  status: string;
+  isFood: boolean;
+  waitingCount: number;
+  representativeMenus: string[];
+  thumbnailUrl: string;
+  isFoodTruck: boolean;
+  notice: string;
+}
+
+export type MenuResponse = {
+  id: number;
+  boothId: number;
+  name: string;
+  description: string;
+  price: number;
+  imageUrl: string;
+  isSoldOut: boolean;
+  displayOrder: number;
+};
+
+export type MenuListResponse = {
+  success: boolean;
+  data: MenuResponse[];
   error: {
     code: string;
     message: string;

@@ -7,7 +7,7 @@ import BoothCard from "../../components/booth/BoothCard";
 import BottomNav from "../../components/common/BottomNav";
 import { useNavigate } from "react-router-dom";
 import MapAccordion from "../../components/common/MapAccordion";
-import { getBooths } from "../../apis/booth";
+import { getBooths, getFestivalDay, postBoothClick, searchBooths } from "../../apis/booth";
 import type { BoothResponse } from "../../apis/types/booth";
 
 
@@ -38,13 +38,50 @@ const LOCATION_CHIPS: Record<string, { id: string; label: string }[]> = {
 };
 
 function BoothList() {
-  const [activeTab, setActiveTab] = useState("2");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
   const [activeLocation, setActiveLocation] = useState("all");
   const [booths, setBooths] = useState<BoothResponse[]>([]);
+  const [activeTab, setActiveTab] = useState<string | null>(null);
+
+  const mapImage =
+    !activeTab || activeTab === "2"
+      ? undefined
+      : activeLocation === "백양로"
+        ? "/map/map-b.svg"
+        : activeLocation === "한글탑"
+          ? "/map/map-h.svg"
+          : undefined;
+
+  useEffect(() => {
+  const fetchFestivalDay = async () => {
+    try {
+      const day = await getFestivalDay();
+      setActiveTab(String(day));
+    } catch (error) {
+      console.error("축제 날짜 조회 실패", error);
+      setActiveTab("2");
+    }
+  };
+
+  fetchFestivalDay();
+}, []);
 
   const navigate = useNavigate();
+
+  const handleBoothClick = async (booth: BoothResponse) => {
+  try {
+    await postBoothClick(booth.id);
+  } catch (error) {
+    console.error("부스 클릭 로그 저장 실패", error);
+  }
+
+  navigate(`/booths/${booth.id}`, {
+    state: {
+      listBooth: booth,
+    },
+  });
+};
 
   function handleTabChange(tab: string) {
     setActiveTab(tab);
@@ -54,6 +91,8 @@ function BoothList() {
 
   useEffect(() => {
     const fetchBooths = async () => {
+      if (!activeTab) return;
+
       try {
 
         const sector =
@@ -62,11 +101,28 @@ function BoothList() {
             : activeLocation === "all"
               ? undefined
               : activeLocation;
+
+        if (searchQuery.trim()) {
+        const data = await searchBooths(searchQuery.trim());
+
+        const filteredData = data
+        .filter((booth) => booth.date === Number(activeTab))
+        .filter((booth) =>
+          sector ? booth.sector === sector : true
+        )
+        .filter((booth) =>
+          activeFilter === "all"
+            ? true
+            : booth.isFoodTruck === (activeFilter === "foodtruck")
+        );
+        setBooths(filteredData);
+        return;
+      }
               
         const data = await getBooths({
           date: Number(activeTab),
           sector,
-          isFood:
+          isFoodTruck:
             activeFilter === "all"
               ? undefined
               : activeFilter === "foodtruck",
@@ -79,13 +135,12 @@ function BoothList() {
     };
 
     fetchBooths();
-  }, [activeTab, activeLocation, activeFilter]);
+  }, [activeTab, activeLocation, activeFilter, searchQuery]);
 
-  const locationChips = LOCATION_CHIPS[activeTab] ?? [];
+  const locationChips = activeTab ? LOCATION_CHIPS[activeTab] ?? [] : [];
 
-  const filteredBooths = booths.filter((booth) =>
-    booth.name.toLowerCase().includes(searchQuery.toLowerCase())
-  );
+  if (!activeTab) return null;
+
 
   return (
     <div className="flex flex-col h-screen bg-white">
@@ -109,7 +164,10 @@ function BoothList() {
 
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
 
-          <MapAccordion/>
+          <MapAccordion
+            title="부스 안내 지도"
+            imageSrc={mapImage}
+          />
         </div>
 
         <div className="px-5 pt-3 pb-3 flex gap-2">
@@ -124,7 +182,7 @@ function BoothList() {
         </div>
 
         <div className="px-5 pb-6">
-          {filteredBooths.length === 0 ? (
+          {booths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">
               <img
                 src="/character/no-result-character.svg"
@@ -142,16 +200,22 @@ function BoothList() {
             </div>
           ) : (
             <div className="flex flex-col gap-2">
-              {filteredBooths.map((booth) => (
+              {booths.map((booth) => (
                 <BoothCard
                   key={booth.id}
                   title={booth.name}
-                  waiting={`대기 ${booth.waitingCount}팀`}
+                  waiting={
+                    booth.isReservable
+                      ? `대기 ${booth.waitingCount}팀`
+                      : undefined
+                  }
                   department={booth.organization}
                   boothNumber={`${booth.location}`}
-                  tags={booth.isFood ? ["음식"] : ["부스"]}
+                  tags={booth.representativeMenus}
                   location={booth.sector}
-                  onClick={() => navigate(`/booths/${booth.id}`)}
+                  imageUrl={booth.thumbnailUrl}
+                  showArrow
+                  onClick={() => handleBoothClick(booth)}
                 />
               ))}
             </div>
