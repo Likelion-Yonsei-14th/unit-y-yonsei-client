@@ -63,10 +63,25 @@ function Home() {
                     isLive
                 />
                 ) : (
-                <div className="rounded-[0.88rem] bg-white p-5 text-body-2 text-[#8A8F9C]">
-                    현재 진행 중인 공연이 없습니다.
+                <div className="flex w-full h-[96px] overflow-hidden rounded-[14px] bg-white shadow-[0_1px_4px_rgba(0,0,0,0.08)]">
+                  <div className="flex w-[80px] shrink-0 items-center justify-center bg-[#F1EEFF]">
+                    <img
+                      src="/performance/jellyu-pose-5.svg"
+                      alt=""
+                      className="h-[78px] w-[60px] object-contain"
+                    />
+                  </div>
+
+                  <div className="flex flex-1 flex-col justify-center px-[20px]">
+                    <p className="text-body-1">
+                      지금은 진행 중인 공연이 없어요
+                    </p>
+                    <p className="mt-[8px] text-caption text-[#4A5568]">
+                      조만간 멋진 공연들이 찾아올 예정이니 기다려 주세요!
+                    </p>
+                  </div>
                 </div>
-                )}
+              )}
                 </section>
 
                 <div className="h-[0.75rem] bg-[#EDEEF0]" />

@@ -35,6 +35,24 @@ function BoothCard({
     "입장 완료": "bg-[#E0FFF3] text-[#00C070]",
   };
 
+  const getWaitingStyle = (waiting?: string) => {
+  if (!waiting) {
+    return "bg-[#FFF8E0] text-[#FFB020]";
+  }
+
+  const count = Number(waiting.replace(/[^0-9]/g, ""));
+
+  if (count <= 5) {
+    return "bg-[#E0FFF3] text-[#00C070]";
+  }
+
+  if (count <= 8) {
+    return "bg-[#FFF8E0] text-[#FFB020]";
+  }
+
+  return "bg-[#FFF0EC] text-[#FF5A36]";
+};
+
   return (
     <div
       onClick={onClick}
@@ -74,7 +92,16 @@ function BoothCard({
             )}
 
             {waiting && (
-              <span className="ml-[0.25rem] rounded-full bg-[#FFF8E0] px-[0.5rem] py-[0.06rem] text-label text-[#FFB020]">
+              <span
+                className={`
+                  ml-[0.25rem]
+                  rounded-full
+                  px-[0.5rem]
+                  py-[0.06rem]
+                  text-label
+                  ${getWaitingStyle(waiting)}
+                `}
+              >
                 {waiting}
               </span>
             )}
