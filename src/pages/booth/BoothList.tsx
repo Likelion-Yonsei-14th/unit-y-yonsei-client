@@ -149,7 +149,7 @@ function BoothList() {
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
 
       <div className="flex-1 overflow-y-auto scrollbar-hide">
-        <div className="px-5 pt-4 flex flex-col gap-3">
+        <div className="px-4 pt-4 flex flex-col gap-3">
           {locationChips.length > 0 && (
             <div className="flex gap-2">
               {locationChips.map((chip) => (
@@ -171,7 +171,7 @@ function BoothList() {
           />
         </div>
 
-        <div className="px-5 pt-3 pb-3 flex gap-2">
+        <div className="px-4 pt-3 pb-3 flex gap-2">
           {FILTER_CHIPS.map((chip) => (
             <FilterChip
               key={chip.id}
@@ -183,7 +183,7 @@ function BoothList() {
         </div>
         </div>
 
-        <div className="px-5 pb-6">
+        <div className="px-4 pb-6">
           {booths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">
               <img
