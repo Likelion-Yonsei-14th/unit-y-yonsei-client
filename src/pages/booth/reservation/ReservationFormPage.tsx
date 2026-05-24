@@ -219,6 +219,7 @@ import { useLocation, useNavigate } from "react-router-dom";
                   onClick={handleDecrease}
                   disabled={!isDecreaseActive}
                   className={`
+                    shrink-0
                     flex
                     h-[33px]
                     w-[33px]
@@ -233,7 +234,7 @@ import { useLocation, useNavigate } from "react-router-dom";
                   -
                 </button>
 
-                <span className="text-heading-3">
+                <span className="w-[24px] text-center text-heading-3">
                   {peopleCount}
                 </span>
 
@@ -241,6 +242,7 @@ import { useLocation, useNavigate } from "react-router-dom";
                   type="button"
                   onClick={handleIncrease}
                   className="
+                    shrink-0
                     flex
                     h-[33px]
                     w-[33px]

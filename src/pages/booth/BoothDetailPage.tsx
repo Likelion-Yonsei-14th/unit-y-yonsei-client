@@ -102,11 +102,11 @@ const getButtonText = () => {
         <TopBar title="부스 상세" showBackButton />
       </div>
 
-      <main className="flex-1 overflow-y-auto no-scrollbar pb-[83px]">
+      <main className="flex-1 overflow-y-auto no-scrollbar pb-[160px]">
         <section>
           <div className="h-[260px] overflow-hidden bg-[#EDEEF0]">
             <img
-              src={booth.thumbnailUrl || "/character/booth-character.svg"}
+              src={booth.thumbnailUrl || "/home/no-image.svg"}
               alt=""
               className="h-full w-full object-cover"
             />
@@ -165,16 +165,21 @@ const getButtonText = () => {
             ))}
           </div>
         </section>
-      </main>
 
-      {booth.isReservable && (
+        {booth.isReservable && (
         <>
         <div className="h-[12px] bg-[#EDEEF0]" />
 
         <section className="px-[16px] mt-[20px] mb-[20px]">
           <WaitingStatusCard count={waitingCount} />
+        </section>
+        </>
+        )}
+      </main>
 
-          {reservationStatus === "PENDING" ? (
+    {booth.isReservable && (
+      <div className="fixed bottom-[83px] left-0 right-0 z-30 bg-white px-[16px] py-[8px]">
+      {reservationStatus === "PENDING" ? (
           <div className="mt-[6px] flex gap-[8px]">
             <button
               type="button"
@@ -216,9 +221,8 @@ const getButtonText = () => {
             {getButtonText()}
           </button>
         )}
-        </section>
-        </>
-        )}
+      </div>
+    )}
 
       <BottomNav />
     </div>
