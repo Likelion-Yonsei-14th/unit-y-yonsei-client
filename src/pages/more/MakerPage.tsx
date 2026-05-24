@@ -11,8 +11,8 @@ const MEMBERS: { role: string; names: string[]; highlightAll?: boolean }[] = [
 
 export default function MakerPage() {
   return (
-    <div className="flex flex-col h-screen bg-[#EDEEF0]">
-      <div className="bg-white shrink-0">
+    <div className="min-h-dvh bg-white bg-[#EDEEF0]">
+      <div className="sticky top-0 z-20 bg-white">
         <TopBar title="만든이들" showBackButton />
       </div>
 

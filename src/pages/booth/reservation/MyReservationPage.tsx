@@ -82,8 +82,9 @@ function MyReservationPage() {
         );
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar title="부스 예약" />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="부스 예약" />
 
       <TabBar
         tabs={tabs}
@@ -110,6 +111,8 @@ function MyReservationPage() {
             onClick={() => setSelectedFilter(filter)}
           />
         ))}
+      </div>
+
       </div>
 
       <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px] pb-[83px]">

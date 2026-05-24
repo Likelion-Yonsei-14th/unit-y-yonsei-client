@@ -49,8 +49,9 @@ function ReservationCheckPage() {
   }
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar title="부스 예약" />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="부스 예약" />
 
       <TabBar
         tabs={tabs}
@@ -65,7 +66,8 @@ function ReservationCheckPage() {
         });
         }}
         />
-
+      </div>
+      
       <main className="flex-1 px-[16px] pt-[24px] pb-[83px]">
         <div className="mb-[16px] flex h-[63px] items-center rounded-[18px] border border-[#1E53FF] bg-[#E9EEFF] px-[24px]">
           <span className="mr-[10px] text-[15px]">👤</span>

@@ -38,11 +38,11 @@ export const InformationMainPage = () => {
   };
 
   return (
-    <div className="flex flex-col h-screen ">
+     <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="정보" showBackButton />
+      </div>
       
-      {/* 1. 상단 바 */}
-      <TopBar title="정보" showBackButton />
-
       {/* 메인 스크롤 영역 (상/하단바 제외 남은 영역 꽉 채우기) */}
       <main className="flex-1 overflow-y-auto pb-[80px] pb-[83px]"> {/* 하단바 높이만큼 하단 여백(pb) 확보 */}
         

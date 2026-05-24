@@ -91,12 +91,14 @@ function PerformanceListPage() {
   const artistPerformances = filteredPerformances.filter((perf) => perf.performanceCategory === "ARTIST");
 
   if (isLoading) {
-    return <div className="flex h-screen items-center justify-center">로딩 중...</div>;
+    return <div className="flex min-h-dvh items-center justify-center">로딩 중...</div>;
   }
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar title="공연" />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="공연" />
+      </div>
       <TabBar
           tabs={DAY_TABS}
           activeTab={activeDay}

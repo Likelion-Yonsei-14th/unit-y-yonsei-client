@@ -40,17 +40,18 @@ export default function BarrierFree() {
   };
 
   if (isLoading) {
-    return <div className="flex h-screen items-center justify-center">정보를 불러오는 중...</div>;
+    return <div className="min-h-dvh items-center justify-center">정보를 불러오는 중...</div>;
   }
 
   // 서버 데이터 중 guideMapImageUrl이 있는 첫 번째 이미지를 지도로 사용 (없으면 기본 이미지)
   const currentMapImage = infos.find((info) => info.guideMapImageUrl)?.guideMapImageUrl || defaultMapImage;  
 
   return (
-    <div className="w-full h-screen bg-white flex flex-col">
-      {/* TopBar */}
-      <TopBar title="배리어프리 안내" showBackButton={true} />
-
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="배리어프리 안내" showBackButton={true} />
+      </div>
+      
       {/* Main Content */}
       <div className="flex-1 overflow-y-auto px-[16px] pb-[83px]">
         <div className="py-[1rem]">
