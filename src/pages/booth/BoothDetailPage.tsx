@@ -189,13 +189,6 @@ const getButtonText = () => {
               예약 취소
             </button>
 
-            {isCancelModalOpen && (
-              <CancelConfirmModal
-                onCancel={handleCancelReservation}
-                onKeep={() => setIsCancelModalOpen(false)}
-              />
-            )}
-
             <button
               type="button"
               disabled
@@ -223,7 +216,6 @@ const getButtonText = () => {
         )}
       </div>
     )}
-
       <BottomNav />
     </div>
   );

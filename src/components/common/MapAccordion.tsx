@@ -113,6 +113,9 @@ export default function MapAccordion({
               bg-white
               p-[12px]
             "
+            style={{
+              touchAction: "pan-x pan-y pinch-zoom",
+            }}
           >
             <button
               type="button"
@@ -130,7 +133,10 @@ export default function MapAccordion({
             <img
               src={imageSrc}
               alt={title}
-              className="w-full object-contain"
+              className="w-[1200px] max-w-none object-contain"
+              style={{
+                touchAction: "pinch-zoom",
+              }}
             />
           </div>
         </div>
