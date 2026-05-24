@@ -16,12 +16,12 @@ export default function MakerPage() {
         <TopBar title="만든이들" showBackButton />
       </div>
 
-      <div className="flex-1 overflow-y-auto">
+      <div className="flex-1 overflow-y-auto  pb-[83px]">
         <div className="bg-white flex flex-col">
 
           {/* 배너 */}
           <div
-            className="relative flex flex-col justify-end items-center gap-[24px] w-full px-[20px] py-[56px] overflow-hidden pb-[83px]"
+            className="relative flex flex-col justify-end items-center gap-[24px] w-full px-[20px] py-[56px] overflow-hidden"
             style={{ background: "linear-gradient(99.85deg, #1E53FF 0%, #7052FF 100%)" }}
           >
             {/* 로고 + 설명 */}

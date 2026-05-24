@@ -3,25 +3,32 @@ import { ServiceCard } from '../../components/service/ServiceCard';
 import TopBar from '../../components/common/TopBar';
 import BottomNav from '../../components/common/BottomNav';
 import chevronRight from '../../../public/svg/Chevron_Right_MD.svg'; // 공지사항 꺾쇠 아이콘
+import { useEffect, useState } from 'react';
+import { getNotices } from '../../apis/more';
+import type { Notice } from '../../apis/types/more';
 
-
-// 연동 전 임시 Mock Data
 const mockData = {
-  noticeList: [
-    { id: 1, title: "우천 시 일정 변경 공지", createdAt: "2026.05.10", isNew: true },
-    { id: 2, title: "우천 시 일정 변경 공지", createdAt: "2026.05.10", isNew: false },
-    { id: 3, title: "우천 시 일정 변경 공지", createdAt: "2026.05.10", isNew: false }
-  ],
   supportServiceList: [
-    { id: 1, title: "분실물 안내", description: "습득 분실물 확인" },
-    { id: 2, title: "배리어프리 이동 동선", description: "휠체어 이동 약자 안내 지도" },
-    { id: 3, title: "만족도 평가 및 리뷰", description: "대동제 웹서비스가 만족스러우셨나요?" },
-    { id: 4, title: "만든이들", description: "IT창업동아리 멋쟁이사자처럼 연세 14기 🦁" }
+    { id: 1, title: "분실물 안내", description: "습득 분실물 확인", thumbnail: "/public/character/no-result-character.svg" },
+    { id: 2, title: "배리어프리 이동 동선", description: "휠체어 이동 약자 안내 지도", thumbnail: "/public/character/barrier-free-character.svg" },
+    { id: 3, title: "만족도 평가 및 리뷰", description: "대동제 웹서비스가 만족스러우셨나요?", thumbnail: "/public/character/review-character.svg" },
+    { id: 4, title: "만든이들", description: "IT창업동아리 멋쟁이사자처럼 연세 14기 🦁", thumbnail: "/public/character/maker-character.svg" }
   ]
 };
 
 export const InformationMainPage = () => {
   const navigate = useNavigate();
+  const [notices, setNotices] = useState<Notice[]>([]);
+
+  useEffect(() => {
+  getNotices()
+    .then((res) => {
+      setNotices(res.data.slice(0, 3));
+    })
+    .catch((error) => {
+      console.error("공지사항을 불러오지 못했습니다.", error);
+    });
+}, []);
 
   const serviceRoutes: Record<number, string> = {
     1: '/more/lost-found',
@@ -43,7 +50,10 @@ export const InformationMainPage = () => {
         <section className="bg-white px-[16px] pt-[12px] pb-[12px]">
           <div className="flex items-center justify-between mb-[16px]">
             <h2 className="text-heading-2">공지사항</h2>
-            <button className="flex items-center text-body-1 text-[#1E53FF]">
+            <button
+              onClick={() => navigate("/more/notices")}
+              className="flex items-center text-body-1 text-[#1E53FF]"
+            >
               전체보기
               <svg className="w-[16px] h-[16px] ml-[2px]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -52,34 +62,27 @@ export const InformationMainPage = () => {
           </div>
 
           <div className="flex flex-col">
-            {mockData.noticeList.map((notice) => (
-              <div 
-                key={notice.id} 
-                className= "flex flex-col py-[16px] border-b border-[#EDEEF0]"
-              >
-                <div className="flex items-center justify-between w-full mb-[2px]">
-                  <div className="flex items-center gap-[8px]">
-                    {/* isNew가 true일 때만 NEW 뱃지 표시 */}
-                    {notice.isNew && (
-                      <span className="px-[6px] py-[2px] text-label text-[#1E53FF] bg-[#E9EEFF] rounded-full">
-                        NEW
-                      </span>
-                    )}
-                    <span className="text-heading-3">{notice.title}</span>
-                  </div>
-                
-                  {/* 꺾쇠 아이콘 */}
-                  <img
-                    src={chevronRight}
-                    alt="이동"
-                    className="w-[24px] h-[24px]"
-                  />
-                </div>
-
-                <span className="text-caption text-[#4A5568]">{notice.createdAt}</span>
-                
+            {notices.map((notice) => (
+          <div
+            key={notice.id}
+            className="flex flex-col py-[16px] border-b border-[#EDEEF0]"
+          >
+            <div className="flex items-center justify-between w-full mb-[2px]">
+              <div className="flex items-center gap-[8px]">
+                {notice.isPinned && (
+                  <span className="px-[6px] py-[2px] text-label text-[#1E53FF] bg-[#E9EEFF] rounded-full">
+                    PIN
+                  </span>
+                )}
+                <span className="text-heading-3">{notice.title}</span>
               </div>
-            ))}
+
+              <img src={chevronRight} alt="이동" className="w-[24px] h-[24px]" />
+            </div>
+
+            <span className="text-caption text-[#4A5568]">{notice.date}</span>
+          </div>
+        ))}
           </div>
         </section>
 
@@ -93,6 +96,7 @@ export const InformationMainPage = () => {
                 key={service.id}
                 title={service.title}
                 description={service.description}
+                thumbnail={service.thumbnail}
                 onClick={() => serviceRoutes[service.id] ? navigate(serviceRoutes[service.id]) : undefined}
               />
             ))}

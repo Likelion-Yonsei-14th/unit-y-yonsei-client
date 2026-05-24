@@ -1,29 +1,50 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import TopBar from "../../components/common/TopBar";
 import BottomNav from "../../components/common/BottomNav";
-import mapImage from "../../assets/map2.png";
+import defaultMapImage from "../../assets/map2.png";
+
+import { getBarrierFreeInfos } from "../../apis/more";
+import type { BarrierFreeInfo } from "../../apis/types/more";
 
 export default function BarrierFree() {
   const [isOpen, setIsOpen] = useState(false);
 
-  const facilities = [
-    {
-      icon: "🚗",
-      title: "주차 공간",
-      description: "신촌캠퍼스 정문 주차장 내 장애인 전용 주차 구역",
-    },
-    {
-      icon: "🚻",
-      title: "화장실",
-      description: "백양로 인근 학생회관 1층 장애인 화장실 이용 가능",
-    },
-    {
-      icon: "🎪",
-      title: "관람 구역",
-      description: "메인 무대 앞 휠체어 전용 관람 구역 마련",
-    },
-  ];
+// 서버 데이터를 담을 State 추가
+  const [infos, setInfos] = useState<BarrierFreeInfo[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  // 화면이 켜질 때 API 호출
+  useEffect(() => {
+    getBarrierFreeInfos()
+      .then((res) => {
+        if (res.success) {
+          // displayOrder(정렬 순서)에 맞게 정렬해서 세팅
+          const sortedData = res.data.sort((a, b) => a.displayOrder - b.displayOrder);
+          setInfos(sortedData);
+        }
+      })
+      .catch((err) => console.error("배리어프리 정보를 불러오지 못했습니다.", err))
+      .finally(() => setIsLoading(false));
+  }, []);
+
+  // FacilityType에 맞는 이모지 반환 함수
+  const getFacilityIcon = (type: string) => {
+    switch (type) {
+      case "TOILET": return "🚻";
+      case "PARKING": return "🚗";
+      case "VIEWING_AREA": return "🎪";
+      case "RAMP": return "♿";
+      default: return "✅";
+    }
+  };
+
+  if (isLoading) {
+    return <div className="flex h-screen items-center justify-center">정보를 불러오는 중...</div>;
+  }
+
+  // 서버 데이터 중 guideMapImageUrl이 있는 첫 번째 이미지를 지도로 사용 (없으면 기본 이미지)
+  const currentMapImage = infos.find((info) => info.guideMapImageUrl)?.guideMapImageUrl || defaultMapImage;  
 
   return (
     <div className="w-full h-screen bg-white flex flex-col">
@@ -52,7 +73,7 @@ export default function BarrierFree() {
             <div className="bg-white border border-[#EDEEF0] rounded-[0.875rem] overflow-hidden relative">
               <div className="bg-[#E8E8E8] aspect-video flex items-center justify-center w-full h-full">
                 <img
-                  src={mapImage}
+                  src={currentMapImage}
                   alt="배리어프리 안내 지도"
                   className="w-full h-full object-cover cursor-zoom-in"
                   onClick={() => setIsOpen(true)}
@@ -87,23 +108,29 @@ export default function BarrierFree() {
               배리어프리 시설
             </p>
             <div className="bg-white space-y-0">
-              {facilities.map((facility, index) => (
-                <div
-                  key={index}
-                  // 2. 마지막 인덱스 검사 조건을 지우고 모든 항목에 border-b가 생기도록 수정
-                  className="px-[6px] py-[10px] flex flex-col gap-[0.25rem] border-b border-[#EDEEF0]"
-                >
+              {infos.lenght > 0 ? (
+                infos.map((info) => (
+                  <div
+                    key={info.id}
+                    className="px-[6px] py-[10px] flex flex-col gap-[0.25rem] border-b border-[#EDEEF0]"
+                  >
+                
                   <div className="flex items-center gap-[0.25rem]">
-                    <span>{facility.icon}</span>
+                    <span>{getFacilityIcon(info.facilityType)}</span>
                     <p className="text-heading-3 text-[#0D0F12]">
-                      {facility.title}
+                      {info.title}
                     </p>
                   </div>
                   <p className="text-body-2 text-[#4A5568] font-regular">
-                    {facility.description}
+                    {info.description}
                   </p>
                 </div>
-              ))}
+              ))
+              ) : (
+                <div className="py-10 text-center text-body-2 text-gray-500">
+                  등록된 배리어프리 시설 정보가 없습니다.
+                </div>
+                )}
             </div>
           </div>
         </div>
@@ -136,7 +163,7 @@ export default function BarrierFree() {
           
           <div className="w-full h-full p-4 flex items-center justify-center">
             <img
-              src={mapImage}
+              src={currentMapImage}
               alt="배리어프리 안내 지도 확대"
               className="max-w-full max-h-full object-contain rounded-[0.5rem]"
               onClick={(e) => e.stopPropagation()}
