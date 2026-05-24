@@ -36,6 +36,10 @@ function PerformanceDetailPage() {
   const [setlists, setSetlists] = useState<PerformanceSetlist[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
+  const formatTime = (time: string) => {
+    return time.slice(0, 5);
+  };
+
   // 데이터 통합 로드
   useEffect(() => {
     const fetchAllData = async () => {
@@ -107,7 +111,7 @@ function PerformanceDetailPage() {
         <TopBar title="공연 상세" showBackButton />
       </div>
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
+      <main className="flex-1 overflow-y-auto scrollbar-hide pb-[100px]">
         <div className="sticky top-4 z-50 px-4">
           <div
             className={`transition-all duration-500 ${
@@ -148,7 +152,7 @@ function PerformanceDetailPage() {
               <div className="text-heading-3 text-[#4A5568]">{detailData.locationName}</div>
               <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568]">
                 <img src="/performance/icon-clock.svg" alt="시계" />
-                <span>{detailData.startTime} ~ {detailData.endTime}</span>
+                <span>{formatTime(detailData.startTime)} ~ {formatTime(detailData.endTime)}</span>
               </div>
 
               <div className="flex flex-col gap-1">
