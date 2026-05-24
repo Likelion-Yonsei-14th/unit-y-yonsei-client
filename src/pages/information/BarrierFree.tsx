@@ -108,7 +108,7 @@ export default function BarrierFree() {
               배리어프리 시설
             </p>
             <div className="bg-white space-y-0">
-              {infos.lenght > 0 ? (
+              {infos.length > 0 ? (
                 infos.map((info) => (
                   <div
                     key={info.id}
@@ -122,7 +122,7 @@ export default function BarrierFree() {
                     </p>
                   </div>
                   <p className="text-body-2 text-[#4A5568] font-regular">
-                    {info.description}
+                    {info.content}
                   </p>
                 </div>
               ))
