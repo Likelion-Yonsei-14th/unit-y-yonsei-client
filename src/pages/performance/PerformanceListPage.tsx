@@ -35,23 +35,24 @@ function PerformanceListPage() {
   const [activeLocation, setActiveLocation] = useState("all");
 
   const [performances, setPerformances] = useState<Performance[]>([]);
-  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
+  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);  const [isLoading, setIsLoading] = useState(true);
 
   const [isStudentOpen, setIsStudentOpen] = useState(true);
   const [isArtistOpen, setIsArtistOpen] = useState(true);
+
 
   useEffect(() => {
     const fetchPerformances = async () => {
       try {
         const [listResult, currentResult] = await Promise.all([
           getPerformanceTimetable(),
-          getCurrentPerformance()
+          getCurrentPerformance(),
         ]);
 
-        if (currentResult) setLivePerformance(currentResult);
-        if (listResult) setPerformances(listResult);
+        const current = currentResult[0]?.performance ?? null;
+        setLivePerformance(current);
 
+        if (listResult) setPerformances(listResult);
       } catch (error) {
         console.error("데이터를 불러오지 못했습니다.", error);
       } finally {
@@ -96,14 +97,14 @@ function PerformanceListPage() {
   return (
     <div className="flex h-screen flex-col bg-white">
       <TopBar title="공연" />
-
-      <main className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
-        {/* 날짜 탭바 */}
-        <TabBar
+      <TabBar
           tabs={DAY_TABS}
           activeTab={activeDay}
           onTabChange={handleDayChange}
         />
+      <main className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
+        {/* 날짜 탭바 */}
+        
 
         {/* 라이브 공연 섹션 */}
         {livePerformance && (

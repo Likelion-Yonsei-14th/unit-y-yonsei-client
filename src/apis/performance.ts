@@ -11,7 +11,7 @@ export const getPerformances = async () => {
 // 현재 공연 조회 API
 
 export const getCurrentPerformance = async () => {
-  const response = await axiosInstance.get<CurrentPerformanceResponse>('https://api.jellyu-yonsei.com/api/performances/current');
+  const response = await axiosInstance.get<CurrentPerformanceResponse>('https://api.jellyu-yonsei.com/api/performances/live-stages');
   return response.data.data;
 };
 
@@ -25,7 +25,7 @@ export const getPerformanceDetail = async (id: number) => {
 // 공연 셋리스트 목록 조회 API
 
 export const getPerformanceSetlist = async (id: number) => {
-  const response = await axiosInstance.get<PerformanceSetlistResponse>(`https://api.jellyu-yonsei.com/api/performances/${id}/setlist`);
+  const response = await axiosInstance.get<PerformanceSetlistResponse>(`https://api.jellyu-yonsei.com/api/performances/${id}/setlists`);
   return response.data.data;
 };
 

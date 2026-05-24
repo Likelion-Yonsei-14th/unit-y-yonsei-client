@@ -25,9 +25,15 @@ export type PerformanceResponse = {
   error: { code: string; message: string } | null;
 }
 
+export type LivePerformance = {
+  source: string;
+  performance: Performance;
+};
+
+
 export type CurrentPerformanceResponse = {
   success: boolean;
-  data: Performance | null; 
+  data: LivePerformance[];
   error: { code: string; message: string } | null;
 }
 
