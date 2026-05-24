@@ -176,9 +176,9 @@ function PerformanceListPage() {
           
           {/* 🎓 학생 공연 그룹 */}
           {studentPerformances.length > 0 && (
-            <div className="flex flex-col w-full border-t-1 border-[#EDEEF0]">
+            <div className="flex flex-col w-full">
               {/* 학생 공연 토글 헤더 */}
-              <div className="flex items-center justify-between px-4 py-2 bg-white border-b-1 border-[#EDEEF0]">
+              <div className="flex items-center justify-between px-4 py-2 bg-white">
                 <div className="text-heading-3 text-[#1F242C]">학생 공연</div>
                 <button onClick={() => setIsStudentOpen(!isStudentOpen)} className="active:opacity-70">
                   <img
