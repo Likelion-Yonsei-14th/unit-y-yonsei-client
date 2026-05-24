@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const banners = [
   {
@@ -56,6 +56,16 @@ function HomeBanner() {
       movePrev();
     }
   };
+
+  useEffect(() => {
+  const interval = setInterval(() => {
+    setCurrentIndex((prev) =>
+      prev === banners.length - 1 ? 0 : prev + 1
+    );
+  }, 2000);
+
+  return () => clearInterval(interval);
+}, []);
 
   return (
     <div
