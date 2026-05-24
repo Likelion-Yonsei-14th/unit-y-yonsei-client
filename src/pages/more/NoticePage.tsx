@@ -65,11 +65,13 @@ function NoticePage() {
     // isPinned가 true인 것을 위로 올림
     .sort((a, b) => (b.isPinned ? 1 : 0) - (a.isPinned ? 1 : 0));
 
-  if (isLoading) return <div className="flex min-h-screen items-center justify-center">로딩 중...</div>;
+  if (isLoading) return <div className="flex min-h-dvh items-center justify-center">로딩 중...</div>;
 
   return (
-    <div className="flex flex-col min-h-screen">
-      <TopBar title="공지사항" showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="공지사항" showBackButton />
+      </div>
 
       <TabBar tabs={tabs} activeTab={activeTab} onTabChange={handleTabChange} />
 

@@ -72,7 +72,7 @@ useEffect(() => {
  
 if (!booth) {
   return (
-    <div className="flex h-screen flex-col bg-white">
+    <div className="min-h-dvh bg-white">
       <TopBar title="부스 상세" showBackButton />
       <div className="flex flex-1 items-center justify-center text-body-2 text-[#4A5568]">
         불러오는 중...
@@ -93,8 +93,10 @@ const getButtonText = () => {
 };
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar title="부스 상세" showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="부스 상세" showBackButton />
+      </div>
 
       <main className="flex-1 overflow-y-auto no-scrollbar pb-[83px]">
         <section>

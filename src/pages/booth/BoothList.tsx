@@ -143,9 +143,10 @@ function BoothList() {
 
 
   return (
-    <div className="flex flex-col h-screen bg-white">
-      <TopBar title="부스" />
-      <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="부스" />
+        <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
 
       <div className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
         <div className="px-5 pt-4 flex flex-col gap-3">
@@ -179,6 +180,7 @@ function BoothList() {
               onClick={() => setActiveFilter(chip.id)}
             />
           ))}
+        </div>
         </div>
 
         <div className="px-5 pb-6">

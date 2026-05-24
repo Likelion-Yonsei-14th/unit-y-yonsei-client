@@ -14,7 +14,7 @@ function TopBar({
   const navigate = useNavigate();
 
   return (
-    <header className="sticky top-0 z-50 h-[3.625rem] bg-white flex items-center justify-between px-[16px] py-[20px]">
+    <header className="h-[3.625rem] bg-white flex items-center justify-between px-[16px] py-[20px]">
       <div className="w-[1.5rem] h-[1.5rem] flex items-center justify-center">
         {showBackButton && (
           <button type="button" onClick={() => navigate(-1)}>

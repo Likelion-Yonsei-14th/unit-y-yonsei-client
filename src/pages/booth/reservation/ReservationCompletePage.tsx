@@ -73,11 +73,13 @@ const formatKoreanTime = (dateString: string) => {
   
 
   return (
-    <div className="flex flex-col h-screen bg-white">
-      <TopBar 
-        title="예약 완료"
-        showBackButton />
-
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar 
+          title="예약 완료"
+          showBackButton />
+      </div>
+      
       <main className="overflow-y-auto no-scrollbar pt-[26px] pb-[83px]">
         <section className="flex flex-col items-center px-[16px]">
           <img

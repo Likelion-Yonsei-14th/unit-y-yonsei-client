@@ -11,7 +11,7 @@ type TabBarProps = {
 
 export default function TabBar({ tabs, activeTab, onTabChange }: TabBarProps) {
   return (
-    <div className="flex sticky top-[58px] z-40 bg-white border-b border-[#EDEEF0]">
+    <div className="flex bg-white border-b border-[#EDEEF0]">
       {tabs.map((tab) => {
         const isActive = activeTab === tab.id;
 

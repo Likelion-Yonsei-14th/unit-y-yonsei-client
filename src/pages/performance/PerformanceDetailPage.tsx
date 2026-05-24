@@ -96,14 +96,16 @@ function PerformanceDetailPage() {
     }
   };
 
-  if (isLoading) return <div className="flex h-screen items-center justify-center">정보를 불러오는 중입니다...</div>;
-  if (!detailData) return <div className="flex h-screen items-center justify-center">공연 정보를 찾을 수 없습니다.</div>;
+  if (isLoading) return <div className="flex min-h-dvh items-center justify-center">정보를 불러오는 중입니다...</div>;
+  if (!detailData) return <div className="flex min-h-dvh items-center justify-center">공연 정보를 찾을 수 없습니다.</div>;
 
   const tags = [detailData.hashtag1, detailData.hashtag2, detailData.hashtag3].filter(Boolean) as string[];
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar title="공연 상세" showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="공연 상세" showBackButton />
+      </div>
 
       <main className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
         <div className="sticky top-4 z-50 px-4">
