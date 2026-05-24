@@ -8,10 +8,12 @@ export type Notice = {
   hasImage: boolean;
   imageUrl: string | null;
   isPinned: boolean;
-  category: string;
+  category: "BLUERUN" | "BOOTH" | "PERFORMANCE" | "OTHERS";
   viewCount: number;
   performanceId: number | null;
   boothId: number | null;
+  instagramUrl: string;
+
 }
 
 export type NoticeListResponse = {
