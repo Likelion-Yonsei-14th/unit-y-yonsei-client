@@ -26,14 +26,25 @@ const maskPhoneNumber = (phone: string) => {
   return `${numbers.slice(0, 3)}-****-${numbers.slice(7)}`;
 };
 
-const formatKoreanTime = (dateString: string) => {
-  return new Date(`${dateString}Z`).toLocaleTimeString("ko-KR", {
-    timeZone: "Asia/Seoul",
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-  });
-};
+  const formatKoreanTime = (dateString: string) => {
+    return new Date(`${dateString}Z`).toLocaleTimeString("ko-KR", {
+      timeZone: "Asia/Seoul",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+    });
+  };
+
+  const formatBoothDate = (day: number) => {
+    const dateMap: Record<number, string> = {
+      1: "5/26",
+      2: "5/27",
+      3: "5/28",
+      4: "5/29",
+    };
+
+    return `${day}일차(${dateMap[day] ?? ""})`;
+  };
 
   const reservationInfo = {
     boothName: reservation.boothName ?? booth.name,
@@ -43,10 +54,10 @@ const formatKoreanTime = (dateString: string) => {
     name: maskName(reservation.bookerName),
     phone: maskPhoneNumber(reservation.phoneNumber),
     peopleCount: reservation.partySize,
-    date: `${booth.date}일차`,
+    date: formatBoothDate(Number(booth.date)),
     time: formatKoreanTime(reservation.createdAt),
   };
-  
+
   const handleCancelReservation = async () => {
     try {
       await cancelReservation({
@@ -79,7 +90,7 @@ const formatKoreanTime = (dateString: string) => {
           title="예약 완료"
           showBackButton />
       </div>
-      
+
       <main className="overflow-y-auto no-scrollbar pt-[26px] pb-[83px]">
         <section className="flex flex-col items-center px-[16px]">
           <img
@@ -89,7 +100,7 @@ const formatKoreanTime = (dateString: string) => {
           />
 
           <p className="mt-[16px] text-heading-1 text-[#1E53FF]">
-            대기 순서 {reservationInfo.waitingOrder}번째
+            내 대기 순서 {reservationInfo.waitingOrder}번째
           </p>
 
           <div className="mt-[24px] w-full rounded-[14px] border border-[#1E53FF] bg-[#E9EEFF] px-[24px] py-[20px] text-center">

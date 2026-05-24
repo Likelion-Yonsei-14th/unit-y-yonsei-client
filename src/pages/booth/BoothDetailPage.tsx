@@ -165,8 +165,9 @@ const getButtonText = () => {
             ))}
           </div>
         </section>
+      </main>
 
-        {booth.isReservable && (
+      {booth.isReservable && (
         <>
         <div className="h-[12px] bg-[#EDEEF0]" />
 
@@ -218,7 +219,6 @@ const getButtonText = () => {
         </section>
         </>
         )}
-      </main>
 
       <BottomNav />
     </div>
