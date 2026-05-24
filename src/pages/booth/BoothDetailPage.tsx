@@ -19,27 +19,31 @@ function BoothDetailPage() {
   const [menus, setMenus] = useState<MenuResponse[]>([]);
   const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
 
-const handleCancelReservation = async () => {
-  try {
-    await cancelReservation({
-      id: reservation.id,
-      bookerName: reservation.bookerName,
-      phoneNumber: reservation.phoneNumber,
-      pin,
-    });
+  const formatTime = (time: string) => {
+    return time.slice(0, 5);
+  };
 
-    navigate("/reservations/my", {
-      state: {
+  const handleCancelReservation = async () => {
+    try {
+      await cancelReservation({
+        id: reservation.id,
         bookerName: reservation.bookerName,
         phoneNumber: reservation.phoneNumber,
         pin,
-      },
-    });
-  } catch (error) {
-    console.error("예약 취소 실패", error);
-    alert("예약 취소에 실패했습니다.");
-  }
-};
+      });
+
+      navigate("/reservations/my", {
+        state: {
+          bookerName: reservation.bookerName,
+          phoneNumber: reservation.phoneNumber,
+          pin,
+        },
+      });
+    } catch (error) {
+      console.error("예약 취소 실패", error);
+      alert("예약 취소에 실패했습니다.");
+    }
+  };
 
 
 useEffect(() => {
@@ -130,7 +134,7 @@ const getButtonText = () => {
             </p>
 
             <p className="mt-[8px] text-body-2 text-[#4A5568]">
-              ◷ {booth.openTime} - {booth.closeTime}
+              ◷ {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
             </p>
 
             <p className="mt-[12px] text-body-2">
