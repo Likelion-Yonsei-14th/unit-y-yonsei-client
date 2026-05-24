@@ -105,8 +105,7 @@ function PerformanceDetailPage() {
     <div className="flex h-screen flex-col bg-white">
       <TopBar title="공연 상세" />
 
-      <main className="flex-1 overflow-y-auto scrollbar-hide pb-10">
-        {/* 토스트 메시지 */}
+      <main className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
         <div className="sticky top-4 z-50 px-4">
           <div
             className={`transition-all duration-500 ${

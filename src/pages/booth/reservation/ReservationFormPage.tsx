@@ -96,7 +96,7 @@ const handleSubmit = async () => {
         title="예약하기" 
         showBackButton />
 
-      <main className="pt-[36px] overflow-y-auto no-scrollbar">
+      <main className="pt-[36px] overflow-y-auto no-scrollbar pb-[83px]">
         <section className="px-[16px]">
           <ReservationCard
             title={booth.name}

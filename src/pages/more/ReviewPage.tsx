@@ -26,7 +26,7 @@ export default function ReviewPage() {
     <div className="flex flex-col min-h-screen bg-white">
       <TopBar title="만족도 평가" showBackButton />
 
-      <div className="flex-1 flex flex-col items-center py-[40px] gap-[60px] overflow-y-auto">
+      <div className="flex-1 flex flex-col items-center py-[40px] gap-[60px] overflow-y-auto pb-[83px]">
         {/* 별점 */}
         <div className="flex flex-col items-center w-full">
           <div className="h-[66px] flex items-center justify-center">
