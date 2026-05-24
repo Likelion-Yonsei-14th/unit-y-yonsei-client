@@ -3,7 +3,9 @@ import { axiosInstance } from './axiosInstance';
 import type{ 
   NoticeListResponse, 
   LostItemListResponse, 
-  BarrierFreeListResponse 
+  BarrierFreeListResponse, 
+  ReviewResponse,
+  ReviewRequest
 } from './types/more';
 
 const BASE_URL = 'https://api.jellyu-yonsei.com/api';
@@ -36,4 +38,13 @@ export const getBarrierFreeInfos = async (facilityType?: string) => {
     
   const response = await axiosInstance.get<BarrierFreeListResponse>(url);
   return response.data;
+};
+
+export const postReview = async (body: ReviewRequest) => {
+  const response = await axiosInstance.post<ReviewResponse>(
+    "https://api.jellyu-yonsei.com/api/info/reviews",
+    body
+  );
+
+  return response.data.data;
 };

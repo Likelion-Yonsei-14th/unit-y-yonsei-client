@@ -37,7 +37,6 @@ function LostFoundCard({ item }: { item: LostItem }) {
             loading="lazy"
           />
         </div>
-        {/* ------------------------- */}
 
         <div className="flex flex-1 flex-col gap-[8px] h-full items-start justify-center p-[12px]">
           
@@ -85,14 +84,13 @@ export default function LostFound() {
       .finally(() => setIsLoading(false));
   }, []);
 
-  // State(lostItems)를 필터링
-  const filteredItems = useMemo(
+    const filteredItems = useMemo(
     () =>
       lostItems.filter(
         (item) =>
           item.name.includes(searchTerm) || item.location.includes(searchTerm),
       ),
-    [searchTerm],
+    [lostItems, searchTerm],
   );
 
   if (isLoading) {

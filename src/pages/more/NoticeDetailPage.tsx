@@ -6,7 +6,7 @@ import BottomNav from '../../components/common/BottomNav';
 import { getNotices } from '../../apis/more';
 import type { Notice } from '../../apis/types/more';
 
-export default function NoticeDetailPage() {
+function NoticeDetailPage() {
   const { id } = useParams();
   const location = useLocation();
 
@@ -67,7 +67,6 @@ export default function NoticeDetailPage() {
         <div className="px-[16px] pt-[24px] pb-[20px] bg-white">
           <button
             type="button"
-            onClick={() => window.open(mockNotice.instagramUrl, '_blank')}
             className="w-full h-[56px] rounded-[15px] flex items-center justify-center gap-[10px] text-white"
             style={{ background: 'linear-gradient(to right, #7052FF, #FF40A5)' }}
           >
@@ -82,3 +81,5 @@ export default function NoticeDetailPage() {
     </div>
   );
 }
+
+export default NoticeDetailPage;

@@ -20,7 +20,7 @@ const tabs = [
 const filterChips = ['전체', '부스', '공연'];
 
 
-export default function NoticePage() {
+function NoticePage() {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('5/26');
   const [activeFilter, setActiveFilter] = useState('전체');
@@ -120,3 +120,5 @@ export default function NoticePage() {
     </div>
   );
 }
+
+export default NoticePage;

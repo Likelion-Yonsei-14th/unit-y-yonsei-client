@@ -56,3 +56,20 @@ export type BarrierFreeListResponse = {
   data: BarrierFreeInfo[];
   error: { code: string; message: string } | null;
 }
+
+export type ReviewRequest = {
+  rating: number;
+  content: string;
+};
+
+export type ReviewResponse = {
+  success: boolean;
+  data: {
+    id: number;
+    rating: number;
+    content: string;
+    instagramUrl: string;
+    createdAt: string;
+  };
+  error: { code: string; message: string } | null;
+};
