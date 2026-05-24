@@ -17,6 +17,7 @@ import ReservationCheckPage from "./pages/booth/reservation/ReservationCheckPage
 import MyReservationPage from "./pages/booth/reservation/MyReservationPage";
 import PerformanceDetailPage from "./pages/performance/PerformanceDetailPage";
 import PerformanceListPage from "./pages/performance/PerformanceListPage";
+import NoticePage from "./pages/more/NoticePage";
 
 
 
@@ -39,6 +40,7 @@ function App() {
             <Route path="/more/lost-found" element={<LostFound />} />
             <Route path="/more/barrier-free" element={<BarrierFree />} />
             <Route path="/more" element={<InformationMainPage />} />
+            <Route path="/more/notices" element={<NoticePage />} />
             <Route path="/more/review" element={<ReviewPage />} />
             <Route path="/more/review-submit" element={<ReviewSubmitPage />} />
             <Route path="/more/review-done" element={<ReviewDonePage />} />

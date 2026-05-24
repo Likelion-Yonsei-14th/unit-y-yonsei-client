@@ -38,7 +38,10 @@ export default function ReviewPage() {
                 key={i}
                 onClick={() => {
                   setRating(i);
-                  navigate("/more/review-submit");
+
+                  navigate("/more/review-submit", {
+                    state: { rating: i },
+                  });
                 }}
                 className="p-[1px]"
               >

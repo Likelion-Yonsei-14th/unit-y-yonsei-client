@@ -1,11 +1,35 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import TopBar from "../../components/common/TopBar";
 import BottomNav from "../../components/common/BottomNav";
+import { postReview } from "../../apis/more";
 
 export default function ReviewSubmitPage() {
   const navigate = useNavigate();
   const [feedback, setFeedback] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const location = useLocation();
+  const rating = location.state?.rating ?? 5;
+
+  const handleSubmit = async () => {
+    if (isSubmitting) return;
+
+    try {
+      setIsSubmitting(true);
+
+      await postReview({
+        rating: rating,
+        content: feedback,
+      });
+
+      navigate("/more/review-done");
+    } catch (error) {
+      console.error("리뷰 제출 실패", error);
+      alert("리뷰 제출에 실패했습니다.");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   return (
     <div className="flex flex-col h-screen bg-white">
@@ -57,15 +81,19 @@ export default function ReviewSubmitPage() {
         </div>
 
         <button
-          onClick={() => navigate("/more/review-done")}
+          onClick={handleSubmit}
+          disabled={isSubmitting}
           className="
             w-full h-[56px]
             rounded-[15px]
             bg-[#1E53FF]
             flex items-center justify-center shrink-0
+            disabled:bg-[#C9CDD4]
           "
         >
-          <span className="text-heading-3 text-white">제출하기</span>
+          <span className="text-heading-3 text-white">
+            {isSubmitting ? "제출 중..." : "제출하기"}
+          </span>
         </button>
       </div>
 

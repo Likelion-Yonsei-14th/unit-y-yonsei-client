@@ -1,83 +1,56 @@
-﻿import { useMemo, useState } from "react";
+﻿import { useEffect, useMemo, useState } from "react";
 import BottomNav from "../../components/common/BottomNav";
 import SearchBar from "../../components/common/SearchBar";
 import TopBar from "../../components/common/TopBar";
 
-type LostItem = {
-  id: string;
-  title: string;
-  location: string;
-  timestamp: string;
-  isNew?: boolean;
-};
+import { getLostItems } from "../../apis/more";
+import type { LostItem } from "../../apis/types/more";
 
 
-const LOST_ITEMS: LostItem[] = [
-  {
-    id: "1",
-    title: "검정 크로스백",
-    location: "백양로 푸드트럭 앞",
-    timestamp: "05.21 14:32 등록",
-    isNew: true,
-  },
-  {
-    id: "2",
-    title: "파란 여행 가방",
-    location: "중앙도서관 앞",
-    timestamp: "05.20 18:10 등록",
-  },
-  {
-    id: "3",
-    title: "흰색 이어폰 케이스",
-    location: "학생회관 로비",
-    timestamp: "05.19 11:05 등록",
-  },
-  {
-    id: "4",
-    title: "검정 크로스백",
-    location: "100주년 기념관 앞",
-    timestamp: "05.18 09:22 등록",
-  },
-];
+
+
 
 function LostFoundCard({ item }: { item: LostItem }) {
+
+  // 실제 이미지가 있는지 판단
+  const hasRealImage = item.has_image && item.image_url;
+
   return (
     <article className="w-full rounded-[14px] border border-[#EDEEF0] bg-white shadow-[0px_1px_4px_0px_rgba(0,0,0,0.08)] overflow-clip">
       <div className="flex items-center">
         
         <div
-          className="relative h-[96px] w-[80px] shrink-0 rounded-l-[14px] overflow-hidden flex items-center justify-center"
-          style={{
+          className={`relative h-[96px] w-[80px] shrink-0 rounded-l-[14px] overflow-hidden flex items-center justify-center`}
+          style={!hasRealImage ? {
             background: 'linear-gradient(129.80557109226518deg, rgb(233, 238, 255) 0%, rgb(241, 238, 255) 100%)',
-          }}
+          } : undefined}
         >
           <img
-            src="/character/question-character.svg"
-            alt="item"
-            className="max-w-none "
-            style={{
+            src={hasRealImage ? item.image_url! : "/character/question-character.svg"}
+            alt={item.name}
+            className={hasRealImage ? "w-full h-full object-cover" : "max-w-none"}
+            style={!hasRealImage ? {
               width: '136%',
               height: 'auto', 
               objectFit: 'contain',
-            }}
+            } : undefined}
             loading="lazy"
           />
         </div>
-        {/* ------------------------- */}
 
         <div className="flex flex-1 flex-col gap-[8px] h-full items-start justify-center p-[12px]">
           
-          {/* 수정된 부분: 제목과 배지를 한 줄로, 위치를 그 아래로 배치 */}
+          
           <div className="flex flex-col justify-center w-full h-[46px]">
             <div className="flex items-center justify-between w-full gap-2">
               <p className="text-body-1 text-[#0D0F12] truncate">
-                {item.title}
+                {item.name}
               </p>
-              {item.isNew ? (
+              {item.status === 'STORED' && (
                 <span className="shrink-0 rounded-full bg-[#E9EEFF] px-[8px] py-px text-label text-[#1E53FF]">
-                  New
+                  보관중
                 </span>
-              ) : null}
+              )}
             </div>
             <p className="mt-[0.25rem] text-body-2 text-[#4A5568] truncate">
               {item.location}
@@ -85,7 +58,7 @@ function LostFoundCard({ item }: { item: LostItem }) {
           </div>
           
           <div className="rounded-full bg-[#EDEEF0] px-[8px] py-px text-label text-[#4A5568]">
-            {item.timestamp}
+            {item.date}
           </div>
         </div>
       </div>
@@ -95,15 +68,34 @@ function LostFoundCard({ item }: { item: LostItem }) {
 
 export default function LostFound() {
   const [searchTerm, setSearchTerm] = useState("");
+// 4. 서버 데이터를 담을 State 추가
+  const [lostItems, setLostItems] = useState<LostItem[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
 
-  const filteredItems = useMemo(
+  // 🟢 5. 화면이 켜질 때 분실물 API 호출
+  useEffect(() => {
+    getLostItems()
+      .then((res) => {
+        if (res.success) {
+          setLostItems(res.data);
+        }
+      })
+      .catch((error) => console.error("분실물 데이터를 불러오지 못했습니다.", error))
+      .finally(() => setIsLoading(false));
+  }, []);
+
+    const filteredItems = useMemo(
     () =>
-      LOST_ITEMS.filter(
+      lostItems.filter(
         (item) =>
-          item.title.includes(searchTerm) || item.location.includes(searchTerm),
+          item.name.includes(searchTerm) || item.location.includes(searchTerm),
       ),
-    [searchTerm],
+    [lostItems, searchTerm],
   );
+
+  if (isLoading) {
+      return <div className="flex h-screen items-center justify-center">분실물 불러오는 중...</div>;
+    }
 
   return (
     <div className="flex flex-col h-screen bg-white">
