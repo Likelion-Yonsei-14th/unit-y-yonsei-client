@@ -8,17 +8,17 @@ const banners = [
   },
   {
     id: 2,
-    image: "/home/banner2.svg",
+    image: "/home/banner2.png",
     link: "/booth",
   },
   {
     id: 3,
-    image: "/home/banner3.svg",
+    image: "/home/banner3.png",
     link: "/performance",
   },
   {
     id: 4,
-    image: "/home/banner4.svg",
+    image: "/home/banner4.png",
     link: "/reservation",
   },
 ];
