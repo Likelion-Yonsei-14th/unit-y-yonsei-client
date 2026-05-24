@@ -133,9 +133,10 @@ const getButtonText = () => {
               {booth.organization} · {booth.sector} 부스 #{booth.location}
             </p>
 
-            <p className="mt-[8px] text-body-2 text-[#4A5568]">
-              ◷ {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
-            </p>
+            <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568]">
+              <img src="/performance/icon-clock.svg" alt="시계" />
+              {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
+            </div>
 
             <p className="mt-[12px] whitespace-pre-line text-body-2">
               {booth.description}
@@ -200,7 +201,7 @@ const getButtonText = () => {
                   disabled
                   className="h-[56px] flex-1 rounded-[15px] bg-[#C9CDD4] text-body-1 text-white shadow-[0_2px_10px_rgba(0,0,0,0.08)]"
                 >
-                  대기 순서 {reservation.aheadOfMe + 1}번째
+                  내 대기 순서 {reservation.aheadOfMe + 1}번째
                 </button>
               </div>
             ) : (

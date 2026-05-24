@@ -78,13 +78,13 @@ function BoothCard({
             />
         </div>
 
-        <div className="flex flex-1 flex-col justify-center px-3 py-3">          <div className="flex items-center gap-1">
+        <div className="flex flex-1 flex-col justify-center px-3 py-3">          
+          <div className="flex items-center gap-1">
             <p className="max-w-[193px] line-clamp-2 text-body-1">{title}</p>
-
+          <div className="absolute right-[12px] shrink-0">
             {waiting && (
               <span
                 className={`
-                  ml-[0.25rem]
                   rounded-full
                   px-[0.5rem]
                   py-[0.06rem]
@@ -98,10 +98,11 @@ function BoothCard({
             )}
 
             {waitingStatus && (
-              <span className={` rounded-full ml-[8px] px-[0.5rem] py-[0.06rem] shrink-0 text-label ${waitingStatusStyle[waitingStatus]}`}>
+              <span className={` rounded-full px-[0.5rem] py-[0.06rem] shrink-0 text-label ${waitingStatusStyle[waitingStatus]}`}>
                 {waitingStatus}
               </span>
             )}
+          </div>
           </div>
 
           <p className="mt-1 text-caption text-[#4A5568]">

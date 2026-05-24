@@ -73,6 +73,10 @@ function PerformanceListPage() {
     setActiveLocation("all"); // 날짜 바뀌면 장소 탭 초기화
   };
 
+  const formatTime = (time: string) => {
+    return time.slice(0, 5);
+  };
+
   const filteredPerformances = performances.filter((perf) => {
     const matchDay =
       activeDay === "songdo" ? perf.performanceDate === 1 :
@@ -130,7 +134,7 @@ function PerformanceListPage() {
                 ) : (
                   <PerformanceCard
                   title={livePerformance.performanceName}
-                  time={`${livePerformance.startTime} ~ ${livePerformance.endTime}`}
+                  time={`${formatTime(livePerformance.startTime)} ~ ${formatTime(livePerformance.endTime)}`}
                   location={livePerformance.locationName}
                   tags={[livePerformance.hashtag1, livePerformance.hashtag2, livePerformance.hashtag3].filter(Boolean) as string[]} // null 값 제거
                   isLive={true}
@@ -176,9 +180,9 @@ function PerformanceListPage() {
           
           {/* 🎓 학생 공연 그룹 */}
           {studentPerformances.length > 0 && (
-            <div className="flex flex-col w-full border-t-1 border-[#EDEEF0]">
+            <div className="flex flex-col w-full">
               {/* 학생 공연 토글 헤더 */}
-              <div className="flex items-center justify-between px-4 py-2 bg-white border-b-1 border-[#EDEEF0]">
+              <div className="flex items-center justify-between px-4 py-2 bg-white">
                 <div className="text-heading-3 text-[#1F242C]">학생 공연</div>
                 <button onClick={() => setIsStudentOpen(!isStudentOpen)} className="active:opacity-70">
                   <img
@@ -207,10 +211,10 @@ function PerformanceListPage() {
                           }}
                         >
                           <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                            <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
+                            <p className="text-[#4A5568] text-caption">{formatTime(perf.startTime)}</p>
                             <PerformanceCard
                               title={perf.performanceName}
-                              time={`${perf.startTime} ~ ${perf.endTime}`}
+                              time={`${formatTime(perf.startTime)} ~ ${formatTime(perf.endTime)}`}
                               location={perf.locationName}
                               tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
                               isLive={isLive}
@@ -250,7 +254,7 @@ function PerformanceListPage() {
                     return (
                       <Link key={perf.id} to={`/performance/${perf.id}`} className="block active:opacity-70 transition-opacity">
                         <div className="flex flex-col gap-[8px]">
-                          <p className="text-[#4A5568] text-caption">{perf.startTime}</p>
+                          <p className="text-[#4A5568] text-caption">{formatTime(perf.startTime)}</p>
                           <ArtistCard
                             performanceId={perf.id} 
                             artistNameKor={perf.performanceName}

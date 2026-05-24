@@ -68,7 +68,7 @@ function Home() {
                     <img
                       src="/performance/jellyu-pose-5.svg"
                       alt=""
-                      className="h-[78px] w-[60px] object-contain"
+                      className="h-[90px] w-[70px] object-contain"
                     />
                   </div>
 
@@ -76,7 +76,7 @@ function Home() {
                     <p className="text-body-1">
                       지금은 진행 중인 공연이 없어요
                     </p>
-                    <p className="mt-[8px] text-caption text-[#4A5568]">
+                    <p className="mt-[4px] text-caption text-[#4A5568]">
                       조만간 멋진 공연들이 찾아올 예정이니 기다려 주세요!
                     </p>
                   </div>
