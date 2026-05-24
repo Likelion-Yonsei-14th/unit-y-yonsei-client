@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import TopBar from '../../components/common/TopBar';
 import BottomNav from '../../components/common/BottomNav';
 import TabBar from '../../components/common/TabBar';
-import FilterChip from '../../components/common/FilterChip';
 import chevronRight from '../../../public/svg/Chevron_Right_MD.svg';
 
 import { getNotices } from '../../apis/more';
@@ -11,19 +10,17 @@ import type { Notice } from '../../apis/types/more';
 
 
 const tabs = [
-  { id: '5/26', label: '5/26 블루런' },
-  { id: '5/27', label: '5/27 송도' },
-  { id: '5/28', label: '5/28 신촌' },
-  { id: '5/29', label: '5/29 신촌' },
+  { id: 'BLUERUN', label: '블루런' },
+  { id: 'BOOTH', label: '부스' },
+  { id: 'PERFORMANCE', label: '공연' },
+  { id: 'OTHERS', label: '기타' },
 ];
 
-const filterChips = ['전체', '부스', '공연'];
 
 
 function NoticePage() {
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState('5/26');
-  const [activeFilter, setActiveFilter] = useState('전체');
+  const [activeTab, setActiveTab] = useState('BLUERUN');
 
   // 서버 데이터를 담을 State
   const [notices, setNotices] = useState<Notice[]>([]);
@@ -39,31 +36,14 @@ function NoticePage() {
       .finally(() => setIsLoading(false));
   }, []);
 
-  const showFilterChips = activeTab !== '5/26';
 
   const handleTabChange = (id: string) => {
     setActiveTab(id);
-    setActiveFilter('전체');
   };
 
-  // 탭과 필터에 맞게 데이터 걸러내기 및 고정공지(isPinned) 정렬
   const filteredNotices = notices
-    .filter((notice) => {
-      // API의 date 포맷(예: '2026-05-26')과 탭의 id('5/26')를 매칭합니다.
-      // (백엔드에서 날짜가 정확히 어떻게 오는지 확인 후 수정이 필요할 수 있습니다)
-      const matchDate = notice.date.includes(activeTab.replace('5/', '05-')) || notice.date.includes(activeTab);
-
-      // 카테고리 매칭 (백엔드 스펙에 따라 'BOOTH', 'PERFORMANCE' 등으로 변경 필요)
-      const matchCategory =
-        activeFilter === '전체' ? true :
-        activeFilter === '부스' ? notice.category === 'BOOTH' :
-        activeFilter === '공연' ? notice.category === 'PERFORMANCE' : true;
-
-      // 5/26탭은 필터가 없으므로 날짜만 매칭
-      return showFilterChips ? (matchDate && matchCategory) : matchDate;
-    })
-    // isPinned가 true인 것을 위로 올림
-    .sort((a, b) => (b.isPinned ? 1 : 0) - (a.isPinned ? 1 : 0));
+  .filter((notice) => notice.category === activeTab)
+  .sort((a, b) => (b.isPinned ? 1 : 0) - (a.isPinned ? 1 : 0));
 
   if (isLoading) return <div className="flex min-h-dvh items-center justify-center">로딩 중...</div>;
 
@@ -76,19 +56,6 @@ function NoticePage() {
       <TabBar tabs={tabs} activeTab={activeTab} onTabChange={handleTabChange} />
 
       <main className="flex-1 overflow-y-auto pb-[83px]">
-        {showFilterChips && (
-          <div className="flex gap-[10px] px-[16px] py-[16px] bg-white">
-            {filterChips.map((chip) => (
-              <FilterChip
-                key={chip}
-                label={chip}
-                selected={activeFilter === chip}
-                onClick={() => setActiveFilter(chip)}
-              />
-            ))}
-          </div>
-        )}
-
         <div className="bg-white px-[16px]">
           {filteredNotices.length > 0 ? (
             filteredNotices.map((notice) => (

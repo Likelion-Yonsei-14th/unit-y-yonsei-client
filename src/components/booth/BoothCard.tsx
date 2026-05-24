@@ -23,7 +23,6 @@ function BoothCard({
   boothNumber,
   tags,
   rank,
-  showArrow = false,
   imageUrl,
   onClick,
 }: BoothCardProps) {
@@ -70,20 +69,17 @@ function BoothCard({
         />
       )}
 
-      <div className="flex overflow-hidden bg-white rounded-[0.88rem]">
-        <div className="w-20 shrink-0 bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF] flex items-end justify-center overflow-hidden">
-          <div className="flex shrink-0 items-end justify-center overflow-hidden bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF]">
+      <div className="flex min-h-[115px] overflow-hidden bg-white rounded-[0.88rem]">
+        <div className="w-20 min-h-[115px] shrink-0 items-center justify-center bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF] flex overflow-hidden">
             <img
               src={imageUrl || "/character/booth-character.svg"}
               alt=""
               className="h-[87px] w-[80px] object-contain"
             />
-          </div>
         </div>
 
-        <div className="flex-1 px-3 py-3">
-          <div className="flex items-center gap-1">
-            <p className="text-body-1">{title}</p>
+        <div className="flex flex-1 flex-col justify-center px-3 py-3">          <div className="flex items-center gap-1">
+            <p className="max-w-[193px] line-clamp-2 text-body-1">{title}</p>
 
             {waiting && (
               <span
@@ -93,6 +89,7 @@ function BoothCard({
                   px-[0.5rem]
                   py-[0.06rem]
                   text-label
+                  shrink-0
                   ${getWaitingStyle(waiting)}
                 `}
               >
@@ -101,7 +98,7 @@ function BoothCard({
             )}
 
             {waitingStatus && (
-              <span className={`ml-[0.25rem] rounded-full px-[0.5rem] py-[0.06rem] text-label ${waitingStatusStyle[waitingStatus]}`}>
+              <span className={` rounded-full ml-[8px] px-[0.5rem] py-[0.06rem] shrink-0 text-label ${waitingStatusStyle[waitingStatus]}`}>
                 {waitingStatus}
               </span>
             )}
@@ -122,16 +119,6 @@ function BoothCard({
             ))}
           </div>
         </div>
-
-        {showArrow && (
-          <div className="mt-11 mr-4">
-            <img
-              src="/booth/chevron-right-gray.svg"
-              alt=""
-              className="w-1 h-2"
-            />
-          </div>
-        )}
       </div>
     </div>
   );

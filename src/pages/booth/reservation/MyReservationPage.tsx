@@ -8,7 +8,7 @@ import FilterChip from "../../../components/common/FilterChip";
 import TabBar from "../../../components/common/TabBar";
 import { getMyReservations } from "../../../apis/booth";
 
-type ReservationStatus = "PENDING" | "CANCELED" | "CANCELLED" | "COMPLETED";
+type ReservationStatus = "PENDING" | "CANCELED" | "CANCELLED" | "CONFIRMED";
 
 type MyReservationResponse = {
   id: number;
@@ -48,7 +48,7 @@ function MyReservationPage() {
     PENDING: "대기중",
     CANCELED: "예약 취소",
     CANCELLED: "예약 취소",
-    COMPLETED: "입장 완료",
+    CONFIRMED: "입장 완료",
   };
 
   useEffect(() => {
