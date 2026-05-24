@@ -31,7 +31,7 @@ function MenuCard({
     >
 
       <div className="flex overflow-hidden rounded-[0.88rem]">
-        <div className="flex shrink-0 items-end justify-center overflow-hidden bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF]">
+        <div className="flex shrink-0 items-center justify-center overflow-hidden bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF]">
             <img
               src={imageUrl || "/character/booth-character.svg"}
               alt=""
@@ -53,7 +53,7 @@ function MenuCard({
           
 
           <p
-            className={`shrink-0 text-heading-3 ${
+            className={`ml-[8px] shrink-0 text-heading-3 ${
               isSoldOut ? "text-[#1F242C]" : "text-[#1E53FF]"
             }`}
           >
