@@ -103,19 +103,6 @@ export default function MapAccordion({
             bg-black/60 px-[16px]
           "
         >
-          <button
-              type="button"
-              onClick={() => setIsFullMapOpen(false)}
-              className="
-                fixed right-[24px] top-[60px]
-                z-[60] rounded-[12px]
-                bg-white px-[10px] py-[6px]
-                text-body-2 shadow
-              "
-            >
-              닫기
-            </button>
-
           <div
             className="
               relative
@@ -126,18 +113,24 @@ export default function MapAccordion({
               bg-white
               p-[12px]
             "
-            style={{
-              touchAction: "pan-x pan-y pinch-zoom",
-            }}
           >
+            <button
+              type="button"
+              onClick={() => setIsFullMapOpen(false)}
+              className="
+                absolute right-[12px] top-[12px]
+                z-10 rounded-[12px]
+                bg-white px-[10px] py-[6px]
+                text-body-2 shadow
+              "
+            >
+              닫기
+            </button>
 
             <img
               src={imageSrc}
               alt={title}
-              className="w-[1200px] max-w-none object-contain"
-              style={{
-                touchAction: "pinch-zoom",
-              }}
+              className="w-full object-contain"
             />
           </div>
         </div>

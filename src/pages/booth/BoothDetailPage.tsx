@@ -137,7 +137,7 @@ const getButtonText = () => {
               ◷ {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
             </p>
 
-            <p className="mt-[12px] text-body-2">
+            <p className="mt-[12px] whitespace-pre-line text-body-2">
               {booth.description}
             </p>
 

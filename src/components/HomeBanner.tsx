@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { Link } from "react-router-dom";
+import { useEffect, useState } from "react";
 
 const banners = [
   {
@@ -56,6 +57,16 @@ function HomeBanner() {
     }
   };
 
+  useEffect(() => {
+  const interval = setInterval(() => {
+    setCurrentIndex((prev) =>
+      prev === banners.length - 1 ? 0 : prev + 1
+    );
+  }, 2000);
+
+  return () => clearInterval(interval);
+}, []);
+
   return (
     <div
       className="relative h-[280px] overflow-hidden"
@@ -69,7 +80,8 @@ function HomeBanner() {
         }}
       >
         {banners.map((banner) => (
-          <div
+          <Link
+            to={banner.link}
             key={banner.id}
             className="h-full w-full shrink-0"
           >
@@ -78,7 +90,7 @@ function HomeBanner() {
               alt="배너"
               className="h-full w-full object-cover"
             />
-          </div>
+          </Link>
         ))}
       </div>
 
