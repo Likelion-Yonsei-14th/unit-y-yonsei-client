@@ -37,7 +37,7 @@ export const InformationMainPage = () => {
       <TopBar title="정보" showBackButton />
 
       {/* 메인 스크롤 영역 (상/하단바 제외 남은 영역 꽉 채우기) */}
-      <main className="flex-1 overflow-y-auto pb-[80px]"> {/* 하단바 높이만큼 하단 여백(pb) 확보 */}
+      <main className="flex-1 overflow-y-auto pb-[80px] pb-[83px]"> {/* 하단바 높이만큼 하단 여백(pb) 확보 */}
         
         {/* 2. 공지사항 섹션 (흰색 배경) */}
         <section className="bg-white px-[16px] pt-[12px] pb-[12px]">

@@ -52,7 +52,7 @@ export default function BarrierFree() {
       <TopBar title="배리어프리 안내" showBackButton={true} />
 
       {/* Main Content */}
-      <div className="flex-1 overflow-y-auto px-[16px] pb-[5rem]">
+      <div className="flex-1 overflow-y-auto px-[16px] pb-[83px]">
         <div className="py-[1rem]">
           {/* Info Card */}
           <div className="bg-[#E0FFF3] border border-[#00C070] rounded-[14px] px-[24px] py-[20px] shadow-[0px_1px_4px_0px_rgba(0,0,0,0.08)]">

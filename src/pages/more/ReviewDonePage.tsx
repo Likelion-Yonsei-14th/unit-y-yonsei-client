@@ -6,7 +6,7 @@ export default function ReviewDonePage() {
     <div className="flex flex-col h-screen bg-white">
       <TopBar title="리뷰 완료" showBackButton />
 
-      <div className="flex-1 flex flex-col items-center px-[16px] py-[36px] gap-[24px] overflow-y-auto">
+      <div className="flex-1 flex flex-col items-center px-[16px] py-[36px] gap-[24px] overflow-y-auto pb-[83px]">
         {/* 캐릭터 + 완료 타이틀 */}
         <div className="flex flex-col items-center gap-[16px] w-full">
           <div className="w-[200px] h-[147px] relative overflow-hidden">

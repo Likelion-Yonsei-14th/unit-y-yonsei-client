@@ -56,7 +56,7 @@ function BottomNav() {
     <>
     <FloatingChatMenu />
 
-    <nav className="h-[5.1875rem] border-t border-[#EDEEF0] bg-white flex items-center justify-around">
+    <nav className="fixed bottom-0 left-0 right-0 z-50 h-[83px] border-t border-[#EDEEF0] bg-white flex items-center justify-around">
       {navItems.map((item) => {
         const isActive = item.activePaths.some((activePath) => matchPath(activePath, location.pathname));
 
