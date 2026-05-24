@@ -1,15 +1,27 @@
 import { useState } from "react";
 
-function FloatingChatMenu() {
+type FloatingChatMenuProps = {
+    className?: string;
+  };
+
+function FloatingChatMenu({ className = "bottom-[94px]" }: FloatingChatMenuProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   const openChat = (link: string) => {
     window.open(link, "_blank");
   };
 
+
+
+
   return (
-    <div className="fixed bottom-[94px] right-3 flex flex-col items-end gap-2.5">
-      <div
+    <div
+      className={`
+        fixed right-3 z-40 flex flex-col items-end gap-2.5
+        ${className}
+      `}
+    >      
+    <div
       className={`
         flex flex-col items-end gap-2.5
         transition-all duration-300 ease-out
