@@ -171,51 +171,58 @@ const getButtonText = () => {
         <div className="h-[12px] bg-[#EDEEF0]" />
 
         <section className="px-[16px] mt-[20px] mb-[20px]">
-          <WaitingStatusCard count={waitingCount} />
+          <WaitingStatusCard count={waitingCount} />          
         </section>
         </>
         )}
       </main>
 
-    {booth.isReservable && (
-      <div className="fixed bottom-[83px] left-0 right-0 z-30 bg-white px-[16px] py-[8px]">
-      {reservationStatus === "PENDING" ? (
-          <div className="mt-[6px] flex gap-[8px]">
-            <button
-              type="button"
-              onClick={() => setIsCancelModalOpen(true)}
-              className="h-[56px] w-[40%] rounded-[15px] bg-[#FF5A36] text-body-1 text-white"
-            >
-              예약 취소
-            </button>
+      {booth.isReservable && (
+        <div className="fixed bottom-[83px] left-0 right-0 z-30 px-[16px] pb-[8px]">          {reservationStatus === "PENDING" ? (
+              <div className="mt-[6px] flex gap-[8px]">
+                <button
+                  type="button"
+                  onClick={() => setIsCancelModalOpen(true)}
+                  className="h-[56px] w-[40%] rounded-[15px] bg-[#FF5A36] text-body-1 text-white shadow-[0_2px_10px_rgba(0,0,0,0.08)]"
+                >
+                  예약 취소
+                </button>
 
-            <button
-              type="button"
-              disabled
-              className="h-[56px] flex-1 rounded-[15px] bg-[#C9CDD4] text-body-1 text-white"
-            >
-              대기 순서 {reservation.aheadOfMe + 1}번째
-            </button>
-          </div>
-        ) : (
-          <button
-            type="button"
-            onClick={() => {
-              if (getButtonText() !== "예약하기") return;
+                {isCancelModalOpen && (
+                  <CancelConfirmModal
+                    onCancel={handleCancelReservation}
+                    onKeep={() => setIsCancelModalOpen(false)}
+                  />
+                )}
 
-              navigate(`/reservations/booths/${booth.id}`, {
-                state: {
-                  booth,
-                },
-              });
-            }}
-            className="mt-[6px] h-[56px] w-full rounded-[15px] bg-[#1E53FF] text-body-1 text-white"
-          >
-            {getButtonText()}
-          </button>
-        )}
-      </div>
-    )}
+                <button
+                  type="button"
+                  disabled
+                  className="h-[56px] flex-1 rounded-[15px] bg-[#C9CDD4] text-body-1 text-white shadow-[0_2px_10px_rgba(0,0,0,0.08)]"
+                >
+                  대기 순서 {reservation.aheadOfMe + 1}번째
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  if (getButtonText() !== "예약하기") return;
+
+                  navigate(`/reservations/booths/${booth.id}`, {
+                    state: {
+                      booth,
+                    },
+                  });
+                }}
+                className="h-[56px] w-full rounded-[15px] bg-[#1E53FF] text-body-1 text-white shadow-[0_2px_10px_rgba(0,0,0,0.08)]"
+              >
+                {getButtonText()}
+              </button>
+            )}
+        </div>
+      )}
+
       <BottomNav />
     </div>
   );

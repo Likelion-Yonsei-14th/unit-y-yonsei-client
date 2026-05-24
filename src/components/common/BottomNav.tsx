@@ -3,6 +3,7 @@ import FloatingChatMenu from "../FloatingChatMenu";
 
 function BottomNav() {
   const location = useLocation();
+  const isBoothDetailPage = matchPath("/booths/:Id", location.pathname);
 
   const navItems = [
     {
@@ -54,8 +55,9 @@ function BottomNav() {
 
   return (
     <>
-    <FloatingChatMenu />
-
+    <FloatingChatMenu
+      className={isBoothDetailPage ? "bottom-[156px]" : "bottom-[95px]"}
+    />
     <nav className="fixed bottom-0 left-0 right-0 z-50 h-[83px] border-t border-[#EDEEF0] bg-white flex items-center justify-around">
       {navItems.map((item) => {
         const isActive = item.activePaths.some((activePath) => matchPath(activePath, location.pathname));
