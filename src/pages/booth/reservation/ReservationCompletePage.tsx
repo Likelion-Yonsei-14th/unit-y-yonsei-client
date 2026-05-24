@@ -48,28 +48,28 @@ const formatKoreanTime = (dateString: string) => {
   };
   
   const handleCancelReservation = async () => {
-  try {
-    await cancelReservation({
-      id: reservation.id,
-      bookerName: reservation.bookerName,
-      phoneNumber: reservation.phoneNumber,
-      pin,
-    });
-
-    alert("예약이 취소되었습니다.");
-
-    navigate("/reservations/reservations", {
-      state: {
+    try {
+      await cancelReservation({
+        id: reservation.id,
         bookerName: reservation.bookerName,
         phoneNumber: reservation.phoneNumber,
         pin,
-      },
-    });
-  } catch (error) {
-    console.error("예약 취소 실패", error);
-    alert("예약 취소에 실패했습니다.");
-  }
-};
+      });
+
+      alert("예약이 취소되었습니다.");
+
+      navigate("/reservations/my", {
+        state: {
+          bookerName: reservation.bookerName,
+          phoneNumber: reservation.phoneNumber,
+          pin,
+        },
+      });
+    } catch (error) {
+      console.error("예약 취소 실패", error);
+      alert("예약 취소에 실패했습니다.");
+    }
+  };
   
 
   return (

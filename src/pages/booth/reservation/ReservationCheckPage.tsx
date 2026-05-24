@@ -19,7 +19,26 @@ function ReservationCheckPage() {
     { id: "reservation", label: "내 예약" },
   ];
 
+  const isFormValid =
+  name.trim() !== "" &&
+  phoneNumber.trim() !== "" &&
+  pin.trim() !== "";
+
+  const formatPhoneNumber = (value: string) => {
+    const numbers = value.replace(/[^0-9]/g, "");
+
+    if (numbers.length < 4) return numbers;
+
+    if (numbers.length < 8) {
+      return `${numbers.slice(0, 3)}-${numbers.slice(3)}`;
+    }
+
+    return `${numbers.slice(0, 3)}-${numbers.slice(3, 7)}-${numbers.slice(7, 11)}`;
+  };
+
   function handleSubmit() {
+    if (!isFormValid) return;
+
     navigate("/reservations/my", {
       state: {
         bookerName: name,
@@ -86,7 +105,7 @@ function ReservationCheckPage() {
               </p>
 
               <input
-                value={phoneNumber}
+                value={formatPhoneNumber(phoneNumber)}
                 onChange={(e) => setPhoneNumber(e.target.value)}
                 placeholder="010-0000-0000"
                 className="
@@ -133,16 +152,21 @@ function ReservationCheckPage() {
             <button
               type="button"
               onClick={handleSubmit}
-              className="
+              disabled={!isFormValid}
+              className={`
                 h-[56px]
                 w-full
                 rounded-[15px]
-                bg-[#1E53FF]
                 text-heading-3
                 text-white
                 mb-[36px]
                 mt-[14px]
-              "
+                ${
+                  isFormValid
+                    ? "bg-[#1E53FF]"
+                    : "bg-[#C9CDD4]"
+                }
+              `}
             >
               예약 조회하기
             </button>

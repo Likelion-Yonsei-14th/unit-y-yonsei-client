@@ -4,7 +4,7 @@ import BoothCard from "../../../components/booth/BoothCard";
 import BottomNav from "../../../components/common/BottomNav";
 import TopBar from "../../../components/common/TopBar";
 import FilterChip from "../../../components/common/FilterChip";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import TabBar from "../../../components/common/TabBar";
 import SearchBar from "../../../components/common/SearchBar";
 import { getFestivalDay, getReservableBooths, postBoothClick, searchBooths } from "../../../apis/booth";
@@ -14,6 +14,9 @@ type TabId = "2" | "3" | "4" | "reservation";
 
 function AvailableBoothListPage() {
   const navigate = useNavigate();
+  const location = useLocation();
+
+  const initialTab = location.state?.activeTab as TabId | undefined;
   const [searchtext, setSearchtext] = useState("");
   const [activeTab, setActiveTab] = useState<TabId | null>(null);
 
@@ -24,19 +27,24 @@ function AvailableBoothListPage() {
     "reservation": "전체",
   })
 
-  useEffect(() => {
-  const fetchFestivalDay = async () => {
-    try {
-      const day = await getFestivalDay();
-      setActiveTab(String(day) as TabId);
-    } catch (error) {
-      console.error("축제 날짜 조회 실패", error);
-      setActiveTab("2");
+    useEffect(() => {
+    if (initialTab) {
+      setActiveTab(initialTab);
+      return;
     }
-  };
 
-  fetchFestivalDay();
-}, []);
+    const fetchFestivalDay = async () => {
+      try {
+        const day = await getFestivalDay();
+        setActiveTab(String(day) as TabId);
+      } catch (error) {
+        console.error("축제 날짜 조회 실패", error);
+        setActiveTab("2");
+      }
+    };
+
+    fetchFestivalDay();
+  }, [initialTab]);
 
   const selectedFilter = activeTab ? selectedFilters[activeTab] : "전체";    const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
 

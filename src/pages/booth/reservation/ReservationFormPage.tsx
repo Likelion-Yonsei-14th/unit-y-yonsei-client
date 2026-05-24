@@ -1,9 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import TopBar from "../../../components/common/TopBar";
 import ReservationCard from "../../../components/booth/reservation/ReservationCard";
 import WaitingStatusCard from "../../../components/booth/reservation/WaitingStatusCard";
 import BottomNav from "../../../components/common/BottomNav";
-import { createReservation, updateReservation } from "../../../apis/booth";
+import { createReservation, getBoothDetail, updateReservation } from "../../../apis/booth";
 import { useLocation, useNavigate } from "react-router-dom";
 
 
@@ -18,12 +18,50 @@ import { useLocation, useNavigate } from "react-router-dom";
   const [phone, setPhone] = useState(reservation?.phoneNumber ?? "");
   const [peopleCount, setPeopleCount] = useState<number>(Number(reservation?.partySize ?? 1));
   const [password, setPassword] = useState(pin ?? "");
+  const formatPhoneNumber = (value: string) => {
+  const numbers = value.replace(/[^0-9]/g, "");
 
+    if (numbers.length < 4) {
+      return numbers;
+    }
+
+    if (numbers.length < 8) {
+      return `${numbers.slice(0, 3)}-${numbers.slice(3)}`;
+    }
+
+    return `${numbers.slice(0, 3)}-${numbers.slice(3, 7)}-${numbers.slice(7, 11)}`;
+  };
+
+  const [currentBooth, setCurrentBooth] = useState(booth);
+
+  useEffect(() => {
+    const fetchBooth = async () => {
+      if (!booth?.id) return;
+
+      try {
+        const data = await getBoothDetail(booth.id);
+        setCurrentBooth(data);
+      } catch (error) {
+        console.error("부스 정보 조회 실패", error);
+      }
+    };
+
+    fetchBooth();
+  }, [booth?.id]);
+
+  const waitingCount = currentBooth?.waitingCount ?? 0;
+  const isDecreaseActive = peopleCount >= 2;
+
+  const isFormValid =
+    name.trim() !== "" &&
+    phone.trim() !== "" &&
+    password.trim() !== "" &&
+    isAgreed;
 
   if (!booth) return null;
 
   const handleDecrease = () => {
-    if (peopleCount <= 1) return;
+    if (peopleCount < 2) return;
 
     setPeopleCount((prev) => prev - 1);
   };
@@ -32,15 +70,15 @@ import { useLocation, useNavigate } from "react-router-dom";
     setPeopleCount((prev) => prev + 1);
   };
 
-const handleSubmit = async () => {
-  if (!name || !phone || !password || (!isEdit && !isAgreed)) {
-    alert("필수 정보를 입력해주세요.");
-    return;
-  }
+  const handleSubmit = async () => {
+    if (!isFormValid) {
+      alert("필수 정보를 입력해주세요.");
+      return;
+    }
 
   try {
     if (isEdit) {
-      await updateReservation({
+      const updatedReservation = await updateReservation({
         id: reservation.id,
         bookerName: reservation.bookerName,
         phoneNumber: reservation.phoneNumber,
@@ -50,12 +88,13 @@ const handleSubmit = async () => {
         newPartySize: peopleCount,
       });
 
-      navigate("/reservations/my", {
-        state: {
-          bookerName: name,
-          phoneNumber: phone,
-          pin: password,
-        },
+      navigate("/reservation-complete", {
+      state: {
+        reservation: updatedReservation,
+        booth: currentBooth,
+        pin: password,
+        isEdit: true,
+      },
       });
 
       return;
@@ -105,7 +144,7 @@ const handleSubmit = async () => {
             location={booth.sector}
           />
 
-          <WaitingStatusCard count={booth.waitingCount} />
+          <WaitingStatusCard count={waitingCount} />
         </section>
 
         <div className="mt-[36px] h-[12px] bg-[#EDEEF0]" />
@@ -149,7 +188,7 @@ const handleSubmit = async () => {
 
               <input
                 value={phone}
-                onChange={(e) => setPhone(e.target.value)}
+                onChange={(e) => setPhone(formatPhoneNumber(e.target.value))}
                 placeholder="010-0000-0000"
                 className="
                   mt-[8px]
@@ -176,17 +215,18 @@ const handleSubmit = async () => {
                 <button
                   type="button"
                   onClick={handleDecrease}
-                  className="
+                  disabled={!isDecreaseActive}
+                  className={`
                     flex
                     h-[33px]
                     w-[33px]
                     items-center
                     justify-center
                     rounded-full
-                    bg-[#C7CAD0]
                     text-[20px]
                     text-white
-                  "
+                    ${isDecreaseActive ? "bg-[#1F242C]" : "bg-[#C7CAD0]"}
+                  `}
                 >
                   -
                 </button>
@@ -277,14 +317,15 @@ const handleSubmit = async () => {
             <button
               type="button"
               onClick={handleSubmit}
-              className="
+              disabled={!isFormValid}
+              className={`
                 h-[56px]
                 rounded-[15px]
-                bg-[#1E53FF]
                 text-heading-3
                 text-white
                 mb-[36px]
-              "
+                ${isFormValid ? "bg-[#1E53FF]" : "bg-[#C9CDD4]"}
+              `}
             >
               {isEdit ? "예약 정보 수정하기" : "예약 신청하기"}
             </button>
