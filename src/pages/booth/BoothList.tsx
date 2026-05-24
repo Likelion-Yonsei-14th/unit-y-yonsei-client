@@ -148,7 +148,7 @@ function BoothList() {
         <TopBar title="부스" />
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
 
-      <div className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
+      <div className="flex-1 overflow-y-auto scrollbar-hide">
         <div className="px-5 pt-4 flex flex-col gap-3">
           {locationChips.length > 0 && (
             <div className="flex gap-2">
