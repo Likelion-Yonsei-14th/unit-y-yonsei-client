@@ -27,7 +27,7 @@ function BottomNav() {
       key: "reservation",
       label: "예약",
       path: "/reservation",
-      activePaths: ["/reservation", "/reservation/:Id", "/reservation-complete", "/reservations/check", "/reservations/my"],
+      activePaths: ["/reservation", "/reservation/:Id", "/reservation-complete", "/reservations/check", "/reservations/my", "/reservations/booths/:Id"],
       activeIcon: "/bottomNav/reservation-active.svg",
       inactiveIcon: "/bottomNav/reservation-inactive.svg",
       size: "w-[2rem] h-[1.5rem]",

@@ -15,11 +15,7 @@ function BoothDetailPage() {
   const [booth, setBooth] = useState<BoothDetailResponse | null>(null);
   const fromMyReservation = location.state?.fromMyReservation;
   const { reservation, reservationStatus, pin } = location.state ?? {};
-  const listBooth = location.state?.listBooth;
-  const waitingCount =
-    reservation?.booth?.waitingCount ??
-    listBooth?.waitingCount ??
-    booth?.waitingCount;
+  const waitingCount = booth?.waitingCount ?? 0;
   const [menus, setMenus] = useState<MenuResponse[]>([]);
   const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
 
