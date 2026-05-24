@@ -102,7 +102,7 @@ export default function LostFound() {
       <div className="sticky top-0 z-20 bg-white">
         <TopBar title="분실물 안내" showBackButton />
       </div>
-      
+
       <div className="pb-[45px] overflow-y-auto no-scrollbar pb-[83px]">
         <div className="px-[16px] pt-[1rem] pb-[1rem] space-y-[1rem]">
           <section className="rounded-[14px] border border-[#FFB020] bg-[#FFF8E0] p-[1.5rem] shadow-[0px_1px_4px_0px_rgba(0,0,0,0.08)]">
@@ -150,11 +150,29 @@ export default function LostFound() {
               습득 분실물 목록
             </p>
 
-            <div className="mt-[8px] gap-[12px] flex flex-col">
+            {filteredItems.length === 0 ? (
+            <div className="flex flex-col items-center pt-20">
+              <img
+                src="/character/no-result-character.svg"
+                alt=""
+                className="w-[148px] h-[150px]"
+              />
+
+              <p className="mt-4 text-heading-2 text-[#4A5568]">
+                검색 결과가 없어요
+              </p>
+
+              <p className="mt-1 text-caption text-[#9CA3AF]">
+                다른 키워드로 검색해보세요
+              </p>
+            </div>
+          ) : (
+            <div className="flex flex-col gap-[12px]">
               {filteredItems.map((item) => (
                 <LostFoundCard key={item.id} item={item} />
               ))}
             </div>
+          )}
           </div>
         </div>
       </div>

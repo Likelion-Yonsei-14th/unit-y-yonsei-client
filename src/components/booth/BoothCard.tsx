@@ -85,12 +85,6 @@ function BoothCard({
           <div className="flex items-center gap-1">
             <p className="text-body-1">{title}</p>
 
-            {location && (
-              <span className="ml-[0.75rem] rounded-full bg-[#E9EEFF] px-[0.5rem] py-[0.06rem] text-label text-[#1E53FF]">
-                {location}
-              </span>
-            )}
-
             {waiting && (
               <span
                 className={`
