@@ -94,13 +94,15 @@ export default function LostFound() {
   );
 
   if (isLoading) {
-      return <div className="flex h-screen items-center justify-center">분실물 불러오는 중...</div>;
+      return <div className="min-h-dvh items-center justify-center">분실물 불러오는 중...</div>;
     }
 
   return (
-    <div className="flex flex-col h-screen bg-white">
-      <TopBar title="분실물 안내" showBackButton />
-
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="분실물 안내" showBackButton />
+      </div>
+      
       <div className="pb-[45px] overflow-y-auto no-scrollbar pb-[83px]">
         <div className="px-[16px] pt-[1rem] pb-[1rem] space-y-[1rem]">
           <section className="rounded-[14px] border border-[#FFB020] bg-[#FFF8E0] p-[1.5rem] shadow-[0px_1px_4px_0px_rgba(0,0,0,0.08)]">

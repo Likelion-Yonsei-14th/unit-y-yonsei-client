@@ -19,27 +19,31 @@ function BoothDetailPage() {
   const [menus, setMenus] = useState<MenuResponse[]>([]);
   const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
 
-const handleCancelReservation = async () => {
-  try {
-    await cancelReservation({
-      id: reservation.id,
-      bookerName: reservation.bookerName,
-      phoneNumber: reservation.phoneNumber,
-      pin,
-    });
+  const formatTime = (time: string) => {
+    return time.slice(0, 5);
+  };
 
-    navigate("/reservations/my", {
-      state: {
+  const handleCancelReservation = async () => {
+    try {
+      await cancelReservation({
+        id: reservation.id,
         bookerName: reservation.bookerName,
         phoneNumber: reservation.phoneNumber,
         pin,
-      },
-    });
-  } catch (error) {
-    console.error("예약 취소 실패", error);
-    alert("예약 취소에 실패했습니다.");
-  }
-};
+      });
+
+      navigate("/reservations/my", {
+        state: {
+          bookerName: reservation.bookerName,
+          phoneNumber: reservation.phoneNumber,
+          pin,
+        },
+      });
+    } catch (error) {
+      console.error("예약 취소 실패", error);
+      alert("예약 취소에 실패했습니다.");
+    }
+  };
 
 
 useEffect(() => {
@@ -72,7 +76,7 @@ useEffect(() => {
  
 if (!booth) {
   return (
-    <div className="flex h-screen flex-col bg-white">
+    <div className="min-h-dvh bg-white">
       <TopBar title="부스 상세" showBackButton />
       <div className="flex flex-1 items-center justify-center text-body-2 text-[#4A5568]">
         불러오는 중...
@@ -93,8 +97,10 @@ const getButtonText = () => {
 };
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar title="부스 상세" showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="부스 상세" showBackButton />
+      </div>
 
       <main className="flex-1 overflow-y-auto no-scrollbar pb-[83px]">
         <section>
@@ -128,7 +134,7 @@ const getButtonText = () => {
             </p>
 
             <p className="mt-[8px] text-body-2 text-[#4A5568]">
-              ◷ {booth.openTime} - {booth.closeTime}
+              ◷ {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
             </p>
 
             <p className="mt-[12px] text-body-2">

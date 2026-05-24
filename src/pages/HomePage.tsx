@@ -36,7 +36,7 @@ function Home() {
   }, []);
 
   return (
-    <div className="flex flex-col h-screen bg-gray-50">
+    <div className="min-h-dvh bg-white bg-gray-50">
         <div className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
             <HomeBanner/>
             <div className="space-y-[1.5rem]">

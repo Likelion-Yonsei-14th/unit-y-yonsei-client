@@ -32,8 +32,10 @@ export default function ReviewSubmitPage() {
   };
 
   return (
-    <div className="flex flex-col h-screen bg-white">
-      <TopBar title="만족도 평가" showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="만족도 평가" showBackButton />
+      </div>
 
       <div className="flex-1 flex flex-col items-center px-[16px] py-[36px] gap-[24px] overflow-y-auto pb-[83px]">
         {/* 캐릭터 + 완료 타이틀 */}

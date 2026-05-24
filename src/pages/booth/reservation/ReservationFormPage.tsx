@@ -130,10 +130,12 @@ import { useLocation, useNavigate } from "react-router-dom";
 
 
   return (
-    <div className="flex h-screen flex-col bg-white">
-      <TopBar 
-        title="예약하기" 
-        showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar 
+          title="예약하기" 
+          showBackButton />
+      </div>
 
       <main className="pt-[36px] overflow-y-auto no-scrollbar pb-[83px]">
         <section className="px-[16px]">

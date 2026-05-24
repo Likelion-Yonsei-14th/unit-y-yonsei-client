@@ -28,12 +28,14 @@ function NoticeDetailPage() {
     }
   }, [id, notice]);
 
-  if (isLoading) return <div className="flex min-h-screen items-center justify-center">불러오는 중...</div>;
-  if (!notice) return <div className="flex min-h-screen items-center justify-center">공지사항을 찾을 수 없습니다.</div>;
+  if (isLoading) return <div className="flex min-h-dvh items-center justify-center">불러오는 중...</div>;
+  if (!notice) return <div className="flex min-h-dvh items-center justify-center">공지사항을 찾을 수 없습니다.</div>;
 
   return (
-    <div className="flex flex-col min-h-screen">
-      <TopBar title="공지사항" showBackButton />
+    <div className="min-h-dvh bg-white">
+      <div className="sticky top-0 z-20 bg-white">
+        <TopBar title="공지사항" showBackButton />
+      </div>
 
       <main className="flex-1 overflow-y-auto pb-[83px]">
 
