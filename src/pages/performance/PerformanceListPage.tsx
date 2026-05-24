@@ -9,6 +9,13 @@ import TabBar from "../../components/common/TabBar";
 import { getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 
+type MockArtist = {
+  id: number;
+  performanceName: string;
+  lineupName: string;
+  imageUrl: string;
+};
+
 const DAY_TABS = [
   { id: "songdo", label: "5/27 송도" },
   { id: "sinchon1", label: "5/28 신촌" },
@@ -26,6 +33,86 @@ const MAP_IMAGES: Record<string, string | undefined> = {
   all: undefined,
   nocheon: "/performance/map-sinchon-nocheon.svg",
   dongmun: "/performance/map-sinchon-dongmun.svg",
+};
+
+const MOCK_ARTISTS: Record<string, MockArtist[]> = {
+  "sinchon1": [
+    {
+      id: 1001,
+      performanceName: "신인류",
+      lineupName: "Shin In Ryu",
+      imageUrl: "/performance/artist/shin-in-ryu.svg",
+    },
+    {
+      id: 1002,
+      performanceName: "드래곤포니",
+      lineupName: "Dragon Pony",
+      imageUrl: "/performance/artist/dragon-pony.svg",
+    },
+    {
+      id: 1003,
+      performanceName: "윤마치",
+      lineupName: "MRCH",
+      imageUrl: "/performance/artist/mrch.svg",
+    },
+    {
+      id: 1004,
+      performanceName: "터치드",
+      lineupName: "Touched",
+      imageUrl: "/performance/artist/touched.svg",
+    },
+    {
+      id: 1005,
+      performanceName: "실리카겔",
+      lineupName: "Silica Gel",
+      imageUrl: "/performance/artist/silicagel.svg",
+    },
+    {
+      id: 1006,
+      performanceName: "YB",
+      lineupName: "YB",
+      imageUrl: "/performance/artist/yb.svg",
+    },
+  ],
+
+  "sinchon2": [
+    {
+      id: 2001,
+      performanceName: "민수",
+      lineupName: "MINSOO",
+      imageUrl: "/performance/artist/minsoo.svg",
+    },
+    {
+      id: 2002,
+      performanceName: "오존",
+      lineupName: "O3ohn",
+      imageUrl: "/performance/artist/o3ohn.svg",
+    },
+    {
+      id: 2003,
+      performanceName: "리도어",
+      lineupName: "Redoor",
+      imageUrl: "/performance/artist/redoor.svg",
+    },
+    {
+      id: 2004,
+      performanceName: "데이먼스 이어",
+      lineupName: "DAMONS YEAR",
+      imageUrl: "/performance/artist/damons-year.svg",
+    },
+    {
+      id: 2005,
+      performanceName: "카더가든",
+      lineupName: "Car, the Garden",
+      imageUrl: "/performance/artist/car-the-garden.svg",
+    },
+    {
+      id: 2006,
+      performanceName: "넬",
+      lineupName: "NELL",
+      imageUrl: "/performance/artist/nell.svg",
+    },
+  ],
 };
 
 function PerformanceListPage() {
@@ -92,7 +179,8 @@ function PerformanceListPage() {
   });
   
   const studentPerformances = filteredPerformances.filter((perf) => perf.performanceCategory !== "ARTIST");
-  const artistPerformances = filteredPerformances.filter((perf) => perf.performanceCategory === "ARTIST");
+  const artistPerformances =
+  MOCK_ARTISTS[activeDay as keyof typeof MOCK_ARTISTS] ?? [];
 
   if (isLoading) {
     return <div className="flex min-h-dvh items-center justify-center">로딩 중...</div>;
@@ -108,7 +196,7 @@ function PerformanceListPage() {
           activeTab={activeDay}
           onTabChange={handleDayChange}
         />
-      <main className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
+      <main className="flex-1 overflow-y-auto no-scrollbar pb-[83px]">
         {/* 날짜 탭바 */}
         
 
@@ -125,12 +213,13 @@ function PerformanceListPage() {
               >
                 {livePerformance.performanceCategory === "ARTIST" ? (
 
-                  <ArtistCard
-                    performanceId={livePerformance.id}
-                    artistNameKor={livePerformance.performanceName}
-                    artistNameEng={livePerformance.lineupName}
-                    isLive={true}
-                  />
+                 <div className="relative h-[226px] w-full overflow-hidden rounded-[16px] shadow-sm">
+                    <img
+                      src={MOCK_ARTISTS[activeDay]?.[0]?.imageUrl}
+                      alt={MOCK_ARTISTS[activeDay]?.[0]?.performanceName}
+                      className="absolute inset-0 h-full w-full object-cover"
+                    />
+                 </div>
                 ) : (
                   <PerformanceCard
                   title={livePerformance.performanceName}
@@ -231,9 +320,9 @@ function PerformanceListPage() {
 
           {/* 🎤 아티스트 공연 그룹 */}
           {artistPerformances.length > 0 && (
-            <div className="flex flex-col w-full bg-gradient-to-b from-[#FFF0F8]/50 to-white mt-2 border-t-1 border-[#EDEEF0]">
+            <div className="flex flex-col w-full bg-gradient-to-b from-[#FFF0F8]/50 to-white mt-2">
               {/* 아티스트 공연 토글 헤더 */}
-              <div className="flex items-center justify-between px-4 py-2 border-b-1 border-[#EDEEF0]">
+              <div className="flex items-center justify-between px-4 py-2">
                 <div className="text-heading-3 text-[#1F242C]">아티스트 공연</div>
                 <button onClick={() => setIsArtistOpen(!isArtistOpen)} className="active:opacity-70">
                   <img
@@ -248,25 +337,17 @@ function PerformanceListPage() {
               
               {/* 아티스트 공연 리스트 본문 (isArtistOpen이 true일 때만 보임) */}
               {isArtistOpen && (
-                <div className="flex flex-col px-4 gap-4 pb-6 pt-4">
-                  {artistPerformances.map((perf) => {
-                    const isLive = perf.performanceStatus === "ONGOING";
-                    return (
-                      <Link key={perf.id} to={`/performance/${perf.id}`} className="block active:opacity-70 transition-opacity">
-                        <div className="flex flex-col gap-[8px]">
-                          <p className="text-[#4A5568] text-caption">{formatTime(perf.startTime)}</p>
-                          <ArtistCard
-                            performanceId={perf.id} 
-                            artistNameKor={perf.performanceName}
-                            artistNameEng={perf.lineupName}
-                            isLive={isLive}
-                          />
-                        </div>
-                      </Link>
-                    );
-                  })}
-                </div>
-              )}
+              <div className="flex flex-col gap-4 px-4 pb-6 pt-4">
+                {artistPerformances.map((artist) => (
+                  <img
+                    key={artist.id}
+                    src={artist.imageUrl}
+                    alt={artist.performanceName}
+                    className="w-full"
+                  />
+                ))}
+              </div>
+            )}
             </div>
           )}
 
