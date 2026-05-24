@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { getPerformanceImages } from '../../apis/performance';
 
 // 외부에서 카드를 부를 때 넣어줘야 할 데이터 타입

@@ -1,4 +1,4 @@
-import { useParams, Link } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import { useState, useEffect } from "react";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
