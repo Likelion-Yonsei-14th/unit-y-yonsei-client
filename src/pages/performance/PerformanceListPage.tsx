@@ -3,7 +3,6 @@ import { useLocation, useNavigate, Link } from "react-router-dom";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
-import ArtistCard from "../../components/performance/ArtistCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
 import { getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
