@@ -48,9 +48,9 @@ function BoothList() {
     !activeTab || activeTab === "2"
       ? undefined
       : activeLocation === "백양로"
-        ? "/map/map-b.svg"
+        ? "/map/map-b.png"
         : activeLocation === "한글탑"
-          ? "/map/map-h.svg"
+          ? "/map/map-h.png"
           : undefined;
 
   useEffect(() => {

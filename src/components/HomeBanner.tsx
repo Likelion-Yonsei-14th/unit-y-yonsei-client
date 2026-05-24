@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 
 const banners = [
@@ -69,7 +70,8 @@ function HomeBanner() {
         }}
       >
         {banners.map((banner) => (
-          <div
+          <Link
+            to={banner.link}
             key={banner.id}
             className="h-full w-full shrink-0"
           >
@@ -78,7 +80,7 @@ function HomeBanner() {
               alt="배너"
               className="h-full w-full object-cover"
             />
-          </div>
+          </Link>
         ))}
       </div>
 
