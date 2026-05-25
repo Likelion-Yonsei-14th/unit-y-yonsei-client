@@ -40,37 +40,37 @@ const MOCK_ARTISTS: Record<string, MockArtist[]> = {
       id: 1001,
       performanceName: "신인류",
       lineupName: "Shin In Ryu",
-      imageUrl: "/performance/artist/shin-in-ryu.svg",
+      imageUrl: "/performance/artist/shin-in-ryu.png",
     },
     {
       id: 1002,
       performanceName: "드래곤포니",
       lineupName: "Dragon Pony",
-      imageUrl: "/performance/artist/dragon-pony.svg",
+      imageUrl: "/performance/artist/dragon-pony.png",
     },
     {
       id: 1003,
       performanceName: "윤마치",
       lineupName: "MRCH",
-      imageUrl: "/performance/artist/mrch.svg",
+      imageUrl: "/performance/artist/mrch.png",
     },
     {
       id: 1004,
       performanceName: "터치드",
       lineupName: "Touched",
-      imageUrl: "/performance/artist/touched.svg",
+      imageUrl: "/performance/artist/touched.png",
     },
     {
       id: 1005,
       performanceName: "실리카겔",
       lineupName: "Silica Gel",
-      imageUrl: "/performance/artist/silicagel.svg",
+      imageUrl: "/performance/artist/silicagel.png",
     },
     {
       id: 1006,
       performanceName: "YB",
       lineupName: "YB",
-      imageUrl: "/performance/artist/yb.svg",
+      imageUrl: "/performance/artist/yb.png",
     },
   ],
 
@@ -79,37 +79,37 @@ const MOCK_ARTISTS: Record<string, MockArtist[]> = {
       id: 2001,
       performanceName: "민수",
       lineupName: "MINSOO",
-      imageUrl: "/performance/artist/minsoo.svg",
+      imageUrl: "/performance/artist/minsoo.png",
     },
     {
       id: 2002,
       performanceName: "오존",
       lineupName: "O3ohn",
-      imageUrl: "/performance/artist/o3ohn.svg",
+      imageUrl: "/performance/artist/o3ohn.png",
     },
     {
       id: 2003,
       performanceName: "리도어",
       lineupName: "Redoor",
-      imageUrl: "/performance/artist/redoor.svg",
+      imageUrl: "/performance/artist/redoor.png",
     },
     {
       id: 2004,
       performanceName: "데이먼스 이어",
       lineupName: "DAMONS YEAR",
-      imageUrl: "/performance/artist/damons-year.svg",
+      imageUrl: "/performance/artist/damons-year.png",
     },
     {
       id: 2005,
       performanceName: "카더가든",
       lineupName: "Car, the Garden",
-      imageUrl: "/performance/artist/car-the-garden.svg",
+      imageUrl: "/performance/artist/car-the-garden.png",
     },
     {
       id: 2006,
       performanceName: "넬",
       lineupName: "NELL",
-      imageUrl: "/performance/artist/nell.svg",
+      imageUrl: "/performance/artist/nell.png",
     },
   ],
 };
@@ -292,7 +292,9 @@ function PerformanceListPage() {
                       <Link key={perf.id} to={`/performance/${perf.id}`} className="block active:opacity-70 transition-opacity">
                         <div
                           className={`flex w-full flex-col py-4 border-l-[4px] ${
-                            isLive ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]" : "border-[#868D9A] bg-white"
+                            isLive 
+                            ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6] border-transparent"
+                            : "border-[#868D9A] bg-white"
                           }`}
                           style={{
                             borderImage: isLive ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' : 'none',
@@ -336,16 +338,46 @@ function PerformanceListPage() {
               
               {/* 아티스트 공연 리스트 본문 (isArtistOpen이 true일 때만 보임) */}
               {isArtistOpen && (
-              <div className="flex flex-col gap-4 px-4 pb-6 pt-4">
-                {artistPerformances.map((artist) => (
-                  <img
-                    key={artist.id}
-                    src={artist.imageUrl}
-                    alt={artist.performanceName}
-                    className="w-full"
-                  />
-                ))}
-              </div>
+                <div className="flex flex-col px-4 pb-4">
+                  {artistPerformances.map((artist) => {
+                    // 💡 Mock 데이터에 상태가 없을 경우를 대비해 기본값 분기 처리
+                    // 실제 API 데이터를 적용하게 되면 artist.performanceStatus === "ONGOING" 등으로 변경하면 됩니다.
+                    const isLive = (artist as any).performanceStatus === "ONGOING";
+                    const startTime = (artist as any).startTime || "18:00";
+
+                    return (
+                      <Link key={artist.id} to={`/performance/${artist.id}`} className="block active:opacity-70 transition-opacity">
+                        
+                        {/* ✨ 원하셨던 Tailwind 기반 하이브리드 타임라인 컨테이너 적용 */}
+                        <div
+                          className={`flex w-full flex-col py-4 border-l-[4px] ${
+                            isLive 
+                              ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6] border-transparent" 
+                              : "bg-white border-[#868D9A]"
+                          }`}
+                          style={{
+                            borderImage: isLive ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' : 'none',
+                          }}
+                        >
+                          {/* 내부 여백 및 텍스트/카드 배치 레이아웃 */}
+                          <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
+                            <p className="text-[#4A5568] text-caption">{formatTime(startTime)}</p>
+                            
+                            {/* 이전에 설계한 아티스트 전용 카드 컴포넌트 연결 */}
+                            <ArtistCard
+                              performanceId={artist.id}
+                              artistNameKor={artist.performanceName}
+                              artistNameEng={artist.lineupName}
+                              isLive={isLive}
+                            />
+                          </div>
+                        </div>
+
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
             )}
             </div>
           )}
