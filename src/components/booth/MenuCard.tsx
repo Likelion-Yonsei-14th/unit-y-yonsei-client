@@ -57,7 +57,11 @@ function MenuCard({
               isSoldOut ? "text-[#1F242C]" : "text-[#1E53FF]"
             }`}
           >
-            {isSoldOut ? "마감" : `${price.toLocaleString()}원`}
+            {isSoldOut
+              ? "마감"
+              : price > 0
+                ? `${price.toLocaleString()}원`
+                : ""}
           </p>
         </div>
       </div>
