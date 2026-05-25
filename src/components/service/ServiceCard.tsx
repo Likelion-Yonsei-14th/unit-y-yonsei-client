@@ -25,7 +25,7 @@ export const ServiceCard = ({
         <img
           src={thumbnail}
           alt={title}
-          className="w-[64px] h-[64px] object-contain"
+          className="w-[80px] h-[80px] object-contain"
         />
       </div>
       {/* 3. [Right Content] */}
