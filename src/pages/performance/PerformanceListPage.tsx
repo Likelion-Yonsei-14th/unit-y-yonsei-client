@@ -272,7 +272,7 @@ function PerformanceListPage() {
             <div className="flex flex-col w-full">
               {/* 학생 공연 토글 헤더 */}
               <div className="flex items-center justify-between px-4 py-2 bg-white">
-                <div className="text-heading-3 text-[#1F242C]">학생 공연</div>
+                <div className="text-heading-3 text-[#1F242C] h-[40px] items-center flex">학생 공연</div>
                 <button onClick={() => setIsStudentOpen(!isStudentOpen)} className="active:opacity-70">
                   <img
                     src="/svg/Chevron_Down.svg"
@@ -322,10 +322,10 @@ function PerformanceListPage() {
 
           {/* 🎤 아티스트 공연 그룹 */}
           {artistPerformances.length > 0 && (
-            <div className="flex flex-col w-full bg-gradient-to-b from-[#FFF0F8]/50 to-white mt-2">
+            <div className="flex flex-col w-full mt-2">
               {/* 아티스트 공연 토글 헤더 */}
               <div className="flex items-center justify-between px-4 py-2">
-                <div className="text-heading-3 text-[#1F242C]">아티스트 공연</div>
+                <div className="text-heading-3 text-[#1F242C] h-[40px] items-center flex">아티스트 공연</div>
                 <button onClick={() => setIsArtistOpen(!isArtistOpen)} className="active:opacity-70">
                   <img
                     src="/svg/Chevron_Down.svg"
@@ -344,10 +344,8 @@ function PerformanceListPage() {
                     // 💡 Mock 데이터에 상태가 없을 경우를 대비해 기본값 분기 처리
                     // 실제 API 데이터를 적용하게 되면 artist.performanceStatus === "ONGOING" 등으로 변경하면 됩니다.
                     const isLive = (artist as any).performanceStatus === "ONGOING";
-                    const startTime = (artist as any).startTime || "18:00";
 
                     return (
-                      <Link key={artist.id} to={`/performance/${artist.id}`} className="block active:opacity-70 transition-opacity">
                         
                         <div
                           className={`flex w-full flex-col py-4 border-l-[4px] ${
@@ -361,7 +359,6 @@ function PerformanceListPage() {
                         >
                           {/* 내부 여백 및 텍스트/카드 배치 레이아웃 */}
                           <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                            <p className="text-[#4A5568] text-caption">{formatTime(startTime)}</p>
                             
                             {/* 이전에 설계한 아티스트 전용 카드 컴포넌트 연결 */}
                             <ArtistCard
@@ -374,7 +371,6 @@ function PerformanceListPage() {
                           </div>
                         </div>
 
-                      </Link>
                     );
                   })}
                 </div>
