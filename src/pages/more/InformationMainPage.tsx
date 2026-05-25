@@ -9,9 +9,9 @@ import type { Notice } from '../../apis/types/more';
 
 const mockData = {
   supportServiceList: [
-    { id: 1, title: "분실물 안내", description: "습득 분실물 확인", thumbnail: "/character/no-result-character.svg" },
+    { id: 1, title: "분실물 안내", description: "습득 분실물 확인", thumbnail: "/character/lostfound-character.svg" },
     { id: 2, title: "배리어프리 이동 동선", description: "휠체어 이동 약자 안내 지도", thumbnail: "/character/barrier-free-character.svg" },
-    { id: 3, title: "만족도 평가 및 리뷰", description: "대동제 웹서비스가 만족스러우셨나요?", thumbnail: "/character/review-character.svg" },
+    { id: 3, title: "만족도 평가 및 리뷰", description: "대동제 웹서비스가 만족스러우셨나요?", thumbnail: "/character/review-1-character.svg" },
     { id: 4, title: "만든이들", description: "IT창업동아리 멋쟁이사자처럼 연세 14기 🦁", thumbnail: "/character/maker-character.svg" }
   ]
 };

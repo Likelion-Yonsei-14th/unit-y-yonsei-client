@@ -131,7 +131,7 @@ export default function LostFound() {
             </div>
 
             <div className="mt-[12px] rounded-[8px] bg-[#EDEEF0] px-[20px] py-[14px] text-heading-3">
-              010-0000-0000
+              student2026@yonsei.ac.kr
             </div>
 
             <p className="mt-[12px] text-body-2 text-[#4A5568]">
