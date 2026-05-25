@@ -7,6 +7,7 @@ import BoothCard from "../../components/booth/BoothCard";
 import BottomNav from "../../components/common/BottomNav";
 import { useLocation, useNavigate } from "react-router-dom";
 import MapAccordion from "../../components/common/MapAccordion";
+import FestivalBoothMap from "../../components/booth/map/FestivalBoothMap";
 import { getBooths, getFestivalDay, postBoothClick, searchBooths } from "../../apis/booth";
 import type { BoothResponse } from "../../apis/types/booth";
 
@@ -28,6 +29,7 @@ function BoothList() {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
   const [booths, setBooths] = useState<BoothResponse[]>([]);
+  const [mapMode, setMapMode] = useState(false);
   const location = useLocation();
   const initialActiveTab = location.state?.activeTab;
   const [activeTab, setActiveTab] = useState<string | null>(
@@ -131,8 +133,12 @@ function BoothList() {
     fetchBooths();
   }, [activeTab, activeFilter, searchQuery]);
 
-  if (!activeTab) return null;
+  // 지도 이미지가 없는 상태(전체/송도)로 바뀌면 인라인 지도 모드 해제.
+  useEffect(() => {
+    if (mapMode && !mapImage) setMapMode(false);
+  }, [mapMode, mapImage]);
 
+  if (!activeTab) return null;
 
   return (
     <div className="min-h-dvh bg-white">
@@ -154,13 +160,25 @@ function BoothList() {
             ))}
           </div>
         )}
-          <MapAccordion
-            title="부스 안내 지도"
-            imageSrc={mapImage}
-          />
+          {!mapMode && (
+            <MapAccordion
+              title="부스 안내 지도"
+              defaultOpen
+              imageSrc={mapImage}
+              onFindOnMap={mapImage ? () => setMapMode(true) : undefined}
+            />
+          )}
         </div>
         </div>
         
+        {mapMode && mapImage ? (
+        <FestivalBoothMap
+          booths={booths}
+          imageSrc={mapImage}
+          onClose={() => setMapMode(false)}
+          onBoothOpen={handleBoothClick}
+        />
+        ) : (
         <div className="flex-1 overflow-y-auto scrollbar-hide pb-[50px]">
         <div className="px-4 mt-2 pb-25">
           {booths.length === 0 ? (
@@ -203,6 +221,7 @@ function BoothList() {
           )}
         </div>
       </div>
+        )}
 
       <BottomNav />
     </div>
