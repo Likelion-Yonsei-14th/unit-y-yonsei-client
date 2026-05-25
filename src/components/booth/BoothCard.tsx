@@ -6,7 +6,7 @@ type BoothCardProps = {
   waiting?: string;
   waitingStatus?: WaitingStatus;
   department: string;
-  boothNumber: string;
+  boothNumber?: string | number | null;
   tags: string[];
   rank?: number;
   showArrow?: boolean;
@@ -106,7 +106,9 @@ function BoothCard({
           </div>
 
           <p className="mt-1 text-caption text-[#4A5568]">
-            {department} · {location ? `${location} ` : ""}부스 #{boothNumber}
+            {department}
+            {location ? ` · ${location}` : ""}
+            {boothNumber ? ` 부스 #${boothNumber}` : ""}
           </p>
 
           <div className="mt-1.5 flex gap-1">
