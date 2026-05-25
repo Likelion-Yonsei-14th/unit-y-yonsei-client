@@ -5,7 +5,7 @@ import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
-import { getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
+import { getCurrentPerformance, getPerformanceImages, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 import ArtistCard from "../../components/performance/ArtistCard";
 
@@ -122,7 +122,9 @@ function PerformanceListPage() {
   const [activeLocation, setActiveLocation] = useState("all");
 
   const [performances, setPerformances] = useState<Performance[]>([]);
-  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);  const [isLoading, setIsLoading] = useState(true);
+  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);  
+  const [isLoading, setIsLoading] = useState(true);
+  const [performanceImageMap, setPerformanceImageMap] = useState<Record<number, string>>({});
 
   const [isStudentOpen, setIsStudentOpen] = useState(true);
   const [isArtistOpen, setIsArtistOpen] = useState(true);
@@ -139,7 +141,37 @@ function PerformanceListPage() {
         const current = currentResult[0]?.performance ?? null;
         setLivePerformance(current);
 
-        if (listResult) setPerformances(listResult);
+        if (listResult) {
+            setPerformances(listResult);
+
+            const imageResults = await Promise.all(
+              listResult.map(async (performance) => {
+                try {
+                  const images = await getPerformanceImages(performance.id);
+                  const firstImage = images?.[0]?.imageUrl;
+
+                  return {
+                    id: performance.id,
+                    imageUrl: firstImage,
+                  };
+                } catch {
+                  return {
+                    id: performance.id,
+                    imageUrl: null,
+                  };
+                }
+              })
+            );
+
+            const imageMap = imageResults.reduce<Record<number, string>>((acc, item) => {
+              if (item.imageUrl) {
+                acc[item.id] = item.imageUrl;
+              }
+              return acc;
+            }, {});
+
+            setPerformanceImageMap(imageMap);
+          }
       } catch (error) {
         console.error("데이터를 불러오지 못했습니다.", error);
       } finally {
@@ -249,6 +281,7 @@ function PerformanceListPage() {
                   livePerformance.hashtag3,
                 ].filter(Boolean) as string[]}
                 isLive={true}
+                imageUrl={performanceImageMap[livePerformance.id] || null}
               />
             </Link>
           )}
@@ -330,6 +363,7 @@ function PerformanceListPage() {
                               location={perf.locationName}
                               tags={[perf.hashtag1, perf.hashtag2, perf.hashtag3].filter(Boolean) as string[]}
                               isLive={isLive}
+                              imageUrl={performanceImageMap[perf.id] || null}
                             />
                           </div>
                         </div>
