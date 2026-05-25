@@ -76,7 +76,7 @@ export const InformationMainPage = () => {
               <div className="flex items-center gap-[8px]">
                 {notice.isPinned && (
                   <span className="px-[6px] py-[2px] text-label text-[#1E53FF] bg-[#E9EEFF] rounded-full">
-                    PIN
+                    NEW
                   </span>
                 )}
                 <span className="text-heading-3">{notice.title}</span>

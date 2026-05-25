@@ -11,6 +11,8 @@ function NoticeDetailPage() {
   const [notice, setNotice] = useState<Notice | null>(null);
   const [isLoading, setIsLoading] = useState(true);
 
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
   useEffect(() => {
     if (!id) return;
 
@@ -23,6 +25,13 @@ function NoticeDetailPage() {
       .finally(() => setIsLoading(false));
   }, [id]);
 
+  const handleImageScroll = (e: React.UIEvent<HTMLDivElement>) => {
+    const scrollLeft = e.currentTarget.scrollLeft;
+    const width = e.currentTarget.clientWidth;
+    const newIndex = Math.round(scrollLeft / width);
+    setCurrentImageIndex(newIndex);
+  };
+
   if (isLoading) {
     return <div className="flex min-h-dvh items-center justify-center">불러오는 중...</div>;
   }
@@ -30,6 +39,10 @@ function NoticeDetailPage() {
   if (!notice) {
     return <div className="flex min-h-dvh items-center justify-center">공지사항을 찾을 수 없습니다.</div>;
   }
+
+  const images = notice.images && notice.images.length > 0
+  ? notice.images.map((img) => img.imageUrl)
+  : (notice.imageUrl ? [notice.imageUrl] : []);
 
   return (
     <div className="min-h-dvh bg-white">
@@ -45,15 +58,29 @@ function NoticeDetailPage() {
           </span>
         </section>
 
-        {notice.hasImage && notice.imageUrl && (
-          <section className="h-[496px] mt-[24px] bg-white">
-            <div className="w-full h-full overflow-hidden bg-[#EDEEF0]">
-              <img
-                src={notice.imageUrl}
-                alt="공지 이미지"
-                className="w-full h-full object-cover"
-              />
+        {/* 다중 이미지 슬라이더 (스와이프) 영역 */}
+        {images.length > 0 && (
+          <section className="relative h-[496px] mt-[24px] bg-white">
+            <div
+              className="flex w-full h-full overflow-x-auto snap-x snap-mandatory scrollbar-hide"
+              onScroll={handleImageScroll}
+            >
+              {images.map((url, index) => (
+                <img
+                  key={index}
+                  src={url}
+                  alt={`공지 이미지 ${index + 1}`}
+                  className="w-full h-full flex-shrink-0 object-cover snap-center bg-[#EDEEF0]"
+                />
+              ))}
             </div>
+
+            {/* 여러 장일 경우에만 우측 하단에 인디케이터 (1 / 3) 표시 */}
+            {images.length > 1 && (
+              <div className="absolute bottom-4 right-4 bg-black/60 text-white text-[12px] font-medium px-[10px] py-[4px] rounded-full backdrop-blur-sm">
+                {currentImageIndex + 1} / {images.length}
+              </div>
+            )}
           </section>
         )}
 
