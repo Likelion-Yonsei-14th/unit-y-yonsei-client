@@ -70,11 +70,11 @@ function BoothCard({
       )}
 
       <div className="flex min-h-[115px] overflow-hidden bg-white rounded-[0.88rem]">
-        <div className="w-20 min-h-[115px] shrink-0 items-center justify-center bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF] flex overflow-hidden">
+        <div className="w-[92px] min-h-[115px] shrink-0 items-center justify-center bg-linear-to-r from-[#E9EEFF] to-[#F1EEFF] flex overflow-hidden">
             <img
               src={imageUrl || "/character/booth-character.svg"}
               alt=""
-              className="h-[87px] w-[80px] object-contain"
+              className={imageUrl ? "h-full w-full object-cover" : "h-[87px] w-[80px] object-contain"}
             />
         </div>
 
