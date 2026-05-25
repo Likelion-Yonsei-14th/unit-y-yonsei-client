@@ -7,6 +7,7 @@ import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
 import { getCurrentPerformance, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
+import ArtistCard from "../../components/performance/ArtistCard";
 
 type MockArtist = {
   id: number;
@@ -348,7 +349,6 @@ function PerformanceListPage() {
                     return (
                       <Link key={artist.id} to={`/performance/${artist.id}`} className="block active:opacity-70 transition-opacity">
                         
-                        {/* ✨ 원하셨던 Tailwind 기반 하이브리드 타임라인 컨테이너 적용 */}
                         <div
                           className={`flex w-full flex-col py-4 border-l-[4px] ${
                             isLive 
@@ -368,6 +368,7 @@ function PerformanceListPage() {
                               performanceId={artist.id}
                               artistNameKor={artist.performanceName}
                               artistNameEng={artist.lineupName}
+                              imageUrl={artist.imageUrl}
                               isLive={isLive}
                             />
                           </div>
@@ -378,7 +379,6 @@ function PerformanceListPage() {
                   })}
                 </div>
               )}
-            )}
             </div>
           )}
 
