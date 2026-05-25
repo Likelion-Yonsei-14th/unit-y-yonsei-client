@@ -22,6 +22,19 @@ function BoothDetailPage() {
   const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
   const [boothImages, setBoothImages] = useState<BoothImageResponse[]>([]);
 
+  const getDateLabel = (date: number) => {
+  switch (date) {
+    case 2:
+      return "5/27(수)";
+    case 3:
+      return "5/28(목)";
+    case 4:
+      return "5/29(금)";
+    default:
+      return "";
+  }
+};
+
   const formatTime = (time: string | null) => {
   if (!time) return "";
 
@@ -156,6 +169,16 @@ const getButtonText = () => {
               </span>
             </div>
 
+            <div className="mt-1.5 flex gap-1">
+              {booth.representativeMenus?.map((menu) => (
+                <span
+                  key={menu}
+                  className="rounded-full bg-[#EDEEF0] px-2 py-0.5 text-label text-[#4A5568]"
+                >
+                  #{menu}
+                </span>
+              ))}
+            </div>
             <p className="mt-[16px] text-heading-3 text-[#4A5568]">
               {booth.organization} · {booth.sector}
               {booth.location ? ` 부스 #${booth.location}` : ""}
@@ -163,6 +186,7 @@ const getButtonText = () => {
 
             <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568] mt-[4px]">
               <img src="/performance/icon-clock.svg" alt="시계" />
+              {getDateLabel(booth.date)} {" "}
               {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
             </div>
 
