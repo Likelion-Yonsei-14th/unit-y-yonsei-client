@@ -4,12 +4,19 @@ type MapAccordionProps = {
   title?: string;
   defaultOpen?: boolean;
   imageSrc?: string;
+  /**
+   * 부스 페이지에서 "지도에서 부스 찾기" CTA 를 노출하고 싶을 때 주입.
+   * 누르면 인라인 지도 모드로 전환한다(상태는 부모가 관리). 미지정 시 CTA 없음 —
+   * 공연 목록 등 공유 사용처는 기존 동작(Expand 아이콘 → 정적 이미지 모달)을 그대로 유지.
+   */
+  onFindOnMap?: () => void;
 };
 
 export default function MapAccordion({
   title = "안내 지도",
   defaultOpen = false,
   imageSrc,
+  onFindOnMap,
 }: MapAccordionProps) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
   const [isFullMapOpen, setIsFullMapOpen] = useState(false);
@@ -80,17 +87,31 @@ export default function MapAccordion({
               className="h-full w-full object-cover object-center"
             />
 
-            <button
-              type="button"
-              onClick={() => setIsFullMapOpen(true)}
-              className="absolute bottom-[12px] right-[12px]"
-            >
-              <img
-                src="/map/Expand.svg"
-                alt="전체 지도 보기"
-                className="h-[24px] w-[24px]"
-              />
-            </button>
+            {/* 공유 사용처(공연 등): 기존 Expand 아이콘 → 정적 이미지 모달 */}
+            {!onFindOnMap && (
+              <button
+                type="button"
+                onClick={() => setIsFullMapOpen(true)}
+                className="absolute bottom-[12px] right-[12px]"
+              >
+                <img
+                  src="/map/Expand.svg"
+                  alt="전체 지도 보기"
+                  className="h-[24px] w-[24px]"
+                />
+              </button>
+            )}
+
+            {/* 부스 페이지: 인라인 지도 모드 진입 CTA (어두운 글래스 펠 — 지난 버전 스타일) */}
+            {onFindOnMap && (
+              <button
+                type="button"
+                onClick={onFindOnMap}
+                className="absolute bottom-[12px] right-[12px] rounded-[10px] bg-black/55 px-[12px] py-[6px] text-label text-white backdrop-blur"
+              >
+                지도에서 부스 찾기
+              </button>
+            )}
           </div>
         )}
       </div>
