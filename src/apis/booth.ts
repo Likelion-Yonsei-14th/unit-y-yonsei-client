@@ -6,14 +6,20 @@ type GetBoothsParams = {
   sector?: string;
   isFoodTruck?: boolean;
   isFood?: boolean;
+  page?: number;
+  size?: number;
 };
 
 export const getBooths = async (params: GetBoothsParams) => {
   const response = await axiosInstance.get<BoothListResponse>("/api/booths", {
-    params,
+    params: {
+      page: 0,
+      size: 100,
+      ...params,
+    },
   });
 
-  return response.data.data;
+  return response.data.data.content;
 };
 
 export const getBoothDetail = async (id: number) => {
@@ -132,11 +138,13 @@ export const searchBooths = async (keyword: string) => {
     {
       params: {
         keyword,
+        page: 0,
+        size: 100,
       },
     }
   );
 
-  return response.data.data;
+  return response.data.data.content;
 };
 
 export const getBoothMenus = async (boothId: number) => {
