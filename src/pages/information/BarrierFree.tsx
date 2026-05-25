@@ -129,7 +129,8 @@ export default function BarrierFree() {
               ))
               ) : (
                 <div className="py-10 text-center text-body-2 text-gray-500">
-                  등록된 배리어프리 시설 정보가 없습니다.
+                  현재 배리어프리 시설 정보를 준비 중이에요.
+                  <br/> 추후 업데이트 될 예정입니다.
                 </div>
                 )}
             </div>
