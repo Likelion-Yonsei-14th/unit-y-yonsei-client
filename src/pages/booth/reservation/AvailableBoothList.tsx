@@ -49,6 +49,8 @@ function AvailableBoothListPage() {
   const selectedFilter = activeTab ? selectedFilters[activeTab] : "전체";    const [reservableBooths, setReservableBooths] = useState<ReservableBoothResponse[]>([]);
 
   useEffect(() => {
+    if (!activeTab) return;
+    
     const fetchReservableBooths = async () => {
       try {
         if (searchtext.trim()) {

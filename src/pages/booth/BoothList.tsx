@@ -126,6 +126,7 @@ function BoothList() {
             activeFilter === "all"
               ? undefined
               : activeFilter === "foodtruck",
+          size: 100,
         });
 
         setBooths(data);

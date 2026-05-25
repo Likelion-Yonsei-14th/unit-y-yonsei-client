@@ -38,15 +38,23 @@ export type BoothResponse = {
   };
 };
 
+export type PageResponse<T> = {
+  content: T[];
+  page: number;
+  size: number;
+  totalElements: number;
+  totalPages: number;
+  hasNext: boolean;
+};
+
 export type BoothListResponse = {
   success: boolean;
-  data: BoothResponse[];
+  data: PageResponse<BoothResponse>;
   error: {
     code: string;
     message: string;
   } | null;
 };
-
 
 export type BoothDetailResponse = BoothResponse;
 
