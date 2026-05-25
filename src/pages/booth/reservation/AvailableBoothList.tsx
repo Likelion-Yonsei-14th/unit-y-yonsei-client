@@ -145,9 +145,18 @@ const filteredBooths = reservableBooths
       {activeTab === "reservation" && (
         <div className="mb-[16px]"/>
       )}
+
+      {activeTab !== "reservation" && (
+      <div className="px-[1rem] mb-[0.5rem]">
+        <SearchBar
+          value={searchtext}
+          onChange={setSearchtext}
+          />
+      </div>
+      )}
       
     {currentFilters.length > 0 && (
-      <div className="flex gap-[0.5rem] px-[1rem] mb-[1rem]">
+      <div className="flex gap-[0.5rem] px-[1rem] mb-[0.5rem]">
         {currentFilters.map((filter) => (
           <FilterChip
             key={filter}
@@ -159,14 +168,7 @@ const filteredBooths = reservableBooths
       </div>
     )}
 
-      {activeTab !== "reservation" && (
-      <div className="px-[1rem] mb-[1rem]">
-        <SearchBar
-          value={searchtext}
-          onChange={setSearchtext}
-          />
-      </div>
-      )}
+      
       </div>
 
       <main className="flex-1 overflow-y-auto scrollbar-hide px-[16px] pb-[83px]">

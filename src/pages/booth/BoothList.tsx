@@ -11,36 +11,22 @@ import { getBooths, getFestivalDay, postBoothClick, searchBooths } from "../../a
 import type { BoothResponse } from "../../apis/types/booth";
 
 
+const FILTER_CHIPS = [
+  { id: "all", label: "전체" },
+  { id: "백양로", label: "백양로" },
+  { id: "한글탑", label: "한글탑" },
+  { id: "foodtruck", label: "푸드트럭" },
+];
+
 const DATE_TABS = [
   { id: "2", label: "5/27 송도" },
   { id: "3", label: "5/28 신촌" },
   { id: "4", label: "5/29 신촌" },
 ];
 
-const FILTER_CHIPS = [
-  { id: "all", label: "전체" },
-  { id: "booth", label: "부스" },
-  { id: "foodtruck", label: "푸드트럭" },
-];
-
-const LOCATION_CHIPS: Record<string, { id: string; label: string }[]> = {
-  "2": [],
-  "3": [
-    { id: "all", label: "전체" },
-    { id: "백양로", label: "백양로" },
-    { id: "한글탑", label: "한글탑" },
-  ],
-  "4": [
-    { id: "all", label: "전체" },
-    { id: "백양로", label: "백양로" },
-    { id: "한글탑", label: "한글탑" },
-  ],
-};
-
 function BoothList() {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState("all");
-  const [activeLocation, setActiveLocation] = useState("all");
   const [booths, setBooths] = useState<BoothResponse[]>([]);
   const location = useLocation();
   const initialActiveTab = location.state?.activeTab;
@@ -50,13 +36,13 @@ function BoothList() {
   
 
   const mapImage =
-    !activeTab || activeTab === "2"
-      ? undefined
-      : activeLocation === "백양로"
-        ? "/map/map-b.png"
-        : activeLocation === "한글탑"
-          ? "/map/map-h.png"
-          : undefined;
+  !activeTab || activeTab === "2"
+    ? undefined
+    : activeFilter === "백양로"
+      ? "/map/map-b.png"
+      : activeFilter === "한글탑"
+        ? "/map/map-h.png"
+        : undefined;
 
   useEffect(() => {
   if (initialActiveTab) return;
@@ -93,7 +79,6 @@ function BoothList() {
 
   function handleTabChange(tab: string) {
     setActiveTab(tab);
-    setActiveLocation("all");
     setActiveFilter("all");
   }
 
@@ -106,9 +91,9 @@ function BoothList() {
         const sector =
           activeTab === "2"
             ? "송도"
-            : activeLocation === "all"
-              ? undefined
-              : activeLocation;
+            : activeFilter === "백양로" || activeFilter === "한글탑"
+              ? activeFilter
+              : undefined;
 
         if (searchQuery.trim()) {
         const data = await searchBooths(searchQuery.trim());
@@ -144,9 +129,7 @@ function BoothList() {
     };
 
     fetchBooths();
-  }, [activeTab, activeLocation, activeFilter, searchQuery]);
-
-  const locationChips = activeTab ? LOCATION_CHIPS[activeTab] ?? [] : [];
+  }, [activeTab, activeFilter, searchQuery]);
 
   if (!activeTab) return null;
 
@@ -157,41 +140,29 @@ function BoothList() {
         <TopBar title="부스" />
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
         <div className="px-4 pt-4 flex flex-col gap-3">
-          {locationChips.length > 0 && (
-            <div className="flex gap-2">
-              {locationChips.map((chip) => (
-                <FilterChip
-                  key={chip.id}
-                  label={chip.label}
-                  selected={activeLocation === chip.id}
-                  onClick={() => setActiveLocation(chip.id)}
-                />
-              ))}
-            </div>
-          )}
 
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
-
+          {activeTab !== "2" && (
+          <div className="flex gap-2">
+            {FILTER_CHIPS.map((chip) => (
+              <FilterChip
+                key={chip.id}
+                label={chip.label}
+                selected={activeFilter === chip.id}
+                onClick={() => setActiveFilter(chip.id)}
+              />
+            ))}
+          </div>
+        )}
           <MapAccordion
             title="부스 안내 지도"
             imageSrc={mapImage}
           />
         </div>
-
-        <div className="px-4 pt-3 pb-3 flex gap-2">
-          {FILTER_CHIPS.map((chip) => (
-            <FilterChip
-              key={chip.id}
-              label={chip.label}
-              selected={activeFilter === chip.id}
-              onClick={() => setActiveFilter(chip.id)}
-            />
-          ))}
-        </div>
         </div>
         
         <div className="flex-1 overflow-y-auto scrollbar-hide pb-[50px]">
-        <div className="px-4 pb-25">
+        <div className="px-4 mt-2 pb-25">
           {booths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">
               <img
