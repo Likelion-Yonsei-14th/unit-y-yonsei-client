@@ -1,5 +1,5 @@
 import { axiosInstance } from "./axiosInstance";
-import type { BoothDetailApiResponse, BoothListResponse, MenuListResponse } from "./types/booth";
+import type { BoothDetailApiResponse, BoothImageListResponse, BoothListResponse, MenuListResponse } from "./types/booth";
 
 type GetBoothsParams = {
   date?: number;
@@ -163,6 +163,14 @@ export const getFestivalDay = async () => {
 
 export const postBoothClick = async (boothId: number) => {
   const response = await axiosInstance.post(`/api/booths/${boothId}/clicks`);
+
+  return response.data.data;
+};
+
+export const getBoothImages = async (boothId: number) => {
+  const response = await axiosInstance.get<BoothImageListResponse>(
+    `/api/booths/${boothId}/images`
+  );
 
   return response.data.data;
 };

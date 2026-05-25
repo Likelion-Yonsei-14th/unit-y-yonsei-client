@@ -79,6 +79,7 @@ function BoothList() {
   navigate(`/booths/${booth.id}`, {
     state: {
       listBooth: booth,
+      activeTab,
     },
   });
 };

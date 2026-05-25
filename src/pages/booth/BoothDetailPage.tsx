@@ -1,23 +1,26 @@
 import { useEffect, useState } from "react";
-import { cancelReservation, getBoothDetail, getBoothMenus } from "../../apis/booth";
-import type { BoothDetailResponse, MenuResponse } from "../../apis/types/booth";
+import { cancelReservation, getBoothDetail, getBoothImages, getBoothMenus } from "../../apis/booth";
+import type { BoothDetailResponse, BoothImageResponse, MenuResponse } from "../../apis/types/booth";
 import MenuCard from "../../components/booth/MenuCard";
 import WaitingStatusCard from "../../components/booth/reservation/WaitingStatusCard";
 import BottomNav from "../../components/common/BottomNav";
 import TopBar from "../../components/common/TopBar";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import CancelConfirmModal from "../../components/CancelConfirmModal";
+import BoothImageSlider from "../../components/BoothImageSlider";
 
 function BoothDetailPage() {
   const { id } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
+  const previousTab = location.state?.activeTab;
   const [booth, setBooth] = useState<BoothDetailResponse | null>(null);
   const fromMyReservation = location.state?.fromMyReservation;
   const { reservation, reservationStatus, pin } = location.state ?? {};
   const waitingCount = booth?.waitingCount ?? 0;
   const [menus, setMenus] = useState<MenuResponse[]>([]);
   const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
+  const [boothImages, setBoothImages] = useState<BoothImageResponse[]>([]);
 
   const formatTime = (time: string | null) => {
   if (!time) return "";
@@ -60,6 +63,19 @@ useEffect(() => {
     }
   };
 
+  const fetchBoothImages = async () => {
+    if (!id) return;
+
+    try {
+      const data = await getBoothImages(Number(id));
+      setBoothImages(data);
+    } catch (error) {
+      console.error("부스 이미지 조회 실패", error);
+    }
+  };
+
+  fetchBoothImages();
+
    const fetchMenus = async () => {
     if (!id) return;
 
@@ -87,6 +103,13 @@ if (!booth) {
   );
 }
 
+const boothImageUrls =
+  boothImages.length > 0
+    ? boothImages
+        .sort((a, b) => a.displayOrder - b.displayOrder)
+        .map((image) => image.imageUrl)
+    : [booth.thumbnailUrl || "/character/booth-character.svg"];
+
 
 const getButtonText = () => {
   if (!fromMyReservation) return "예약하기";
@@ -101,18 +124,20 @@ const getButtonText = () => {
   return (
     <div className="min-h-dvh bg-white">
       <div className="sticky top-0 z-20 bg-white">
-        <TopBar title="부스 상세" showBackButton />
+        <TopBar title="부스 상세" showBackButton
+        onBack={() =>
+        navigate("/booth", {
+          state: {
+            activeTab: previousTab,
+          },
+        })
+      }
+   />
       </div>
 
       <main className="flex-1 overflow-y-auto no-scrollbar pb-[160px]">
         <section>
-          <div className="h-[260px] overflow-hidden bg-[#EDEEF0]">
-            <img
-              src={booth.thumbnailUrl || "/home/no-image.svg"}
-              alt=""
-              className="h-full w-full object-cover"
-            />
-          </div>
+            <BoothImageSlider images={boothImageUrls} />
 
           <div className="px-[16px] py-[20px]">
             <div className="flex items-center gap-[12px]">
@@ -136,16 +161,25 @@ const getButtonText = () => {
               {booth.location ? ` 부스 #${booth.location}` : ""}
             </p>
 
-            <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568]">
+            <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568] mt-[4px]">
               <img src="/performance/icon-clock.svg" alt="시계" />
               {formatTime(booth.openTime)} - {formatTime(booth.closeTime)}
+            </div>
+
+            <div className="flex flex-col gap-2 mt-[4px]">
+            {booth.instagram && (
+                  <a href={booth.instagram} target="_blank" rel="noreferrer" className="flex items-center gap-1 w-fit">
+                    <img src="/performance/icon-instagram.svg" alt="인스타" />
+                    <span className="px-2 py-0.5 bg-gray-100 rounded-full text-caption text-[#4A5568] hover:bg-gray-200">Instagram</span>
+                  </a>
+                )}
             </div>
 
             <p className="mt-[12px] whitespace-pre-line text-body-2">
               {booth.description}
             </p>
 
-            <div className="mt-[16px] rounded-[14px] border border-[#00C070] bg-[#E0FFF3] px-[24px] py-[20px] pb-[20px]">
+            <div className="mt-[16px] rounded-[14px] whitespace-pre-line border border-[#00C070] bg-[#E0FFF3] px-[24px] py-[20px] pb-[20px]">
               <p className="text-body-1">
                 {booth.notice || " 공지사항이 없습니다."}
               </p>
@@ -156,7 +190,7 @@ const getButtonText = () => {
         <div className="h-[12px] bg-[#EDEEF0]" />
 
         <section className="px-[16px] py-[20px]">
-          <div className="flex flex-col gap-[12px]">
+          <div className="flex flex-col whitespace-pre-line gap-[12px]">
             {menus.map((menu) => (
               <MenuCard
                 key={menu.id}
