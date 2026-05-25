@@ -60,9 +60,9 @@ function NoticePage() {
           {filteredNotices.length > 0 ? (
             filteredNotices.map((notice) => (
               <button
-                key={notice.id}
+                key={notice.noticeId}
                 type="button"
-                onClick={() => navigate(`/more/notice/${notice.id}`, { state: { notice } })}
+                onClick={() => navigate(`/more/notice/${notice.noticeId}`, { state: { notice } })}
                 className="flex flex-col gap-[8px] py-[16px] border-b border-[#EDEEF0] w-full text-left"
             >
               <div className="flex items-center justify-between w-full">

@@ -64,8 +64,13 @@ export const InformationMainPage = () => {
           <div className="flex flex-col">
             {notices.map((notice) => (
           <div
-            key={notice.id}
-            className="flex flex-col py-[16px] border-b border-[#EDEEF0]"
+            key={notice.noticeId}
+            onClick={() =>
+              navigate(`/more/notice/${notice.noticeId}`, {
+                state: notice,
+              })
+            }
+            className="flex flex-col py-[16px] border-b border-[#EDEEF0] cursor-pointer"
           >
             <div className="flex items-center justify-between w-full mb-[2px]">
               <div className="flex items-center gap-[8px]">

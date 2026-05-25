@@ -46,7 +46,7 @@ function BottomNav() {
       key: "more",
       label: "더보기",
       path: "/more",
-      activePaths: ["/more", "/more/barrier-free", "/more/lost-found", "/more/review","/more/review-submit","/more/review-done", "/more/makers", "/more/notices", "/more/notices/:Id"],
+      activePaths: ["/more", "/more/barrier-free", "/more/lost-found", "/more/review","/more/review-submit","/more/review-done", "/more/makers", "/more/notices", "/more/notice/:Id"],
       activeIcon: "/bottomNav/more-active.svg",
       inactiveIcon: "/bottomNav/more-inactive.svg",
       size: "w-[1.5rem] h-[1.5rem]",
