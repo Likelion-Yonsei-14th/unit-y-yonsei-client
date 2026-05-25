@@ -5,7 +5,7 @@ import SearchBar from "../../components/common/SearchBar";
 import FilterChip from "../../components/common/FilterChip";
 import BoothCard from "../../components/booth/BoothCard";
 import BottomNav from "../../components/common/BottomNav";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import MapAccordion from "../../components/common/MapAccordion";
 import { getBooths, getFestivalDay, postBoothClick, searchBooths } from "../../apis/booth";
 import type { BoothResponse } from "../../apis/types/booth";
@@ -42,7 +42,12 @@ function BoothList() {
   const [activeFilter, setActiveFilter] = useState("all");
   const [activeLocation, setActiveLocation] = useState("all");
   const [booths, setBooths] = useState<BoothResponse[]>([]);
-  const [activeTab, setActiveTab] = useState<string | null>(null);
+  const location = useLocation();
+  const initialActiveTab = location.state?.activeTab;
+  const [activeTab, setActiveTab] = useState<string | null>(
+    initialActiveTab ?? null
+  );  
+  
 
   const mapImage =
     !activeTab || activeTab === "2"
@@ -54,6 +59,8 @@ function BoothList() {
           : undefined;
 
   useEffect(() => {
+  if (initialActiveTab) return;
+
   const fetchFestivalDay = async () => {
     try {
       const day = await getFestivalDay();
@@ -65,7 +72,7 @@ function BoothList() {
   };
 
   fetchFestivalDay();
-}, []);
+}, [initialActiveTab]);
 
   const navigate = useNavigate();
 
@@ -149,8 +156,6 @@ function BoothList() {
       <div className="sticky top-0 z-20 bg-white">
         <TopBar title="부스" />
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
-
-      <div className="flex-1 overflow-y-auto scrollbar-hide">
         <div className="px-4 pt-4 flex flex-col gap-3">
           {locationChips.length > 0 && (
             <div className="flex gap-2">
@@ -184,8 +189,9 @@ function BoothList() {
           ))}
         </div>
         </div>
-
-        <div className="px-4 pb-6">
+        
+        <div className="flex-1 overflow-y-auto scrollbar-hide pb-[50px]">
+        <div className="px-4 pb-25">
           {booths.length === 0 ? (
             <div className="flex flex-col items-center pt-10">
               <img
