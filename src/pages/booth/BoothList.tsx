@@ -139,7 +139,7 @@ function BoothList() {
       <div className="sticky top-0 z-20 bg-white">
         <TopBar title="부스" />
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
-        <div className="px-4 pt-4 flex flex-col gap-3">
+        <div className="px-4 pt-4 flex flex-col gap-3 pb-2">
 
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
           {activeTab !== "2" && (
