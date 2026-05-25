@@ -213,7 +213,7 @@ function BoothList() {
                       : undefined
                   }
                   department={booth.organization}
-                  boothNumber={`${booth.location}`}
+                  boothNumber={booth.location}
                   tags={booth.representativeMenus}
                   location={booth.sector}
                   imageUrl={booth.thumbnailUrl}

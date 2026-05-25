@@ -132,7 +132,8 @@ const getButtonText = () => {
             </div>
 
             <p className="mt-[16px] text-heading-3 text-[#4A5568]">
-              {booth.organization} · {booth.sector} 부스 #{booth.location}
+              {booth.organization} · {booth.sector}
+              {booth.location ? ` 부스 #${booth.location}` : ""}
             </p>
 
             <div className="flex items-center gap-1 pb-0 text-body-2 text-[#4A5568]">
