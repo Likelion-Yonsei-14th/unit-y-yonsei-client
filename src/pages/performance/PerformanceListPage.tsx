@@ -307,8 +307,7 @@ function PerformanceListPage() {
                             borderImage: isLive ? 'linear-gradient(180deg, #7052FF 0%, #FF40A5 100%) 1' : 'none',
                           }}
                         >
-                          <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
-                            <p className="text-[#4A5568] text-caption">{formatTime(perf.startTime)}</p>
+                          <div className="flex flex-col pl-[12px] pr-4">
                             <PerformanceCard
                               title={perf.performanceName}
                               time={`${formatTime(perf.startTime)} ~ ${formatTime(perf.endTime)}`}
@@ -354,7 +353,7 @@ function PerformanceListPage() {
                     return (
                         
                         <div
-                          className={`flex w-full flex-col py-4 border-l-[4px] ${
+                          className={`flex w-full flex-col py-2 border-l-[4px] ${
                             isLive 
                               ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6] border-transparent" 
                               : "bg-white border-[#868D9A]"
@@ -364,7 +363,7 @@ function PerformanceListPage() {
                           }}
                         >
                           {/* 내부 여백 및 텍스트/카드 배치 레이아웃 */}
-                          <div className="flex flex-col gap-[8px] pl-[12px] pr-4">
+                          <div className="flex flex-col pl-[12px] pr-4">
                             
                             {/* 이전에 설계한 아티스트 전용 카드 컴포넌트 연결 */}
                             <ArtistCard
