@@ -19,7 +19,7 @@ const badgeText = isLive ? "NOW" : "ARTIST";
 
   return (
     // 1. 전체 카드 컨테이너 (고정 높이, 모서리 둥글게, 넘치는 이미지 자르기)
-    <div className="relative w-full h-[200px] rounded-[16px] overflow-hidden shadow-sm">
+    <div className="relative w-full h-[226px] rounded-[16px] overflow-hidden shadow-sm">
       
       {/* 2. 배경 이미지 (absolute로 꽉 채우고 비율 유지) */}
       <img
@@ -36,8 +36,8 @@ const badgeText = isLive ? "NOW" : "ARTIST";
       <div className="absolute inset-0 flex flex-col justify-between p-[16px]">
         
         {/* 상단 ARTIST 뱃지 */}
-        <div className="self-start rounded-full bg-[#FF40A5] px-[12px] py-[4px]">
-          <span className="text-[10px] font-bold text-white leading-none tracking-wider">
+        <div className="self-start rounded-full bg-[#FF40A5] px-[8px] py-[1px]">
+          <span className="text-label text-white leading-none tracking-wider">
             {badgeText}
           </span>
         </div>

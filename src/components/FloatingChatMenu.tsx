@@ -35,7 +35,7 @@ function FloatingChatMenu({ className = "bottom-[94px]" }: FloatingChatMenuProps
       {isOpen && (
         <>
           <button
-            onClick={() => openChat("https://open.kakao.com/...")}
+            onClick={() => openChat("https://open.kakao.com/o/gvvXVzwi")}
             className="
               flex items-center gap-2
               rounded-[12px]
@@ -55,7 +55,7 @@ function FloatingChatMenu({ className = "bottom-[94px]" }: FloatingChatMenuProps
           </button>
 
           <button
-            onClick={() => openChat("https://open.kakao.com/...")}
+            onClick={() => openChat("https://open.kakao.com/o/gyOoXzwi")}
             className="
               flex items-center gap-2
               rounded-[12px]
