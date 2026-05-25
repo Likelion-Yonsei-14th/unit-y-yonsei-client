@@ -187,10 +187,12 @@ function PerformanceListPage() {
   }
 
   const currentArtist = livePerformance
-    ? MOCK_ARTISTS[activeDay]?.find(
+  ? Object.values(MOCK_ARTISTS)
+      .flat()
+      .find(
         (artist) => artist.performanceName === livePerformance.performanceName
       )
-    : null;
+  : null;
 
   return (
     <div className="min-h-dvh bg-white">
@@ -208,37 +210,51 @@ function PerformanceListPage() {
 
         {/* 라이브 공연 섹션 */}
         {livePerformance && (
-          <section className="bg-gradient-to-b from-[#7052FF] to-[#FF40A5] pb-[20px]">
-            <div className="px-4">
-              <p className="py-5 text-heading-2 text-white">
-                현재 진행 중인 공연
-              </p>
-              <Link
-                to={`/performance/${livePerformance.id}`}
-                className="block active:opacity-70 transition-opacity"
-              >
-                {livePerformance.performanceCategory === "ARTIST" ? (
+        <section className="bg-gradient-to-b from-[#7052FF] to-[#FF40A5] pb-[20px]">
+          <div className="px-4">
+            <p className="py-5 text-heading-2 text-white">
+              현재 진행 중인 공연
+            </p>
 
-                 <div className="relative h-[226px] w-full overflow-hidden rounded-[16px] shadow-sm">
-                    <img
-                      src={currentArtist?.imageUrl ?? "/character/no-result-character.svg"}
-                      alt={currentArtist?.performanceName ?? livePerformance.performanceName}
-                      className="absolute inset-0 h-full w-full object-cover"
-                    />
-                  </div>
-                ) : (
-                  <PerformanceCard
-                  title={livePerformance.performanceName}
-                  time={`${formatTime(livePerformance.startTime)} ~ ${formatTime(livePerformance.endTime)}`}
-                  location={livePerformance.locationName}
-                  tags={[livePerformance.hashtag1, livePerformance.hashtag2, livePerformance.hashtag3].filter(Boolean) as string[]} // null 값 제거
-                  isLive={true}
-                />
-                )}
-              </Link>
+            {livePerformance.performanceCategory === "ARTIST" ? (
+            <div className="pointer-events-none">
+              <ArtistCard
+                performanceId={currentArtist?.id ?? 0}
+                artistNameKor={
+                  currentArtist?.performanceName ??
+                  livePerformance.performanceName
+                }
+                artistNameEng={currentArtist?.lineupName ?? ""}
+                imageUrl={
+                  currentArtist?.imageUrl ??
+                  "/character/no-result-character.svg"
+                }
+                isLive={true}
+              />
             </div>
-          </section>
-        )}
+          ) : (
+            <Link
+              to={`/performance/${livePerformance.id}`}
+              className="block active:opacity-70 transition-opacity"
+            >
+              <PerformanceCard
+                title={livePerformance.performanceName}
+                time={`${formatTime(livePerformance.startTime)} ~ ${formatTime(
+                  livePerformance.endTime
+                )}`}
+                location={livePerformance.locationName}
+                tags={[
+                  livePerformance.hashtag1,
+                  livePerformance.hashtag2,
+                  livePerformance.hashtag3,
+                ].filter(Boolean) as string[]}
+                isLive={true}
+              />
+            </Link>
+          )}
+          </div>
+        </section>
+      )}
 
         <div className="self-stretch px-4 py-5 bg-white inline-flex justify-start items-center gap-28">
           <div className="justify-start text-heading-2">공연 타임테이블</div>
