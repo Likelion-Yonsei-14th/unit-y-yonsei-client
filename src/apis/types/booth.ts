@@ -105,3 +105,16 @@ export type MenuListResponse = {
     message: string;
   } | null;
 };
+
+export type BoothImageResponse = {
+  id: number;
+  boothId: number;
+  imageUrl: string;
+  displayOrder: number;
+};
+
+export type BoothImageListResponse = {
+  success: boolean;
+  data: BoothImageResponse[];
+  error: { code: string; message: string } | null;
+};
