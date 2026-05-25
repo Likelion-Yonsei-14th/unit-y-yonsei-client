@@ -396,10 +396,9 @@ function PerformanceListPage() {
               {isArtistOpen && (
                 <div className="flex flex-col px-4 pb-4">
                   {artistPerformances.map((artist) => {
-                    // 💡 Mock 데이터에 상태가 없을 경우를 대비해 기본값 분기 처리
-                    // 실제 API 데이터를 적용하게 되면 artist.performanceStatus === "ONGOING" 등으로 변경하면 됩니다.
-                    const isLive = (artist as any).performanceStatus === "ONGOING";
-
+                    const isLive =
+                      livePerformance?.performanceCategory === "ARTIST" &&
+                      livePerformance.performanceName === artist.performanceName;
                     return (
                         
                         <div

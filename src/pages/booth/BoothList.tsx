@@ -13,9 +13,10 @@ import type { BoothResponse } from "../../apis/types/booth";
 
 const FILTER_CHIPS = [
   { id: "all", label: "전체" },
+  { id: "booth", label: "부스" },
+  { id: "foodtruck", label: "푸드트럭" },
   { id: "백양로", label: "백양로" },
   { id: "한글탑", label: "한글탑" },
-  { id: "foodtruck", label: "푸드트럭" },
 ];
 
 const DATE_TABS = [
@@ -76,6 +77,18 @@ function BoothList() {
     },
   });
 };
+
+const visibleFilterChips =
+  activeTab === "2"
+    ? FILTER_CHIPS.filter(
+        (chip) =>
+          chip.id === "all" ||
+          chip.id === "booth" ||
+          chip.id === "foodtruck"
+      )
+    : FILTER_CHIPS.filter(
+        (chip) => chip.id !== "booth"
+      );
 
   function handleTabChange(tab: string) {
     setActiveTab(tab);
@@ -142,10 +155,9 @@ function BoothList() {
         <div className="px-4 pt-4 flex flex-col gap-3 pb-2">
 
           <SearchBar value={searchQuery} onChange={setSearchQuery} />
-          {activeTab !== "2" && (
           <div className="flex gap-2">
-            {FILTER_CHIPS.map((chip) => (
-              <FilterChip
+            {visibleFilterChips.map((chip) => (
+                <FilterChip
                 key={chip.id}
                 label={chip.label}
                 selected={activeFilter === chip.id}
@@ -153,7 +165,6 @@ function BoothList() {
               />
             ))}
           </div>
-        )}
           <MapAccordion
             title="부스 안내 지도"
             imageSrc={mapImage}

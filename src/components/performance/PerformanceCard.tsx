@@ -24,7 +24,7 @@ function PerformanceCard({
 }: PerformanceCardProps) {
   return (
     <div
-      className={`flex min-h-[115px] overflow-hidden rounded-[0.88rem] shadow-[0_1px_4px_rgba(0,0,0,0.08)] ${
+      className={` rounded-[0.88rem] shadow-[0_1px_4px_rgba(0,0,0,0.08)] ${
         isLive
           ? "bg-gradient-to-r from-[#7052FF] to-[#FF40A5] p-[0.0625rem]"
           : "bg-[#EDEEF0]"
