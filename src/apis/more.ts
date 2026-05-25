@@ -5,7 +5,8 @@ import type{
   LostItemListResponse, 
   BarrierFreeListResponse, 
   ReviewResponse,
-  ReviewRequest
+  ReviewRequest,
+  NoticeDetailResponse
 } from './types/more';
 
 const BASE_URL = 'https://api.jellyu-yonsei.com/api';
@@ -47,4 +48,12 @@ export const postReview = async (body: ReviewRequest) => {
   );
 
   return response.data.data;
+};
+
+export const getNoticeDetail = async (noticeId: number) => {
+  const response = await axiosInstance.get<NoticeDetailResponse>(
+    `${BASE_URL}/notices/${noticeId}`
+  );
+
+  return response.data;
 };
