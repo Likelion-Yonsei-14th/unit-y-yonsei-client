@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import "./index.css";
 import Home from "./pages/HomePage";
 import BoothList from "./pages/booth/BoothList";
@@ -19,14 +19,28 @@ import PerformanceDetailPage from "./pages/performance/PerformanceDetailPage";
 import PerformanceListPage from "./pages/performance/PerformanceListPage";
 import NoticePage from "./pages/more/NoticePage";
 import NoticeDetailPage from "./pages/more/NoticeDetailPage";
+import { useEffect } from "react";
+import  ReactGA  from "react-ga4";
 
+function GAListener() {
+  const location = useLocation();
 
+  useEffect(() => {
+    ReactGA.send({
+      hitType: "pageview",
+      page: location.pathname,
+    });
+  }, [location]);
+
+  return null;
+}
 
 function App() {
   return (
     <div className="min-h-screen bg-gray-100 flex justify-center">
       <div className="w-full max-w-[430px] min-h-screen bg-white shadow-md">
         <BrowserRouter>
+        <GAListener />
           <Routes>
             <Route path="/" element={<Navigate to="/home" replace />} />
             <Route path="/home" element={<Home />} />

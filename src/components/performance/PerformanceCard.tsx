@@ -11,6 +11,7 @@ type PerformanceCardProps = {
   location: string;
   tags: string[];
   isLive?: boolean;
+  imageUrl?: string | null;
 };
 
 function PerformanceCard({
@@ -19,10 +20,11 @@ function PerformanceCard({
   location,
   tags,
   isLive = false,
+  imageUrl,
 }: PerformanceCardProps) {
   return (
     <div
-      className={`rounded-[0.88rem] shadow-[0_1px_4px_rgba(0,0,0,0.08)] ${
+      className={` rounded-[0.88rem] shadow-[0_1px_4px_rgba(0,0,0,0.08)] ${
         isLive
           ? "bg-gradient-to-r from-[#7052FF] to-[#FF40A5] p-[0.0625rem]"
           : "bg-[#EDEEF0]"
@@ -40,7 +42,15 @@ function PerformanceCard({
               : "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6] p-[0.0625rem]"
           }`}
         >
-          <JellyU3 />
+          {imageUrl ? (
+            <img
+              src={imageUrl}
+              alt={title}
+              className="h-full w-full object-cover"
+            />
+          ) : (
+            <JellyU3 />
+          )}
         </div>
 
         <div className="flex-1 px-[0.75rem] py-[0.75rem]">
