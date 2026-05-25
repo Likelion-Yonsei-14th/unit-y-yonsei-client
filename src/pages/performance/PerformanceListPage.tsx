@@ -186,6 +186,12 @@ function PerformanceListPage() {
     return <div className="flex min-h-dvh items-center justify-center">로딩 중...</div>;
   }
 
+  const currentArtist = livePerformance
+    ? MOCK_ARTISTS[activeDay]?.find(
+        (artist) => artist.performanceName === livePerformance.performanceName
+      )
+    : null;
+
   return (
     <div className="min-h-dvh bg-white">
       <div className="sticky top-0 z-20 bg-white">
@@ -215,11 +221,11 @@ function PerformanceListPage() {
 
                  <div className="relative h-[226px] w-full overflow-hidden rounded-[16px] shadow-sm">
                     <img
-                      src={MOCK_ARTISTS[activeDay]?.[0]?.imageUrl}
-                      alt={MOCK_ARTISTS[activeDay]?.[0]?.performanceName}
+                      src={currentArtist?.imageUrl ?? "/character/no-result-character.svg"}
+                      alt={currentArtist?.performanceName ?? livePerformance.performanceName}
                       className="absolute inset-0 h-full w-full object-cover"
                     />
-                 </div>
+                  </div>
                 ) : (
                   <PerformanceCard
                   title={livePerformance.performanceName}
