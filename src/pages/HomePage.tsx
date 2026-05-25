@@ -35,6 +35,11 @@ function Home() {
     });
   }, []);
 
+  const sectorPrefixMap: Record<string, string> = {
+  백양로: "B",
+  한글탑: "H",
+};
+
   return (
     <div className="min-h-dvh bg-white bg-gray-50">
         <div className="flex-1 overflow-y-auto scrollbar-hide pb-[83px]">
@@ -106,7 +111,12 @@ function Home() {
                                     : undefined
                                 }
                         department={booth.organization}
-                        boothNumber={`B-${booth.location}`}
+                        location={booth.sector}
+                        boothNumber={
+                          booth.location
+                            ? `${sectorPrefixMap[booth.sector] ?? ""}-${booth.location}`
+                            : null
+                        }
                         tags={booth.representativeMenus}
                         rank={booth.rank}
                         onClick={() => navigate(`/booths/${booth.boothId}`)}
