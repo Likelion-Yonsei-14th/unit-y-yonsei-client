@@ -3,11 +3,11 @@ export type Performance = {
   id: number;
   performanceName: string;
   performanceDescription?: string;
-  performanceDate: number;
+  performanceDate?: number; // live-stages 응답에 없을 수 있음
   startTime: string; // 예: "18:00"
   endTime: string;
   performanceCategory: string;
-  lineupName: string;
+  lineupName?: string; // live-stages 응답에 없을 수 있음
   hashtag1: string | null;
   hashtag2: string | null;
   hashtag3: string | null;

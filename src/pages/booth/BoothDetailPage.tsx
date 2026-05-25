@@ -19,9 +19,11 @@ function BoothDetailPage() {
   const [menus, setMenus] = useState<MenuResponse[]>([]);
   const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
 
-  const formatTime = (time: string) => {
-    return time.slice(0, 5);
-  };
+  const formatTime = (time: string | null) => {
+  if (!time) return "";
+
+  return time.slice(0, 5);
+};
 
   const handleCancelReservation = async () => {
     try {

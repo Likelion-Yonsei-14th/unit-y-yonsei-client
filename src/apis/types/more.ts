@@ -1,10 +1,9 @@
 
-// ====== 1. 공지사항 (Notice) ======
 export type Notice = {
-  id: number;
+  noticeId: number;
   title: string;
   content: string;
-  date: string;
+  instagramUrl: string;
   hasImage: boolean;
   imageUrl: string | null;
   isPinned: boolean;
@@ -12,9 +11,22 @@ export type Notice = {
   viewCount: number;
   performanceId: number | null;
   boothId: number | null;
-  instagramUrl: string;
+  date: string;
+  createdAt: string;
+  updatedAt: string;
+  images: {
+    id: number;
+    imageUrl: string;
+    displayOrder: number;
+    createdAt: string;
+  }[];
+};
 
-}
+export type NoticeDetailResponse = {
+  success: boolean;
+  data: Notice;
+  error: { code: string; message: string } | null;
+};
 
 export type NoticeListResponse = {
   success: boolean;

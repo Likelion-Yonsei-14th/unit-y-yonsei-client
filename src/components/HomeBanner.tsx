@@ -15,12 +15,12 @@ const banners = [
   {
     id: 3,
     image: "/home/banner3.png",
-    link: "/performance",
+    link: "/reservation",
   },
   {
     id: 4,
     image: "/home/banner4.png",
-    link: "/reservation",
+    link: "/performance",
   },
 ];
 
