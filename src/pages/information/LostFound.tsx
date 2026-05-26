@@ -99,7 +99,7 @@ export default function LostFound() {
 
   return (
     <div className="min-h-dvh bg-white">
-      <div className="sticky top-0 z-20 bg-white">
+      <div className="sticky top-0 z-20 bg-white touch-pan-y">
         <TopBar title="분실물 안내" showBackButton />
       </div>
 

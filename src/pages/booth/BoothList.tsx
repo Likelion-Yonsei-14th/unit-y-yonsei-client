@@ -178,7 +178,7 @@ const visibleFilterChips =
 
   return (
     <div className="min-h-dvh bg-white">
-      <div className="sticky top-0 z-20 bg-white">
+      <div className="sticky top-0 z-20 bg-white touch-pan-y">
         <TopBar title="부스" />
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
         <div className="px-4 pt-4 flex flex-col gap-3 pb-2">
