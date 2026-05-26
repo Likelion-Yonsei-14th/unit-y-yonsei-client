@@ -157,13 +157,14 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                 <div className="h-[0.75rem] bg-[#EDEEF0]" />
 
                 <section className="px-4">
-                <div className="flex justify-between items-center mb-5">
-                    <h2 className="text-heading-2">인기 부스</h2>
+                <div className="flex justify-between items-center">
+                    <p className="text-heading-2">인기 부스</p>
                     <button className="flex items-center gap-[0.62rem] text-[#1E53FF] text-body-1">
                         <Link to="/booth">더보기</Link>
                         <img src="/home/addition-arrow.svg" alt="" className="w-[0.5rem] h-[0.5rem]"/>
                     </button>
                 </div>
+                <p className="text-caption text-[#4A5568] mt-[4px] mb-[20px]">부스별 조회수 기준</p>
 
                 <div className="flex flex-col gap-[0.75rem] mb-[2.25rem]">
                     {popularBooths.slice(0, 3).map((booth) => (
