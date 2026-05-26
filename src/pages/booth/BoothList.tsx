@@ -15,9 +15,9 @@ import type { BoothResponse } from "../../apis/types/booth";
 const FILTER_CHIPS = [
   { id: "all", label: "전체" },
   { id: "booth", label: "부스" },
-  { id: "foodtruck", label: "푸드트럭" },
   { id: "백양로", label: "백양로" },
   { id: "한글탑", label: "한글탑" },
+  { id: "foodtruck", label: "푸드트럭" },
 ];
 
 const DATE_TABS = [
