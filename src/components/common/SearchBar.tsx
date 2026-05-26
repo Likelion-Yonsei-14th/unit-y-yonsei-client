@@ -19,10 +19,17 @@ export default function SearchBar({
 
       <input
         className="flex-1 bg-transparent text-body-2 outline-none placeholder:text-[#ACB1BA]"
+        style={{ fontSize: "16px" }}
         type="text"
         value={value}
         placeholder={placeholder}
         onChange={(e) => onChange(e.target.value)}
+        onFocus={() => {
+          document.body.style.overflow = "hidden";
+        }}
+        onBlur={() => {
+          document.body.style.overflow = "";
+        }}
       />
     </div>
   );
