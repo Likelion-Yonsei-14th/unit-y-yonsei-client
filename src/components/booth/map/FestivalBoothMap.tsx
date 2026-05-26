@@ -42,11 +42,10 @@ export default function FestivalBoothMap({
 }: FestivalBoothMapProps) {
   const meta = MAP_IMAGE_META[imageSrc] ?? DEFAULT_MAP_META;
 
-  // 핀 대상: mapLocation 있고 HIDDEN 아닌 부스. 번호순 정렬(슬라이더 순서와 일치).
   const pinnedBooths = useMemo(
     () =>
       booths
-        .filter((b) => b.mapLocation && b.mapLocation.displayStatus !== "HIDDEN")
+        .filter((b) => b.mapLocation)
         .sort(byBoothNumber),
     [booths],
   );
