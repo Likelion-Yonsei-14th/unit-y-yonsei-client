@@ -156,7 +156,7 @@ const filteredBooths = reservableBooths
       )}
       
     {currentFilters.length > 0 && (
-      <div className="flex gap-[0.5rem] px-[1rem] mb-[0.5rem]">
+      <div className="flex gap-[0.5rem] px-[1rem] mb-[0.5rem] pb-2">
         {currentFilters.map((filter) => (
           <FilterChip
             key={filter}
