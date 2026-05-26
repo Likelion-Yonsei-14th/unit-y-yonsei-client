@@ -16,7 +16,7 @@ type BoothCardSliderProps = {
  * 카드 폭(px) — 한 번에 한 장만 보이도록 넓게. 좌우 여백을 폭/2 로 줘서
  * 첫/마지막 카드도 중앙 스냅되고, 양옆 카드가 살짝 보여 "더 있다"는 힌트가 된다.
  */
-const CARD_WIDTH = 330;
+const CARD_WIDTH = 350;
 
 /**
  * 하단 가로 스냅 슬라이더.
@@ -118,27 +118,6 @@ export default function BoothCardSlider({
       role="group"
       aria-label="부스 슬라이더"
     >
-      {/* eslint-enable jsx-a11y/no-noninteractive-element-interactions, jsx-a11y/no-noninteractive-tabindex */}
-      <button
-        type="button"
-        onClick={() => focusByOffset(-1)}
-        aria-label="이전 부스"
-        className="absolute left-[8px] top-1/2 z-10 -translate-y-1/2 rounded-full bg-white/90 p-[8px] shadow-md backdrop-blur"
-      >
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-          <path d="M10 4L6 8l4 4" stroke="#4A5568" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </button>
-      <button
-        type="button"
-        onClick={() => focusByOffset(1)}
-        aria-label="다음 부스"
-        className="absolute right-[8px] top-1/2 z-10 -translate-y-1/2 rounded-full bg-white/90 p-[8px] shadow-md backdrop-blur"
-      >
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-          <path d="M6 4l4 4-4 4" stroke="#4A5568" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </button>
       <div
         ref={containerRef}
         onScroll={handleScroll}
