@@ -35,7 +35,7 @@ function MenuCard({
             <img
               src={imageUrl || "/character/booth-character.svg"}
               alt=""
-              className="h-[87px] w-[80px] object-contain"
+              className="h-full w-[80px] object-cover"
             />
         </div>
 
