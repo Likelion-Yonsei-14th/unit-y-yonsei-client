@@ -229,7 +229,7 @@ function PerformanceListPage() {
 
   return (
     <div className="min-h-dvh bg-white">
-      <div className="sticky top-0 z-20 bg-white">
+      <div className="sticky top-0 z-20 bg-white touch-pan-y">
         <TopBar title="공연" />
       </div>
       <TabBar
