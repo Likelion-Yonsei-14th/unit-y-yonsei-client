@@ -183,6 +183,7 @@ function PerformanceListPage() {
   }, []);
 
   const isSinchon = activeDay === "sinchon1" || activeDay === "sinchon2";
+  const isDongmun = activeLocation === "dongmun";
   const currentMap = isSinchon
     ? MAP_IMAGES[activeLocation]
     : MAP_IMAGES["songdo"];
@@ -376,7 +377,7 @@ function PerformanceListPage() {
           )}
 
           {/* 🎤 아티스트 공연 그룹 */}
-          {artistPerformances.length > 0 && (
+          {!isDongmun && artistPerformances.length > 0 && (
             <div className="flex flex-col w-full mt-2">
               {/* 아티스트 공연 토글 헤더 */}
               <div className="flex items-center justify-between px-4 py-2">
