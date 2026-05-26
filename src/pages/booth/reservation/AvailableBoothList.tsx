@@ -19,6 +19,7 @@ function AvailableBoothListPage() {
   const initialTab = location.state?.activeTab as TabId | undefined;
   const [searchtext, setSearchtext] = useState("");
   const [activeTab, setActiveTab] = useState<TabId | null>(null);
+  const [showSearchArea, setShowSearchArea] = useState(true);
 
   const [selectedFilters, setSelectedFilters] = useState<Record<TabId, string>>({
     "2": "전체",
@@ -76,6 +77,26 @@ function AvailableBoothListPage() {
 
     fetchReservableBooths();
   }, [activeTab, selectedFilter, searchtext]);
+
+  useEffect(() => {
+  let lastScrollY = window.scrollY;
+
+  const handleScroll = () => {
+    const currentScrollY = window.scrollY;
+
+    if (currentScrollY > lastScrollY && currentScrollY > 80) {
+      setShowSearchArea(false);
+    } else {
+      setShowSearchArea(true);
+    }
+
+    lastScrollY = currentScrollY;
+  };
+
+  window.addEventListener("scroll", handleScroll);
+
+  return () => window.removeEventListener("scroll", handleScroll);
+}, []);
 
 const filteredBooths = reservableBooths
   .filter((booth) =>
@@ -146,15 +167,17 @@ const filteredBooths = reservableBooths
         <div className="mb-[16px]"/>
       )}
 
-      {activeTab !== "reservation" && (
+      {showSearchArea && (
+  <>
+    {activeTab !== "reservation" && (
       <div className="px-[1rem] mb-[0.5rem]">
         <SearchBar
           value={searchtext}
           onChange={setSearchtext}
-          />
+        />
       </div>
-      )}
-      
+    )}
+
     {currentFilters.length > 0 && (
       <div className="flex gap-[0.5rem] px-[1rem] mb-[0.5rem] pb-2">
         {currentFilters.map((filter) => (
@@ -162,11 +185,18 @@ const filteredBooths = reservableBooths
             key={filter}
             label={filter}
             selected={selectedFilter === filter}
-            onClick={() => setSelectedFilters((prev) => ({ ...prev, [activeTab]: filter }))}
+            onClick={() =>
+              setSelectedFilters((prev) => ({
+                ...prev,
+                [activeTab]: filter,
+              }))
+            }
           />
         ))}
       </div>
     )}
+  </>
+)}
 
       
       </div>

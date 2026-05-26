@@ -36,6 +36,7 @@ function BoothList() {
   const [activeTab, setActiveTab] = useState<string | null>(
     initialActiveTab ?? null
   );  
+  const [showSearchArea, setShowSearchArea] = useState(true);
   
 
   const mapImage =
@@ -62,6 +63,28 @@ function BoothList() {
 
   fetchFestivalDay();
 }, [initialActiveTab]);
+
+useEffect(() => {
+  let lastScrollY = window.scrollY;
+
+  const handleScroll = () => {
+    const currentScrollY = window.scrollY;
+
+    if (currentScrollY > lastScrollY && currentScrollY > 80) {
+      setShowSearchArea(false);
+    } else {
+      setShowSearchArea(true);
+    }
+
+    lastScrollY = currentScrollY;
+  };
+
+  window.addEventListener("scroll", handleScroll);
+
+  return () => {
+    window.removeEventListener("scroll", handleScroll);
+  };
+}, []);
 
   const navigate = useNavigate();
 
@@ -160,17 +183,21 @@ const visibleFilterChips =
         <TabBar tabs={DATE_TABS} activeTab={activeTab} onTabChange={handleTabChange} />
         <div className="px-4 pt-4 flex flex-col gap-3 pb-2">
 
-          <SearchBar value={searchQuery} onChange={setSearchQuery} />
-          <div className="flex gap-2">
-            {visibleFilterChips.map((chip) => (
-                <FilterChip
-                key={chip.id}
-                label={chip.label}
-                selected={activeFilter === chip.id}
-                onClick={() => setActiveFilter(chip.id)}
-              />
-            ))}
-          </div>
+          {showSearchArea && (
+            <>
+              <SearchBar value={searchQuery} onChange={setSearchQuery} />
+              <div className="flex gap-2">
+                {visibleFilterChips.map((chip) => (
+                  <FilterChip
+                    key={chip.id}
+                    label={chip.label}
+                    selected={activeFilter === chip.id}
+                    onClick={() => setActiveFilter(chip.id)}
+                  />
+                ))}
+              </div>
+            </>
+          )}
           {!mapMode && (
             <MapAccordion
               title="부스 안내 지도"
