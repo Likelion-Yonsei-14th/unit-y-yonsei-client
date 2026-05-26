@@ -242,53 +242,70 @@ function PerformanceListPage() {
         
 
         {/* 라이브 공연 섹션 */}
-        {livePerformance && (
         <section className="bg-gradient-to-b from-[#7052FF] to-[#FF40A5] pb-[20px]">
           <div className="px-4">
             <p className="py-5 text-heading-2 text-white">
               현재 진행 중인 공연
             </p>
 
-            {livePerformance.performanceCategory === "ARTIST" ? (
-            <div className="pointer-events-none">
-              <ArtistCard
-                performanceId={currentArtist?.id ?? 0}
-                artistNameKor={
-                  currentArtist?.performanceName ??
-                  livePerformance.performanceName
-                }
-                artistNameEng={currentArtist?.lineupName ?? ""}
-                imageUrl={
-                  currentArtist?.imageUrl ??
-                  "/character/no-result-character.svg"
-                }
-                isLive={true}
-              />
+            {livePerformance ? (
+              livePerformance.performanceCategory === "ARTIST" ? (
+                <div className="pointer-events-none">
+                  <ArtistCard
+                    performanceId={currentArtist?.id ?? 0}
+                    artistNameKor={
+                      currentArtist?.performanceName ?? livePerformance.performanceName
+                    }
+                    artistNameEng={currentArtist?.lineupName ?? ""}
+                    imageUrl={
+                      currentArtist?.imageUrl ?? "/character/no-result-character.svg"
+                    }
+                    isLive={true}
+                  />
+                </div>
+              ) : (
+                <Link
+                  to={`/performance/${livePerformance.id}`}
+                  className="block active:opacity-70 transition-opacity"
+                >
+                  <PerformanceCard
+                    title={livePerformance.performanceName}
+                    time={`${formatTime(livePerformance.startTime)} ~ ${formatTime(
+                      livePerformance.endTime
+                    )}`}
+                    location={livePerformance.locationName}
+                    tags={[
+                      livePerformance.hashtag1,
+                      livePerformance.hashtag2,
+                      livePerformance.hashtag3,
+                    ].filter(Boolean) as string[]}
+                    isLive={true}
+                    imageUrl={performanceImageMap[livePerformance.id] || null}
+                  />
+                </Link>
+              )
+            ) : (
+              <div className="flex w-full h-[96px] overflow-hidden rounded-[14px] bg-white shadow-[0_1px_4px_rgba(0,0,0,0.08)]">
+                <div className="flex w-[80px] shrink-0 items-center justify-center bg-[#F1EEFF]">
+                  <img
+                    src="/performance/jellyu-pose-5.svg"
+                    alt=""
+                    className="h-[90px] w-[70px] object-contain"
+                  />
+                </div>
+
+                <div className="flex flex-1 flex-col justify-center px-[20px]">
+                  <p className="text-body-1">지금은 진행 중인 공연이 없어요</p>
+                  <p className="mt-[4px] text-caption text-[#4A5568]">
+                    조만간 멋진 공연들이 찾아올 예정이니 기다려 주세요!
+                  </p>
+                </div>
+              </div>
+            )}
             </div>
-          ) : (
-            <Link
-              to={`/performance/${livePerformance.id}`}
-              className="block active:opacity-70 transition-opacity"
-            >
-              <PerformanceCard
-                title={livePerformance.performanceName}
-                time={`${formatTime(livePerformance.startTime)} ~ ${formatTime(
-                  livePerformance.endTime
-                )}`}
-                location={livePerformance.locationName}
-                tags={[
-                  livePerformance.hashtag1,
-                  livePerformance.hashtag2,
-                  livePerformance.hashtag3,
-                ].filter(Boolean) as string[]}
-                isLive={true}
-                imageUrl={performanceImageMap[livePerformance.id] || null}
-              />
-            </Link>
-          )}
-          </div>
-        </section>
-      )}
+          </section>
+
+
 
         <div className="self-stretch px-4 py-5 bg-white inline-flex justify-start items-center gap-28">
           <div className="justify-start text-heading-2">공연 타임테이블</div>
