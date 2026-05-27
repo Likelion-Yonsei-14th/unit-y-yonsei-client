@@ -17,6 +17,10 @@ export const MAP_IMAGE_META: Record<string, MapImageMeta> = {
   "/map/map-b.png": { aspectRatio: 3420 / 12156, defaultScale: 4 },
   // 한글탑 3420×2728 — 가장 축소(1x)에서 "+" 버튼 한 번 누른 상태(1 + 기본 step 0.5 = 1.5x)를 기본으로.
   "/map/map-h.png": { aspectRatio: 3420 / 2728, defaultScale: 1.5 },
+  "/map/map-s.svg": {
+  aspectRatio: 2266 / 2104,
+  defaultScale: 1.5,
+},
 };
 
 /** 알 수 없는 이미지 fallback — 종횡비는 로드된 이미지의 naturalWidth/Height 로 보정됨. */
