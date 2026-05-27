@@ -5,7 +5,7 @@ import TopBar from "../../components/common/TopBar";
 import PerformanceCard from "../../components/performance/PerformanceCard";
 import MapAccordion from "../../components/common/MapAccordion";
 import TabBar from "../../components/common/TabBar";
-import { getCurrentPerformance, getPerformanceImages, getPerformanceTimetable } from "../../apis/performance"; 
+import { getPerformanceImages, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 import ArtistCard from "../../components/performance/ArtistCard";
 
@@ -133,16 +133,15 @@ function PerformanceListPage() {
   useEffect(() => {
     const fetchPerformances = async () => {
       try {
-        const [listResult, currentResult] = await Promise.all([
-          getPerformanceTimetable(),
-          getCurrentPerformance(),
-        ]);
+        const listResult = await getPerformanceTimetable();
 
-        const current = currentResult[0]?.performance ?? null;
-        setLivePerformance(current);
-
-        if (listResult) {
+          if (listResult) {
             setPerformances(listResult);
+
+            const ongoingPerformance =
+              listResult.find((perf) => perf.performanceStatus === "ONGOING") ?? null;
+
+            setLivePerformance(ongoingPerformance);
 
             const imageResults = await Promise.all(
               listResult.map(async (performance) => {
@@ -171,6 +170,41 @@ function PerformanceListPage() {
             }, {});
 
             setPerformanceImageMap(imageMap);
+          }
+
+        if (listResult) {
+            setPerformances(listResult);
+
+            Promise.all(
+            listResult.map(async (performance) => {
+              try {
+                const images = await getPerformanceImages(performance.id);
+                const firstImage = images?.[0]?.imageUrl;
+
+                return {
+                  id: performance.id,
+                  imageUrl: firstImage,
+                };
+              } catch {
+                return {
+                  id: performance.id,
+                  imageUrl: null,
+                };
+              }
+            })
+          ).then((imageResults) => {
+            const imageMap = imageResults.reduce<Record<number, string>>(
+              (acc, item) => {
+                if (item.imageUrl) {
+                  acc[item.id] = item.imageUrl;
+                }
+                return acc;
+              },
+              {}
+            );
+
+            setPerformanceImageMap(imageMap);
+          });
           }
       } catch (error) {
         console.error("데이터를 불러오지 못했습니다.", error);

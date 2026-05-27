@@ -17,9 +17,8 @@ function Home() {
     
     useEffect(() => {
     getCurrentPerformance()
-    .then((data) => {
-      setLivePerformances(data);
-    })
+    .then((res) => {
+      setLivePerformances(res.data ? [res.data] : []);    })
     .catch((error) => {
       console.error("현재 공연 조회 실패:", error);
     });
@@ -103,8 +102,7 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                         transform: `translateX(-${currentLiveIndex * 100}%)`,
                       }}
                     >
-                      {livePerformances.map((item) => {
-                        const performance = item.performance;
+                      {livePerformances.map((performance) => {
 
                         return (
                           <div key={performance.id} className="w-full shrink-0">
