@@ -39,15 +39,17 @@ function BoothList() {
   const [showSearchArea, setShowSearchArea] = useState(true);
   
 
-  const mapImage =
-  !activeTab || activeTab === "2"
+const mapImage =
+  !activeTab
     ? undefined
-    : activeFilter === "백양로"
-      ? "/map/map-b.png"
-      : activeFilter === "한글탑"
-        ? "/map/map-h.png"
-        : undefined;
-
+    : activeTab === "2"
+      ? "/map/map-s.svg"
+      : activeFilter === "백양로"
+        ? "/map/map-b.png"
+        : activeFilter === "한글탑"
+          ? "/map/map-h.png"
+          : undefined;
+          
   useEffect(() => {
   if (initialActiveTab) return;
 
