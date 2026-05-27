@@ -4,9 +4,10 @@ import BoothCard from "../components/booth/BoothCard";
 import PerformanceCard from "../components/performance/PerformanceCard";
 import HomeBanner from "../components/HomeBanner";
 import { useEffect, useState } from "react";
-import { getCurrentPerformance, getPopularBooths } from "../apis/home";
+import { getPopularBooths } from "../apis/home";
 import type { PopularBooth } from "../apis/types/home";
 import ArtistCard from "../components/performance/ArtistCard";
+import { getCurrentPerformance as getLivePerformance } from "../apis/performance";
 
 function Home() {
     const navigate = useNavigate();
@@ -20,12 +21,6 @@ function Home() {
   };
     
     useEffect(() => {
-    getCurrentPerformance()
-    .then((res) => {
-      setLivePerformances(res.data ? [res.data] : []);    })
-    .catch((error) => {
-      console.error("현재 공연 조회 실패:", error);
-    });
 
       getPopularBooths()
     .then((data) => {
@@ -37,6 +32,21 @@ function Home() {
       console.error("인기 부스 조회 실패:", error);
     });
   }, []);
+
+  useEffect(() => {
+  async function fetchLivePerformances() {
+    try {
+      const data = await getLivePerformance(); // performance.ts의 live-stages API
+      const performances = data.map(item => item.performance); // LivePerformance[] -> Performance[]
+      setLivePerformances(performances);
+    } catch (err) {
+      console.error('Failed to fetch live performances', err);
+      setLivePerformances([]);
+    }
+  }
+
+  fetchLivePerformances();
+}, []);
 
   const sectorPrefixMap: Record<string, string> = {
   백양로: "B",
@@ -115,7 +125,6 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                                 performanceId={performance.id}
                                 artistNameKor={performance.performanceName}
                                 artistNameEng=""
-                                imageUrl="/character/no-result-character.svg"
                                 isLive
                               />
                             ) : (

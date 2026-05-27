@@ -8,7 +8,7 @@ import TabBar from "../../components/common/TabBar";
 import { getPerformanceImages, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 import ArtistCard from "../../components/performance/ArtistCard";
-import { getCurrentPerformance } from "../../apis/home";
+import { getCurrentPerformance as getLivePerformance } from "../../apis/performance";
 
 type MockArtist = {
   id: number;
@@ -119,13 +119,13 @@ const MOCK_ARTISTS: Record<string, MockArtist[]> = {
 function PerformanceListPage() {
   const location = useLocation();
   const navigate = useNavigate();
-  const activeDay = new URLSearchParams(location.search).get("day") || "songdo";
+  const activeDay = new URLSearchParams(location.search).get("day") || "sinchon1";
   const [activeLocation, setActiveLocation] = useState("all");
 
   const [performances, setPerformances] = useState<Performance[]>([]);
-  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);  
-  const [isLoading, setIsLoading] = useState(true);
+  const [livePerformance, setLivePerformance] = useState<Performance | null>(null);  const [isLoading, setIsLoading] = useState(true);
   const [performanceImageMap, setPerformanceImageMap] = useState<Record<number, string>>({});
+  
 
   const [isStudentOpen, setIsStudentOpen] = useState(true);
   const [isArtistOpen, setIsArtistOpen] = useState(true);
@@ -136,10 +136,10 @@ function PerformanceListPage() {
     try {
       const [listResult, currentResult] = await Promise.all([
         getPerformanceTimetable(),
-        getCurrentPerformance(),
+        getLivePerformance(),
       ]);
 
-      setLivePerformance(currentResult.data ?? null);
+      setLivePerformance(currentResult[0]?.performance ?? null);
 
       if (listResult) {
         setPerformances(listResult);
@@ -181,6 +181,18 @@ function PerformanceListPage() {
 
   fetchPerformances();
 }, []);
+
+  useEffect(() => {
+    async function fetchLive() {
+      const data = await getLivePerformance();
+      setLivePerformance(data[0]?.performance ?? null); // 첫 번째 공연만 저장
+    }
+    fetchLive();
+
+    // 원하면 일정 간격 갱신 가능
+    const interval = setInterval(fetchLive, 10000);
+    return () => clearInterval(interval);
+  }, []);
 
   const isSinchon = activeDay === "sinchon1" || activeDay === "sinchon2";
   const currentMap = isSinchon
@@ -366,8 +378,7 @@ function PerformanceListPage() {
               {isStudentOpen && (
                 <div className="flex flex-col px-4 pb-4">
                   {studentPerformances.map((perf) => {
-                    const isLive = perf.performanceStatus === "ONGOING";
-                    return (
+                    const isLive = livePerformance?.id === perf.id;                    return (
                       <Link key={perf.id} to={`/performance/${perf.id}`} className="block active:opacity-70 transition-opacity">
                         <div
                           className={`flex w-full flex-col py-4 border-l-[4px] ${
