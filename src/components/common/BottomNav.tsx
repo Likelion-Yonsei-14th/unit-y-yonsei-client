@@ -37,7 +37,7 @@ function BottomNav() {
       key: "performance",
       label: "공연",
       path: "/performance",
-      activePaths: ["/performance"],
+      activePaths: ["/performance", "/performance/:Id"],
       activeIcon: "/bottomNav/performance-active.svg",
       inactiveIcon: "/bottomNav/performance-inactive.svg",
       size: "w-[1.5rem] h-[1.5rem]",

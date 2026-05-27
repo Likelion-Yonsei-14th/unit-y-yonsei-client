@@ -24,14 +24,14 @@ function PerformanceCard({
 }: PerformanceCardProps) {
   return (
     <div
-      className={` rounded-[0.88rem] shadow-[0_1px_4px_rgba(0,0,0,0.08)] ${
+      className={` h-[97px] rounded-[0.88rem] shadow-[0_1px_4px_rgba(0,0,0,0.08)] ${
         isLive
           ? "bg-gradient-to-r from-[#7052FF] to-[#FF40A5] p-[0.0625rem]"
           : "bg-[#EDEEF0]"
       }`}
     >
       <div
-        className={`flex overflow-hidden rounded-[0.82rem] ${
+        className={`flex h-full overflow-hidden rounded-[0.82rem] ${
           isLive ? "bg-gradient-to-r from-[#F1EEFF] to-[#FFECF6]" : "bg-white"
         }`}
       >
@@ -53,8 +53,7 @@ function PerformanceCard({
           )}
         </div>
 
-        <div className="flex-1 px-[0.75rem] py-[0.75rem]">
-          <div className="flex items-center gap-[0.5rem]">
+          <div className="flex flex-1 flex-col justify-center px-[0.75rem] py-[0.75rem]">          <div className="flex items-center gap-[0.5rem]">
             {isLive && (
               <span className="rounded-full bg-[#FF40A5] px-[0.5rem] py-[0.06rem] text-label text-white">
                 LIVE
