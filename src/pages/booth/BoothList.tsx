@@ -70,11 +70,32 @@ useEffect(() => {
   const handleScroll = () => {
     const currentScrollY = window.scrollY;
 
-    if (currentScrollY > lastScrollY && currentScrollY > 80) {
-      setShowSearchArea(false);
-    } else {
-      setShowSearchArea(true);
-    }
+    useEffect(() => {
+      let lastScrollY = window.scrollY;
+
+      const handleScroll = () => {
+        const currentScrollY = window.scrollY;
+        const scrollDiff = currentScrollY - lastScrollY;
+
+        if (Math.abs(scrollDiff) < 15) return;
+
+        if (scrollDiff > 0 && currentScrollY > 80) {
+          setShowSearchArea(false);
+        }
+
+        if (scrollDiff < 0) {
+          setShowSearchArea(true);
+        }
+
+        lastScrollY = currentScrollY;
+      };
+
+      window.addEventListener("scroll", handleScroll);
+
+      return () => {
+        window.removeEventListener("scroll", handleScroll);
+      };
+    }, []);
 
     lastScrollY = currentScrollY;
   };
