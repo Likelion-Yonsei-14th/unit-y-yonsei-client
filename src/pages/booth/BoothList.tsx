@@ -246,7 +246,9 @@ const visibleFilterChips =
             </div>
           ) : (
             <div className="flex flex-col gap-2">
-              {booths.map((booth) => (
+              {[...booths]
+                .sort((a, b) => a.location - b.location)
+                .map((booth) => (
                 <BoothCard
                   key={booth.id}
                   title={booth.name}
