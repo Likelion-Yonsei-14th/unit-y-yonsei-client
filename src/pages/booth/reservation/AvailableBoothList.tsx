@@ -40,7 +40,7 @@ function AvailableBoothListPage() {
         setActiveTab(String(day) as TabId);
       } catch (error) {
         console.error("축제 날짜 조회 실패", error);
-        setActiveTab("2");
+        setActiveTab("3");
       }
     };
 
