@@ -69,33 +69,20 @@ useEffect(() => {
 
   const handleScroll = () => {
     const currentScrollY = window.scrollY;
+    const scrollDiff = currentScrollY - lastScrollY;
 
-    useEffect(() => {
-      let lastScrollY = window.scrollY;
+    // 작은 스크롤 무시
+    if (Math.abs(scrollDiff) < 15) return;
 
-      const handleScroll = () => {
-        const currentScrollY = window.scrollY;
-        const scrollDiff = currentScrollY - lastScrollY;
+    // 아래로 스크롤
+    if (scrollDiff > 0 && currentScrollY > 80) {
+      setShowSearchArea(false);
+    }
 
-        if (Math.abs(scrollDiff) < 15) return;
-
-        if (scrollDiff > 0 && currentScrollY > 80) {
-          setShowSearchArea(false);
-        }
-
-        if (scrollDiff < 0) {
-          setShowSearchArea(true);
-        }
-
-        lastScrollY = currentScrollY;
-      };
-
-      window.addEventListener("scroll", handleScroll);
-
-      return () => {
-        window.removeEventListener("scroll", handleScroll);
-      };
-    }, []);
+    // 위로 스크롤
+    if (scrollDiff < 0) {
+      setShowSearchArea(true);
+    }
 
     lastScrollY = currentScrollY;
   };
@@ -106,6 +93,7 @@ useEffect(() => {
     window.removeEventListener("scroll", handleScroll);
   };
 }, []);
+
 
   const navigate = useNavigate();
 
