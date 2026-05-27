@@ -8,6 +8,7 @@ import TabBar from "../../components/common/TabBar";
 import { getPerformanceImages, getPerformanceTimetable } from "../../apis/performance"; 
 import type { Performance } from "../../apis/types/performance";
 import ArtistCard from "../../components/performance/ArtistCard";
+import { getCurrentPerformance } from "../../apis/home";
 
 type MockArtist = {
   id: number;
@@ -131,90 +132,55 @@ function PerformanceListPage() {
 
 
   useEffect(() => {
-    const fetchPerformances = async () => {
-      try {
-        const listResult = await getPerformanceTimetable();
+  const fetchPerformances = async () => {
+    try {
+      const [listResult, currentResult] = await Promise.all([
+        getPerformanceTimetable(),
+        getCurrentPerformance(),
+      ]);
 
-          if (listResult) {
-            setPerformances(listResult);
+      setLivePerformance(currentResult.data ?? null);
 
-            const ongoingPerformance =
-              listResult.find((perf) => perf.performanceStatus === "ONGOING") ?? null;
+      if (listResult) {
+        setPerformances(listResult);
 
-            setLivePerformance(ongoingPerformance);
+        Promise.all(
+          listResult.map(async (performance) => {
+            try {
+              const images = await getPerformanceImages(performance.id);
 
-            const imageResults = await Promise.all(
-              listResult.map(async (performance) => {
-                try {
-                  const images = await getPerformanceImages(performance.id);
-                  const firstImage = images?.[0]?.imageUrl;
-
-                  return {
-                    id: performance.id,
-                    imageUrl: firstImage,
-                  };
-                } catch {
-                  return {
-                    id: performance.id,
-                    imageUrl: null,
-                  };
-                }
-              })
-            );
-
-            const imageMap = imageResults.reduce<Record<number, string>>((acc, item) => {
-              if (item.imageUrl) {
-                acc[item.id] = item.imageUrl;
-              }
+              return {
+                id: performance.id,
+                imageUrl: images?.[0]?.imageUrl ?? null,
+              };
+            } catch {
+              return {
+                id: performance.id,
+                imageUrl: null,
+              };
+            }
+          })
+        ).then((imageResults) => {
+          const imageMap = imageResults.reduce<Record<number, string>>(
+            (acc, item) => {
+              if (item.imageUrl) acc[item.id] = item.imageUrl;
               return acc;
-            }, {});
+            },
+            {}
+          );
 
-            setPerformanceImageMap(imageMap);
-          }
-
-        if (listResult) {
-            setPerformances(listResult);
-
-            Promise.all(
-            listResult.map(async (performance) => {
-              try {
-                const images = await getPerformanceImages(performance.id);
-                const firstImage = images?.[0]?.imageUrl;
-
-                return {
-                  id: performance.id,
-                  imageUrl: firstImage,
-                };
-              } catch {
-                return {
-                  id: performance.id,
-                  imageUrl: null,
-                };
-              }
-            })
-          ).then((imageResults) => {
-            const imageMap = imageResults.reduce<Record<number, string>>(
-              (acc, item) => {
-                if (item.imageUrl) {
-                  acc[item.id] = item.imageUrl;
-                }
-                return acc;
-              },
-              {}
-            );
-
-            setPerformanceImageMap(imageMap);
-          });
-          }
-      } catch (error) {
-        console.error("데이터를 불러오지 못했습니다.", error);
-      } finally {
-        setIsLoading(false);
+          setPerformanceImageMap(imageMap);
+        });
       }
-    };
+    } catch (error) {
+      console.error("데이터를 불러오지 못했습니다.", error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
 
-    fetchPerformances();
-  }, []);
+  fetchPerformances();
+}, []);
 
   const isSinchon = activeDay === "sinchon1" || activeDay === "sinchon2";
   const currentMap = isSinchon
