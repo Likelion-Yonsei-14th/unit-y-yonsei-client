@@ -221,7 +221,9 @@ const filteredBooths = reservableBooths
             </div>
           ) : (
         <div className="mb-[1.25rem] flex flex-col gap-[0.75rem]">
-          {filteredBooths.map((booth) => (
+          {[...filteredBooths]
+                .sort((a, b) => a.location - b.location)
+                .map((booth) => (
             <BoothCard
               key={booth.id}
               title={booth.name}
