@@ -80,8 +80,14 @@ function BoothCard({
 
         <div className="flex flex-1 flex-col justify-center px-3 py-3">          
           <div className="flex items-center gap-1">
-            <p className="max-w-[193px] line-clamp-2 text-body-1">{title}</p>
-          <div className="absolute right-[12px] shrink-0">
+            <p
+              className={`line-clamp-2 text-body-1 ${
+                tags.length > 0 ? "max-w-[160px]" : "max-w-[193px]"
+              }`}
+            >
+              {title}
+            </p>          
+            <div className="absolute right-[12px] shrink-0">
             {waiting && (
               <span
                 className={`

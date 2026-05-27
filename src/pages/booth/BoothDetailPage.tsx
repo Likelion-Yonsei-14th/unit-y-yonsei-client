@@ -153,13 +153,13 @@ const getButtonText = () => {
             <BoothImageSlider images={boothImageUrls} />
 
           <div className="px-[16px] py-[20px]">
-            <div className="flex items-center gap-[12px]">
-              <p className="text-heading-2 text-[#1F242C]">
+            <div className="flex items-center gap-[8px]">
+              <p className="max-w-[278px] break-words text-heading-2 text-[#1F242C]">
                 {booth.name}
               </p>
 
               <span
-                className={`rounded-full px-[10px] py-[4px] text-body-2 ${
+                className={`rounded-full w-[76px] px-[10px] py-[4px] text-body-2 ${
                   booth.isReservable
                     ? "bg-[#E0FFF3] text-[#00C070]"
                     : "bg-[#FFF0EC] text-[#FF5A36]"
