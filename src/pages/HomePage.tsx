@@ -14,6 +14,10 @@ function Home() {
     const [livePerformances, setLivePerformances] = useState<any[]>([]);
     const [currentLiveIndex, setCurrentLiveIndex] = useState(0);
     const [startX, setStartX] = useState(0);
+
+      const formatTime = (time: string) => {
+    return time.slice(0, 5);
+  };
     
     useEffect(() => {
     getCurrentPerformance()
@@ -117,7 +121,7 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                             ) : (
                               <PerformanceCard
                                 title={performance.performanceName}
-                                time={`${performance.startTime} ~ ${performance.endTime}`}
+                                time={`${formatTime(performance.startTime)} ~ ${formatTime(performance.endTime)}`}
                                 location={performance.locationName}
                                 tags={[
                                   performance.hashtag1,
