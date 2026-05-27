@@ -183,7 +183,6 @@ function PerformanceListPage() {
   }, []);
 
   const isSinchon = activeDay === "sinchon1" || activeDay === "sinchon2";
-  const isDongmun = activeLocation === "dongmun";
   const currentMap = isSinchon
     ? MAP_IMAGES[activeLocation]
     : MAP_IMAGES["songdo"];
@@ -199,14 +198,20 @@ function PerformanceListPage() {
 
   const filteredPerformances = performances.filter((perf) => {
     const matchDay =
-      activeDay === "songdo" ? perf.performanceDate === 1 :
-      activeDay === "sinchon1" ? perf.performanceDate === 2 :
-      activeDay === "sinchon2" ? perf.performanceDate === 3 : true;
+      activeDay === "songdo" ? perf.performanceDate === 2 :
+      activeDay === "sinchon1" ? perf.performanceDate === 3 :
+      activeDay === "sinchon2" ? perf.performanceDate === 4 : true;
 
       const matchLocation =
-        activeLocation === "all" ? true :
-        activeLocation === "nocheon" ? perf.locationName === "노천극장" :
-        activeLocation === "dongmun" ? perf.locationName === "동문광장" : true;
+        activeDay === "songdo"
+          ? perf.locationName === "언기도 앞"
+          : activeLocation === "all"
+            ? perf.locationName === "노천극장" || perf.locationName === "동문광장"
+            : activeLocation === "nocheon"
+              ? perf.locationName === "노천극장"
+              : activeLocation === "dongmun"
+                ? perf.locationName === "동문광장"
+                : true;
 
     return matchDay && matchLocation;
   });
@@ -394,8 +399,7 @@ function PerformanceListPage() {
           )}
 
           {/* 🎤 아티스트 공연 그룹 */}
-          {!isDongmun && artistPerformances.length > 0 && (
-            <div className="flex flex-col w-full mt-2">
+            {isSinchon && activeLocation !== "dongmun" && artistPerformances.length > 0 && (            <div className="flex flex-col w-full mt-2">
               {/* 아티스트 공연 토글 헤더 */}
               <div className="flex items-center justify-between px-4 py-2">
                 <div className="text-heading-3 text-[#1F242C] h-[40px] items-center flex">아티스트 공연</div>
