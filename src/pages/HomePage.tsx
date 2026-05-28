@@ -9,6 +9,27 @@ import type { PopularBooth } from "../apis/types/home";
 import ArtistCard from "../components/performance/ArtistCard";
 import { getCurrentPerformance as getLivePerformance } from "../apis/performance";
 
+/**
+ * ARTIST 라이브 카드 배경 이미지 — performanceName → 자산 경로.
+ * `/performance/artist/*` 는 공연 페이지(PerformanceListPage)가 이미 쓰고 있는
+ * 정적 자산을 그대로 재활용한다(파일 추가 0). 매핑은 백엔드의 라이브 응답
+ * performanceName 과 매칭. 이름이 매핑에 없으면 ArtistCard 의 onError 폴백.
+ */
+const ARTIST_IMAGE_BY_NAME: Record<string, string> = {
+  신인류: "/performance/artist/shin-in-ryu.png",
+  드래곤포니: "/performance/artist/dragon-pony.png",
+  윤마치: "/performance/artist/mrch.png",
+  터치드: "/performance/artist/touched.png",
+  실리카겔: "/performance/artist/silicagel.png",
+  YB: "/performance/artist/yb.png",
+  민수: "/performance/artist/minsoo.png",
+  오존: "/performance/artist/o3ohn.png",
+  리도어: "/performance/artist/redoor.png",
+  "데이먼스 이어": "/performance/artist/damons-year.png",
+  카더가든: "/performance/artist/car-the-garden.png",
+  넬: "/performance/artist/nell.png",
+};
+
 function Home() {
     const navigate = useNavigate();
     const [popularBooths, setPopularBooths] = useState<PopularBooth[]>([]);
@@ -125,11 +146,7 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                                 performanceId={performance.id}
                                 artistNameKor={performance.performanceName}
                                 artistNameEng=""
-                                // 정적 자산 컨벤션: public/artist/<performanceId>.png.
-                                // 파일이 아직 없는 아티스트는 ArtistCard 의 onError 폴백이
-                                // /dummy-artist.jpg 로 처리 — JS 매핑 코드 0, 파일 추가로
-                                // 자동 노출. id 는 prod 고정이라 키로 안전.
-                                imageUrl={`/artist/${performance.id}.png`}
+                                imageUrl={ARTIST_IMAGE_BY_NAME[performance.performanceName]}
                                 isLive
                               />
                             ) : (
