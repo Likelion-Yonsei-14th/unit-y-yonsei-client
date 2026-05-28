@@ -22,16 +22,16 @@ const badgeText = isLive ? "NOW" : "ARTIST";
     <div className="relative w-full h-[226px] rounded-[16px] overflow-hidden shadow-sm">
       
       {/* 2. 배경 이미지 (absolute로 꽉 채우고 비율 유지) */}
-      {/* onError: public/artist/<id>.png 가 아직 안 올라온 아티스트는 dummy 로 떨어뜨림.
-          src 자기 자신과 비교해 dummy 자체가 404 일 때의 무한 onError 루프를 막는다. */}
+      {/* 폴백 자산은 PerformanceCard 와 같은 jellyu 캐릭터(prod 에 이미 배포된 SVG)를
+          재활용 — broken icon 방지. 자기 비교로 폴백 자체 404 시의 무한 onError 루프 차단. */}
       <img
-        src={imageUrl || "/dummy-artist.jpg"}
+        src={imageUrl || "/performance/jellyu-pose-3.svg"}
         alt={`${artistNameKor} 프로필 사진`}
         className="absolute inset-0 w-full h-full object-cover"
         onError={(e) => {
           const img = e.currentTarget;
-          if (!img.src.endsWith("/dummy-artist.jpg")) {
-            img.src = "/dummy-artist.jpg";
+          if (!img.src.endsWith("/performance/jellyu-pose-3.svg")) {
+            img.src = "/performance/jellyu-pose-3.svg";
           }
         }}
       />
