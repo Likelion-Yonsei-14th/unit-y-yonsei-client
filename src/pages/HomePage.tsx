@@ -7,16 +7,12 @@ import { useEffect, useState } from "react";
 import { getPopularBooths } from "../apis/home";
 import type { PopularBooth } from "../apis/types/home";
 import ArtistCard from "../components/performance/ArtistCard";
-import { getCurrentPerformance as getLivePerformance, getPerformanceImages } from "../apis/performance";
+import { getCurrentPerformance as getLivePerformance } from "../apis/performance";
 
 function Home() {
     const navigate = useNavigate();
     const [popularBooths, setPopularBooths] = useState<PopularBooth[]>([]);
     const [livePerformances, setLivePerformances] = useState<any[]>([]);
-    // ARTIST 라이브 카드 배경에 쓸 PROFILE 이미지를 performanceId 별로 보관한다.
-    // live-stages 응답에 이미지가 없어 각 ARTIST 공연마다 /performances/{id}/images
-    // 를 추가 호출해 채운다(아래 fetchLivePerformances 참고).
-    const [artistImageById, setArtistImageById] = useState<Record<number, string>>({});
     const [currentLiveIndex, setCurrentLiveIndex] = useState(0);
     const [startX, setStartX] = useState(0);
 
@@ -43,26 +39,6 @@ function Home() {
       const data = await getLivePerformance(); // performance.ts의 live-stages API
       const performances = data.map(item => item.performance); // LivePerformance[] -> Performance[]
       setLivePerformances(performances);
-
-      // live-stages 응답에 공연 이미지가 없어 ARTIST 라이브 공연 한정으로
-      // /performances/{id}/images 를 추가 호출해 PROFILE 첫 장을 카드 배경으로 쓴다.
-      // 백엔드가 live-stages 응답에 이미지 URL 을 인라인해주면 이 N+1 호출은 사라진다.
-      // 실패는 흡수 — ArtistCard 가 /dummy-artist.jpg 로 폴백한다.
-      await Promise.all(
-        performances
-          .filter((p) => p.performanceCategory === "ARTIST")
-          .map(async (p) => {
-            try {
-              const imgs = await getPerformanceImages(p.id);
-              const profile = imgs.find((img) => img.imageType === "PROFILE") ?? imgs[0];
-              if (profile) {
-                setArtistImageById((prev) => ({ ...prev, [p.id]: profile.imageUrl }));
-              }
-            } catch (err) {
-              console.error(`아티스트 ${p.id} 이미지 조회 실패`, err);
-            }
-          }),
-      );
     } catch (err) {
       console.error('Failed to fetch live performances', err);
       setLivePerformances([]);
@@ -149,7 +125,11 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                                 performanceId={performance.id}
                                 artistNameKor={performance.performanceName}
                                 artistNameEng=""
-                                imageUrl={artistImageById[performance.id]}
+                                // 정적 자산 컨벤션: public/artist/<performanceId>.png.
+                                // 파일이 아직 없는 아티스트는 ArtistCard 의 onError 폴백이
+                                // /dummy-artist.jpg 로 처리 — JS 매핑 코드 0, 파일 추가로
+                                // 자동 노출. id 는 prod 고정이라 키로 안전.
+                                imageUrl={`/artist/${performance.id}.png`}
                                 isLive
                               />
                             ) : (
