@@ -22,10 +22,18 @@ const badgeText = isLive ? "NOW" : "ARTIST";
     <div className="relative w-full h-[226px] rounded-[16px] overflow-hidden shadow-sm">
       
       {/* 2. 배경 이미지 (absolute로 꽉 채우고 비율 유지) */}
+      {/* onError: public/artist/<id>.png 가 아직 안 올라온 아티스트는 dummy 로 떨어뜨림.
+          src 자기 자신과 비교해 dummy 자체가 404 일 때의 무한 onError 루프를 막는다. */}
       <img
         src={imageUrl || "/dummy-artist.jpg"}
         alt={`${artistNameKor} 프로필 사진`}
         className="absolute inset-0 w-full h-full object-cover"
+        onError={(e) => {
+          const img = e.currentTarget;
+          if (!img.src.endsWith("/dummy-artist.jpg")) {
+            img.src = "/dummy-artist.jpg";
+          }
+        }}
       />
 
       {/* 3. 그라데이션 오버레이 (텍스트 가독성을 위해 아래쪽을 어두운 보라색으로 덮음) */}

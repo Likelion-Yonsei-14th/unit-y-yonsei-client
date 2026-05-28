@@ -125,6 +125,11 @@ const handleLiveTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
                                 performanceId={performance.id}
                                 artistNameKor={performance.performanceName}
                                 artistNameEng=""
+                                // 정적 자산 컨벤션: public/artist/<performanceId>.png.
+                                // 파일이 아직 없는 아티스트는 ArtistCard 의 onError 폴백이
+                                // /dummy-artist.jpg 로 처리 — JS 매핑 코드 0, 파일 추가로
+                                // 자동 노출. id 는 prod 고정이라 키로 안전.
+                                imageUrl={`/artist/${performance.id}.png`}
                                 isLive
                               />
                             ) : (
