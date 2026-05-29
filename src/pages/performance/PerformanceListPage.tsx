@@ -119,7 +119,7 @@ const MOCK_ARTISTS: Record<string, MockArtist[]> = {
 function PerformanceListPage() {
   const location = useLocation();
   const navigate = useNavigate();
-  const activeDay = new URLSearchParams(location.search).get("day") || "sinchon1";
+  const activeDay = new URLSearchParams(location.search).get("day") || "sinchon2";
   const [activeLocation, setActiveLocation] = useState("all");
 
   const [performances, setPerformances] = useState<Performance[]>([]);
