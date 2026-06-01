@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "data": {
+    "noticeId": 2,
+    "title": "UNIT:Y 개최 공지",
+    "content": "[개교 제141주년 무악대동제; 너와 내가 하나되는 연세의 축제, UNIT:Y 개최 공지]\n\n안녕하세요, 개교 제141주년 무악대동제 UNIT:Y 기획단입니다.\n\n봄날의 설렘이 청춘의 빛나는 웃음소리로 물들 5월 말, 우리 모두가 기다려온 무악대동제가 펼쳐집니다.\n\n26일, 총학생회 체육부와 함께하는 블루런으로 푸른 설렘의 서막을 열고\n27일엔 국제캠퍼스에서 무더위를 단숨에 날려버릴 워터슬라이드 등 액티비티와 풍성한 공연과 먹거리,\n28일과 29일에는 신촌 백양로를 빼곡하게 수놓은 부스와 반짝이는 공연들이 어우러져 신촌의 낮과 밤을 온통 축제의 열기로 물들일 예정입니다.\n\n흩어져 있던 청춘의 조각들이 한 곳에 모여\n각자의 색으로 하나의 장면을 완성해 내고,\n\n그 겹겹의 색들이 어우러져\n연세라는 하나의 이름이 됩니다.\n\n이제 우리가 하나되는 순간으로 여러분을 초대합니다.\n\nUNIT:Y,\n너와 내가 하나되는 연세의 축제\n\n개교 제141주년 무악대동제 UNIT:Y 기획단",
+    "instagramUrl": null,
+    "hasImage": true,
+    "imageUrl": "/mock/images/notice/d1b34bf4-65a1-460e-97fd-9608d9514573.webp",
+    "isPinned": false,
+    "category": "OTHERS",
+    "viewCount": 0,
+    "performanceId": null,
+    "boothId": null,
+    "createdAt": "2026-05-25T10:28:53.63007",
+    "updatedAt": "2026-05-25T10:28:53.63007",
+    "images": [
+      {
+        "id": 1,
+        "imageUrl": "/mock/images/notice/d1b34bf4-65a1-460e-97fd-9608d9514573.webp",
+        "displayOrder": 1,
+        "createdAt": "2026-05-25T10:28:53.688812"
+      }
+    ]
+  },
+  "error": null
+}

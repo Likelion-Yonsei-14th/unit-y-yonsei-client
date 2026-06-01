@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "id": 146,
+    "adminId": 253,
+    "name": "황제곱창막창",
+    "organization": "황제곱창막창",
+    "description": "정말 최고의 맛입니다!",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 0,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "곱창볶음",
+      "곱창덮밥"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/01bebf6a-9a65-4306-8fd9-d77b21a7d9de.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "계좌이체 418-013082-02-001\n우리은행 정*하"
+  },
+  "error": null
+}

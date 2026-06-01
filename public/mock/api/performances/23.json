@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 23,
+    "performanceName": "안어울림",
+    "performanceDescription": null,
+    "performanceDate": 2,
+    "startTime": "17:40:00",
+    "endTime": "18:00:00",
+    "performanceCategory": "CLUB",
+    "lineupName": null,
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "ENDED",
+    "locationId": 1,
+    "locationName": "언기도 앞"
+  },
+  "error": null
+}

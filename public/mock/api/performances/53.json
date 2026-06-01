@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 53,
+    "performanceName": "중독",
+    "performanceDescription": null,
+    "performanceDate": 4,
+    "startTime": "15:00:00",
+    "endTime": "15:15:00",
+    "performanceCategory": "CLUB",
+    "lineupName": null,
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "ENDED",
+    "locationId": 3,
+    "locationName": "동문광장"
+  },
+  "error": null
+}

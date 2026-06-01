@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 45,
+    "adminId": 71,
+    "name": "RRe:Cord",
+    "organization": "RRC",
+    "description": "추억 속 학교 앞 분식집 감성에 Z세대의 취향을 한 스푼...아니 세 스푼을 담아보았습니다.\n한 입 먹으면 \"아...이 맛..(감동)\" 싶은 익숙함, 하지만 또 사진 찍고 싶을 만큼 힙한 비주얼까지!\n떡볶이, 튀김, 쿨피스 그 시절 조합을 그대로 요즘 감성으로 다시 끓였습니다.\n\n또한, 오시는 분들 모두 좋은 추억을 남기고 갈 수 있도록 카운터 옆에 \"한정판 RRC 인생네컷 포토부스\"를 거치해 둘 예정입니다. 인생네컷을 찍으면 경품 추첨까지 할 수 있다고요?!! ><\n\n추억은 그대로 느끼고, 유일무이 레크리에이션 동아리의 텐션도 느낄 수 있는 \"RRe:Cord\"로 여러분을 초대합니다!",
+    "date": 3,
+    "openTime": "14:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 2,
+    "status": "OPEN",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "#떡볶이",
+      "#비빔면",
+      "#에이드"
+    ],
+    "waitingCount": 2,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 36,
+      "locationName": "RRe:Cord",
+      "sector": "한글탑",
+      "mapX": 68.4824,
+      "mapY": 23.2707,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:13:57.075483",
+      "updatedAt": "2026-05-26T13:14:05.8961"
+    },
+    "isFoodTruck": false,
+    "notice": "현재 부스 자리 마감입니다. 테이크아웃만 가능핮니다~!!"
+  },
+  "error": null
+}

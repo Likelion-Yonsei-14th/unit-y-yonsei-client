@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 127,
+    "adminId": 231,
+    "name": "YMDI",
+    "organization": "YMDI",
+    "description": "백양로 46번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 46,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 107,
+      "locationName": "YMDI",
+      "sector": "백양로",
+      "mapX": 41.8176,
+      "mapY": 51.6617,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:32:25.437153",
+      "updatedAt": "2026-05-28T07:23:45.512202"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

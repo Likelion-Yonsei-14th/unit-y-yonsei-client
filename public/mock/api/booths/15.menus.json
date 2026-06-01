@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 69,
+      "boothId": 15,
+      "name": "산타의 콘치즈 김치볶음밥",
+      "description": "",
+      "price": 15000,
+      "imageUrl": "/mock/images/menu/154840cb-ee62-4f7d-9a2a-865bf6bd28a9.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 70,
+      "boothId": 15,
+      "name": "산타의 비법 알리오올리오",
+      "description": "",
+      "price": 15000,
+      "imageUrl": "/mock/images/menu/d5ea2d20-99f0-45df-9f3b-3c4747b66ace.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 71,
+      "boothId": 15,
+      "name": "산타의 술안주 나초 플래터",
+      "description": "",
+      "price": 14000,
+      "imageUrl": "/mock/images/menu/083bd025-e40b-42b7-ae96-6186781d4023.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 72,
+      "boothId": 15,
+      "name": "눈 내린 딸기트리",
+      "description": "",
+      "price": 14000,
+      "imageUrl": "/mock/images/menu/4f23daac-5517-40de-ae52-f9014f86def7.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 73,
+      "boothId": 15,
+      "name": "산타의 마법 토닉",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/8882df56-a6eb-4c47-9446-0cab1a08bf52.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    }
+  ],
+  "error": null
+}

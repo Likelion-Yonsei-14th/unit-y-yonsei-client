@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 362,
+      "boothId": 147,
+      "name": "소고기 불초밥",
+      "description": "",
+      "price": 12000,
+      "imageUrl": "/mock/images/menu/dba5556d-2566-4981-93de-ee072b12533e.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    }
+  ],
+  "error": null
+}

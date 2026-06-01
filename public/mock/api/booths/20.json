@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "data": {
+    "id": 20,
+    "adminId": 42,
+    "name": "걔가뭐라는지알아?나완전슬랑이중독이래(신촌)",
+    "organization": "수리마켓",
+    "description": "🔥품절 임박🔥 연세대 왁뿌볼 슬라임 머그컵 키캡 사전 예약 중!\n🦅 혹시... 아직도 수리마켓 굿즈 안 본 연세인 있어...?\n👀 왁뿌볼, 슬라임, 머그컵, 키캡 키링까지?! 안 보면 무조건 후회함!! 💙\n\n개교 제141주년 무악대동제를 더욱 귀엽게 채워줄 <수리마켓> 굿즈 사전 예약이 드디어 오픈했습니다!\n\n⏰ 사전 예약 마감 D-DAY\n2026년 5월 20일 ~ 5월 25일 23:59 (단 5일간)\n\n📝 사전 예약 방법\n\n1. 구글폼 작성(https://forms.gle/bymMc8LWd46Fkens8)\n2. 굿즈 금액 이체(토스뱅크 100**-****-**** ㅁㅈㅇ)\n*입금자명은 \"이름+전화번호 뒷 네 자리\"로 해주세요! ex> 김연세1885\n\n📍 굿즈 픽업 일정\n송도(국제 캠퍼스): 5월 27일 / 14번 부스 / 12시-22시\n신촌(신촌 캠퍼스): 5월 29일 / 백양로 58번 부스 / 12시-22시\n\n⭐문의 사항\n수리마켓 공식 인스타그램 @suri_market_2026으로 DM 부탁드립니다!\n\n- 모든 굿즈 이미지는 AI로 제작되었습니다! 🤖 하지만 실물과 가장 유사하게 제작되었으니 안심하고 디자인을 참고해 주세요! 실물이 오만 배는 더 귀엽고 영롱하다는 사실... 🤫💙\n*왁뿌볼의 경우 이화여대 올카이브의 제품에서 착안하여 제작하였으며, 올카이브의 동의 역시 받았습니다.",
+    "date": 4,
+    "openTime": "12:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 58,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "https://www.instagram.com/suri_market_2026/",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "굿즈",
+      "현장수령"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/34178c2c-9314-4b3e-a5b5-e3c627bbb984.webp",
+    "mapLocation": {
+      "id": 15,
+      "locationName": "걔가뭐라는지알아?나완전슬랑이중독이래(신촌)",
+      "sector": "백양로",
+      "mapX": 41.8896,
+      "mapY": 62.7193,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T18:04:14.568844",
+      "updatedAt": "2026-05-25T18:04:19.088998"
+    },
+    "isFoodTruck": false,
+    "notice": "📍 굿즈 픽업 일정\n송도(국제 캠퍼스): 5월 27일 / 14번 부스 / 12시-22시\n신촌(신촌 캠퍼스): 5월 29일 / 백양로 58번 부스 / 12시-22시"
+  },
+  "error": null
+}

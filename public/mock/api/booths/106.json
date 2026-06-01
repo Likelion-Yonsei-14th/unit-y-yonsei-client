@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 106,
+    "adminId": 205,
+    "name": "연세대학교 중국인유학생회",
+    "organization": "연세대학교 중국인유학생회",
+    "description": "한글탑 12번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 12,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 80,
+      "locationName": "연세대학교 중국인유학생회",
+      "sector": "한글탑",
+      "mapX": 68.4824,
+      "mapY": 34.2939,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:22:39.8714",
+      "updatedAt": "2026-05-28T06:22:42.162184"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 31,
+    "adminId": 55,
+    "name": "첨크크 (신촌)",
+    "organization": "첨컴 A반",
+    "description": "19-20",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 19,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 28,
+      "locationName": "첨크크 (신촌)",
+      "sector": "한글탑",
+      "mapX": 31.1546,
+      "mapY": 34.269,
+      "width": 10.097,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T07:02:07.6015",
+      "updatedAt": "2026-05-26T07:02:18.050713"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

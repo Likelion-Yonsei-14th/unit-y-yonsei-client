@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 69,
+    "adminId": 112,
+    "name": "타:락",
+    "organization": "타:락",
+    "description": "24번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 24,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 61,
+      "locationName": "타:락",
+      "sector": "송도",
+      "mapX": 37.4386,
+      "mapY": 50.7541,
+      "width": 2.934,
+      "height": 2.755,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:32:52.39717",
+      "updatedAt": "2026-05-27T08:33:01.517302"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

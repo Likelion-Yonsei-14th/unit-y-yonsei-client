@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 149,
+      "boothId": 44,
+      "name": "암모나이트 골뱅이무침",
+      "description": "골뱅이무침 & 소면",
+      "price": 17000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 150,
+      "boothId": 44,
+      "name": "용가리치킨 공룡 멸망 정식",
+      "description": "용가리치킨 & 소시지구이",
+      "price": 17000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 151,
+      "boothId": 44,
+      "name": "마그마 불닭",
+      "description": "불닭볶음면 + 비엔나 소시지 토핑",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 152,
+      "boothId": 44,
+      "name": "석유 짜파게티",
+      "description": "짜파게티 (+ 치즈 추가 시 1000원)",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 153,
+      "boothId": 44,
+      "name": "지층 나쵸",
+      "description": "나쵸 & 치즈소스",
+      "price": 10000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    }
+  ],
+  "error": null
+}

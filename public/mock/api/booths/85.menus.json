@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 267,
+      "boothId": 85,
+      "name": "야끼소바",
+      "description": "맛있는 야끼소바!\n소고기로 더욱 풍미 가득!",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/36a2d443-9f47-4ef8-a818-a4c326c26c7e.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    }
+  ],
+  "error": null
+}

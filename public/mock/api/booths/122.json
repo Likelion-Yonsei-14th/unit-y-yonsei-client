@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 122,
+    "adminId": 226,
+    "name": "헤드락걸기 전에 마셔라",
+    "organization": "헤드락걸기 전에 마셔라",
+    "description": "백양로 34번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 34,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 102,
+      "locationName": "헤드락걸기 전에 마셔라",
+      "sector": "백양로",
+      "mapX": 36.4343,
+      "mapY": 34.5362,
+      "width": 4.369,
+      "height": 1.029,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:31:26.234964",
+      "updatedAt": "2026-05-28T06:54:14.105927"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

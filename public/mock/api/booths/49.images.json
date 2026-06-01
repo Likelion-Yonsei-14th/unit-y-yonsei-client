@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 159,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/8a00ac84-dc52-4f6b-9671-bc6ea5a692fb.webp",
+      "displayOrder": 1
+    },
+    {
+      "id": 160,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/e71fe728-1126-48c4-a572-17a3ac53a3a0.webp",
+      "displayOrder": 2
+    },
+    {
+      "id": 161,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/5f3737ea-0bcd-4513-b092-eb3d0c880c49.webp",
+      "displayOrder": 3
+    },
+    {
+      "id": 163,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/e003c3d1-6f1b-4e03-823d-6061384e227a.webp",
+      "displayOrder": 5
+    },
+    {
+      "id": 164,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/2fdb417c-b20b-425d-8747-49a3693dbcbf.webp",
+      "displayOrder": 6
+    },
+    {
+      "id": 165,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/9f796422-e2c9-4b0b-9d5d-30b9abce209d.webp",
+      "displayOrder": 7
+    },
+    {
+      "id": 166,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/e14cb602-ac5e-4b3b-aa41-0e892cd82295.webp",
+      "displayOrder": 8
+    },
+    {
+      "id": 167,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/142fa7a0-cad1-4480-be11-1243c6d8f02a.webp",
+      "displayOrder": 9
+    },
+    {
+      "id": 168,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/45f5461a-74c4-40a3-9b2c-b9c6570120d7.webp",
+      "displayOrder": 10
+    },
+    {
+      "id": 169,
+      "boothId": 49,
+      "imageUrl": "/mock/images/booth/91dfccc7-f7c1-468e-8d8d-e90d45dcb7e3.webp",
+      "displayOrder": 11
+    }
+  ],
+  "error": null
+}

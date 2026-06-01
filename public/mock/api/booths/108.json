@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 108,
+    "adminId": 207,
+    "name": "izakaYAAA",
+    "organization": "izakaYAAA",
+    "description": "한글탑 11번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 14,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 79,
+      "locationName": "izakaYAAA",
+      "sector": "한글탑",
+      "mapX": 73.5894,
+      "mapY": 34.2988,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:22:26.237832",
+      "updatedAt": "2026-05-28T06:22:29.216134"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

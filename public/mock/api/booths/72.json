@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 72,
+    "adminId": 115,
+    "name": "고두심이 좋아서",
+    "organization": "고두심이 좋아서",
+    "description": "29번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 29,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 64,
+      "locationName": "고두심이 좋아서",
+      "sector": "송도",
+      "mapX": 69.8578,
+      "mapY": 23.5524,
+      "width": 2.934,
+      "height": 2.44,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:33:43.435918",
+      "updatedAt": "2026-05-27T08:33:48.686846"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

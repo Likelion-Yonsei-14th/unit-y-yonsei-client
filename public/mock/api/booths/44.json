@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 44,
+    "adminId": 70,
+    "name": "연돌팔이사우루스",
+    "organization": "지구시스템과학과",
+    "description": "🪨🦖 지템 대동제 주점 안내 🦖🪨\n\n안녕하세요, 연세대학교 지구시스템과학과 학생회 Quartz입니다.\n\n5월 28일 목요일, 신촌캠퍼스 백양로에서 지템이 주점을 영업합니다!\n\n< 연돌팔이사우루스 >\n\n반려돌이 찾아주는 새로운 인연.. 🪨🖤\n부스에 방문하여 자신의 돌을 꾸며보고, \n매력적인 돌에 적혀있는 인스타그램으로 연락을 시작해보세요!\n\n🦖 일시: 5/28(목) 17:00-23:00\n\n🦖 장소: 백양로 29,30번 부스\n\n🦖메인 메뉴\n- 예거밤‼️ 0원\n- 암모나이트 골뱅이 무침 17,000원\n- 용가리치킨 공룡 멸망 정식 17,000원\n** 자세한 메뉴 안내는 카드뉴스를 참고 부탁드립니다. **\n\n🦖 유의사항\n- 테이블 만석 시, 이용시간 2시간으로 제한될 수 있습니다.\n- 계좌이체와 현금만 가능합니다.",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 29,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "반려돌",
+      "예거밤",
+      "골뱅이무침"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/140c176c-639d-45f7-b7d3-c3184037b652.webp",
+    "mapLocation": {
+      "id": 33,
+      "locationName": "연돌팔이사우루스",
+      "sector": "백양로",
+      "mapX": 36.5066,
+      "mapY": 30.9491,
+      "width": 5.135,
+      "height": 1.61,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:09:58.511479",
+      "updatedAt": "2026-05-26T13:10:09.508066"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

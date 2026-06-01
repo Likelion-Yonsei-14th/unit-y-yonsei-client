@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 16,
+    "adminId": 34,
+    "name": "차G티 연세백양로점... plz",
+    "organization": "관설차회",
+    "description": "💘관설차회 로테이션 소개팅 부스 오픈 : 차 한 잔에 담긴 인연🍵\n🌿연세 중앙 차 문화 동아리 관설차회가 준비한 대동제 부스에서 차 한 잔🍵과 함께 새로운 인연💘을 만나보세요💝\n\n🍵 시끌벅적한 축제 속,\n잠시 앉아 차 한 잔으로 서로를 알아가보아요👩‍❤️‍👨\n🍵 우연처럼 시작되는 인연💘,\n이번 대동제에서 만나보세요🤭\n🍵 같이 축제보러 갈래~~?💓💓\n둘이서 저녁 주점🍻 방문 시 안주 서비스까지‼️\n\n🔥뭐라할지 멘트가 걱정된다고⁉️\n취향부터 속마음까지❤️‍🔥 다~ 나와있는 질문지로 상대방 심리를 알아보자고💪💪\n🔥타대생 환영🔥\n\n❤️‍🔥사전예약 바로가기❤️‍🔥\nhttps://forms.gle/BFVuTWu3uT6iABPF6\n\n🍵선착순 마감이니 서두르라고⁉️\n\n📌 운영 방식\n3:3 로테이션 소개팅 형식으로, 3명의 이성과 돌아가며 대화를 나눕니다.\n\n✨운영 일시\n2026. 05. 29. (금) 연세대학교 무악대동제 백양로 9번 부스: [차G티 연세백양로점... plz]\n\n⏰ 운영 시간 (총 6타임)\n13:00 / 13:30 / 14:00 / 14:30 / 15:00 / 15:30\n\n- 시간대 배정 후 선정자에게 개별 문자 발송 예정\n\n🍵문의 : 김태연 (010-****-****)",
+    "date": 4,
+    "openTime": "13:00:00",
+    "closeTime": "16:00:00",
+    "sector": "백양로",
+    "location": 9,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "https://www.instagram.com/p/DYmi4hsyHA6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "로테이션",
+      "소개팅",
+      "사전예약"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/84eb7e5d-8746-4b52-b427-b6053a149ca6.webp",
+    "mapLocation": {
+      "id": 13,
+      "locationName": "차G티 연세백양로점... plz",
+      "sector": "백양로",
+      "mapX": 36.5848,
+      "mapY": 12.459,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:43:58.08155",
+      "updatedAt": "2026-05-25T17:44:24.656375"
+    },
+    "isFoodTruck": false,
+    "notice": "🍵필독‼️ 주의사항\n\n📌 1인 예약금 5000원 입금 후 폼 작성까지 완료하셔야 신청이 인정됩니다.\n📌 음료 1잔이 무료로 제공됩니다.\n📌 당일 입장시 신분증을 확인할 예정입니다(본인 확인용)\n📌 사전예약 특성상 입금 후 환불은 불가합니다.\n📌 예약자와 입금자 성명을 일치시켜주세요!"
+  },
+  "error": null
+}

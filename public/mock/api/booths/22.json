@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 22,
+    "adminId": 44,
+    "name": "연플리 : in yonsei",
+    "organization": "연플리",
+    "description": "새로운 인연을 만나, 추억을 남기고 싶다면?\n우리 부스로 놀러와🤍\n\n🩷 참여방법\n1. 2500원 입금 후 용지를 작성한다\n(토스뱅크 1001-9196-1169 조*결)\n2. 용지를 공에 넣고 원하는 플레이리스트에 본인의 공을 넣는다\n3. 원하는 플레이리스트에서 상대방의 공을 뽑는다\n새로운 인연 play!\n\n💌 당신의 인연은 이곳에서 시작됩니다.\n운명 같은 순간, 함께 해요 🎧",
+    "date": 3,
+    "openTime": "13:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 33,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "https://www.instagram.com/yonsei_playlist/",
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "소개팅",
+      "매칭",
+      "미팅부스"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/3414e2a7-438f-4678-8488-5c5d6277e69b.webp",
+    "mapLocation": {
+      "id": 18,
+      "locationName": "연플리 : in yonsei",
+      "sector": "백양로",
+      "mapX": 36.5931,
+      "mapY": 33.8158,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T18:29:48.80466",
+      "updatedAt": "2026-05-25T18:29:54.427167"
+    },
+    "isFoodTruck": false,
+    "notice": "🩷 사전 SNS 이벤트\n1. 인스타그램 @yonsei_playlist 팔로우\n2. 이벤트 게시물에 댓글로 친구 태그하면 참여 완료\n3. 추첨을 통해 필카📸, 영화표🍿, 커피☕️ 등 낭만적인 상품🫧\n연플리에서 만나요 <3"
+  },
+  "error": null
+}

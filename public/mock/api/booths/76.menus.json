@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 392,
+      "boothId": 76,
+      "name": "마라샹궈",
+      "description": "포장 주문시 2천원 할인!",
+      "price": 20000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 393,
+      "boothId": 76,
+      "name": "새우계란볶음밥",
+      "description": "",
+      "price": 14000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 394,
+      "boothId": 76,
+      "name": "군만두",
+      "description": "바삭바삭",
+      "price": 7000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 395,
+      "boothId": 76,
+      "name": "밀크티",
+      "description": "",
+      "price": 5000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    }
+  ],
+  "error": null
+}

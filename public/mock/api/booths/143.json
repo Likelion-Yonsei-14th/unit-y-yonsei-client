@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 143,
+    "adminId": 250,
+    "name": "야끼소바",
+    "organization": "야끼소바",
+    "description": "즉석에서 볶아 더욱 맛있는 야끼소바!\n소고기의 풍미와 특제 소스의 환상적인 맛!",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 1,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "야끼소바"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/97f6ad8c-fb22-48ec-875f-8bbd2c0ada02.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "입금계좌: 기업은행 010 3322 0953 (예금주: 이미정)"
+  },
+  "error": null
+}

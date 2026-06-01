@@ -1,0 +1,116 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 335,
+      "boothId": 116,
+      "name": "중전마마 황금말이",
+      "description": "계란말이",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 336,
+      "boothId": 116,
+      "name": "전하의 전",
+      "description": "감자전",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 337,
+      "boothId": 116,
+      "name": "왕의 마른 안주",
+      "description": "먹태",
+      "price": 12000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 338,
+      "boothId": 116,
+      "name": "떡상각 한 상",
+      "description": "가래떡",
+      "price": 14000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 339,
+      "boothId": 116,
+      "name": "대감집 두부김치",
+      "description": "두부김치",
+      "price": 16000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 340,
+      "boothId": 116,
+      "name": "강냉이",
+      "description": "무료",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 341,
+      "boothId": 116,
+      "name": "궁궐 밖의 식혜",
+      "description": "식혜",
+      "price": 2500,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 342,
+      "boothId": 116,
+      "name": "빈궁이 즐겨마신 초록매실",
+      "description": "",
+      "price": 3000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 343,
+      "boothId": 116,
+      "name": "대비마마의 탕약",
+      "description": "미숫가루",
+      "price": 5000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 344,
+      "boothId": 116,
+      "name": "역적의 사약",
+      "description": "홍초 + 사이다",
+      "price": 6000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 345,
+      "boothId": 116,
+      "name": "전하의 눈물",
+      "description": "생수",
+      "price": 2000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 11
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 300,
+      "boothId": 117,
+      "name": "🩷 불도저 연하남 제육",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 301,
+      "boothId": 117,
+      "name": "🥔 무심다정 츤데레 감자전",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 302,
+      "boothId": 117,
+      "name": "🥵 유죄인간 짜파게티 + 치즈",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 303,
+      "boothId": 117,
+      "name": "🍑 취한밤 그 선배 황도…",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 304,
+      "boothId": 117,
+      "name": "🍮 탕탕탕! 청량남의 복숭아 하이볼",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 305,
+      "boothId": 117,
+      "name": "🍇 과즙남의 상큼😉 청포도 하이볼",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    }
+  ],
+  "error": null
+}

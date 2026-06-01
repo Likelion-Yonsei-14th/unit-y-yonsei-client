@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 57,
+      "boothId": 13,
+      "name": "🍜 (마라) 우삼겹 숙주볶음.exe",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/fc9ac60b-876f-4871-b3cc-2b6d5f52cc6e.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 58,
+      "boothId": 13,
+      "name": "🍳 밀레니엄 짜계치",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/6a00c2f0-69a4-4256-8612-09b06728d0ba.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 59,
+      "boothId": 13,
+      "name": "🧀 치즈나초 v2.0",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/ca515f5e-db1b-4c95-a7be-2d41975927a6.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 60,
+      "boothId": 13,
+      "name": "🍓 과일얼먹 부팅중...",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/02285afc-9157-4711-8a99-b3ebb5f2dfda.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 61,
+      "boothId": 13,
+      "name": "🥖 GBBNG_2026",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/bc39114e-27e7-42c3-b8a1-eb4bb293bb28.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    }
+  ],
+  "error": null
+}

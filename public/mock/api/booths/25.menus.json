@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 93,
+      "boothId": 25,
+      "name": "🥢 대패삼겹 김치볶음",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/d767157d-8261-4101-8c2a-e59c48bfbe20.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 94,
+      "boothId": 25,
+      "name": "🔥 육회 불닭볶음면",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/ce31453a-8bc6-4e9a-a1f8-9c9ae2ff46ec.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 95,
+      "boothId": 25,
+      "name": "🧀 치즈폭포 닭갈비",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/6b677892-b873-4311-8d17-ea490cb730de.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 96,
+      "boothId": 25,
+      "name": "🍙 날치알 주먹밥",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/0d3bf57b-3f66-4532-a715-73f17b4fc1d2.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 97,
+      "boothId": 25,
+      "name": "🧀 낙원나쵸",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/16fe462f-cb6f-4077-adca-c3574270b887.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 98,
+      "boothId": 25,
+      "name": "🍊 아이스 홍시",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/a63ad350-b17e-4313-a44e-24904f84703f.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    }
+  ],
+  "error": null
+}

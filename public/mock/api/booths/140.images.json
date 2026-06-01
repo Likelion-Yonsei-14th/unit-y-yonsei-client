@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 292,
+      "boothId": 140,
+      "imageUrl": "/mock/images/booth/9c5e281d-a03e-41fa-ac85-2d9575ecb0f6.webp",
+      "displayOrder": 1
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 18,
+    "adminId": 36,
+    "name": "새맞단역 1번 출구",
+    "organization": "중앙새내기맞이단",
+    "description": "🚉 《새맞단역 1번 출구》 승객 여러분 탑승 안내 🚉\n\n시험과 과제에 지친 당신을 위한 종착역,\n새맞단역 1번 출구가 드디어 개통됩니다 🚇✨\n\n맛있는 음식과 시원한 술🍗🍻\n그리고 모든 재학생들이 함께 즐길 수 있는\n대동제 주점으로 승객 여러분을 초대합니다!\n\n📍 운행 일시 : 2026. 05. 27. (수) 18:00 ~ 23:00\n📍 운행 장소 : 국제캠퍼스 대동제 14번 부스\n📍 역 이름 : 새맞단역 1번 출구\n\n🚏 이런 승객분들께 추천합니다!\n• 축제 분위기를 제대로 즐기고 싶은 분\n• 친구들과 맛있는 안주에 한잔하고 싶은 분\n• 특별한 축제 추억을 만들고 싶은 분\n• 수업, 시험, 과제에서 잠시 하차하고 싶은 분\n\n🎫 새맞단역 1번 출구에는\n다양한 메뉴와 즐길 거리들이 준비되어 있습니다!\n\n🎟️ 사전예매 🎟️\n사전예매 가격 : 5000원\n사전예매 기간 : 5/24 13:00 ~ 5/26 18:00\n✔️ 사전예매 링크 : https://docs.google.com/forms/d/1sJE6NJ9m5wZQcxjA5BNCQvkZkrmCXcrtt08YT5vVCgU/previewResponse\n✔️ 입금 계좌 : 3333359584764 카카오뱅크 (최유림)\n• 대표자 이름으로 입금해 주시기 바랍니다.\n• 사전예약금은 주문 금액에서 차감됩니다.\n• 예약 시각 10분 내에 입장하지 않을 경우 노쇼 처리되며, 입장 및 사전예약금 환불이 불가합니다.\n• 주류 주문 시 신분증(모바일신분증, 주민등록증, 운전면허증) 지참 부탁드립니다.\n• 사전예매는 수량이 한정되어 조기 마감될 수 있습니다.\n\n⚠️ 안내사항\n• 다른 이용객들에게 방해가 되는 행위 발생 시 이용이 제한될 수 있습니다.\n• 모두가 즐거운 축제를 위해 안전 수칙을 지켜 주세요.\n• 행사 진행 및 아카이빙을 위한 사진 및 영상 촬영이 있습니다.\n\n🚇 오늘 하루의 종착지는 여기,\n《새맞단역 1번 출구》\n\n5월 27일, 국제캠퍼스 대동제 14번 부스에서 만나요 💙",
+    "date": 2,
+    "openTime": "18:00:00",
+    "closeTime": "23:00:00",
+    "sector": "송도",
+    "location": 14,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYosIn4R7VW/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "이벤트",
+      "포스트잇",
+      "매칭"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/636e748e-7297-4b5b-8a73-f9722e0d61a4.webp",
+    "mapLocation": {
+      "id": 48,
+      "locationName": "새맞단역 1번 출구",
+      "sector": "송도",
+      "mapX": 33.1503,
+      "mapY": 39.2184,
+      "width": 2.934,
+      "height": 2.818,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:24:44.081036",
+      "updatedAt": "2026-05-27T08:24:52.541198"
+    },
+    "isFoodTruck": false,
+    "notice": "<사랑은 지하철을 타고💖>\n자신을 나타내는 키워드 3개와 본인 인스타를 작성한 포스트잇📋을 붙이고, 이성의 포스트잇 한 장을 get!\n\n<역무원의 비밀명함🦹>\n국캠 내 새맞단 역무원을 찾아 비밀 명함을 획득하면 무려 2천원 할인이! 🤩\n\n<행운의 승차권🍀🎁>\n테이블 당 1인 10,000원 이상 주문 시 승차권 추첨 가능!\n\n무임승차권: 음료 1개 무료 제공\n교통캐시백: 사이드 메뉴 1,500원 할인\n꽝: 아쉽지만 다음 열차에서…"
+  },
+  "error": null
+}

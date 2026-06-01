@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 116,
+    "adminId": 215,
+    "name": "왕이 머문 주막",
+    "organization": "왕이 머문 주막",
+    "description": "[개교 제141주년 무악대동제 UNIT:Y GLC 부스]\n\n🏮 서대문 백양로 어귀에 작은 주막 하나 있었으니, 술맛과 인심이 좋아 백성들의 발길이 끊이지 아니하였다 하옵니다.\n\n전해지는 말에 따르면 옛적 어느 임금 또한 평복 차림으로 이 주막을 찾아 백성들과 함께 술잔을 기울이며 두부와 전, 달걀말이 같은 소박한 안주를 즐기셨다 합니다. 🍶\n\n이에 임금이 웃으며 이르시길,\n“궁중의 진수성찬이라 한들, 이 한 상만 하겠는가.”\n\n다가오는 대동제,\n그날의 정취를 담아 「왕이 머문 주막」 이 문을 엽니다 🏮\n\n🥘 따뜻한 안주\n🍶 정겨운 술 한 사발\n✨ 웃음과 이야기가 함께하는 곳",
+    "date": 3,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 17,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYwaFpGET7T/?img_index=5&igsh=cDlxZDQ0dTB1Ymdq",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "계란말이",
+      "감자전",
+      "먹태"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/b4cd4355-148a-42bf-bf18-98a179cc5bb4.webp",
+    "mapLocation": {
+      "id": 96,
+      "locationName": "왕이 머문 주막",
+      "sector": "백양로",
+      "mapX": 36.5253,
+      "mapY": 22.1913,
+      "width": 4.247,
+      "height": 2.966,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:29:51.197242",
+      "updatedAt": "2026-05-28T06:52:43.253909"
+    },
+    "isFoodTruck": false,
+    "notice": "부디 들르시어 왕이 머물다 간 그 주막의 밤을 함께 즐겨주시옵소서."
+  },
+  "error": null
+}

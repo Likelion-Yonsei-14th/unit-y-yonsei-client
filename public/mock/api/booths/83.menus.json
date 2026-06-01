@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 250,
+      "boothId": 83,
+      "name": "치킨 케밥",
+      "description": "",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 251,
+      "boothId": 83,
+      "name": "양고기 케밥",
+      "description": "",
+      "price": 9000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 252,
+      "boothId": 83,
+      "name": "믹스 케밥",
+      "description": "",
+      "price": 10000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 253,
+      "boothId": 83,
+      "name": "닭고기 박스 케밥",
+      "description": "",
+      "price": 13000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 254,
+      "boothId": 83,
+      "name": "양고기 박스 케밥",
+      "description": "",
+      "price": 14000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 255,
+      "boothId": 83,
+      "name": "믹스 박스 케밥",
+      "description": "",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 256,
+      "boothId": 83,
+      "name": "터키 아이스크림",
+      "description": "초코/딸기/바닐라",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/0f4e0814-b312-4fe7-9c25-22064374e5af.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    }
+  ],
+  "error": null
+}

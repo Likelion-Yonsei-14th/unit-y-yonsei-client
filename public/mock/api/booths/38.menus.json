@@ -1,0 +1,116 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 209,
+      "boothId": 38,
+      "name": "팔랑귀 팔랑귀",
+      "description": "한글탑 주변에서 팔랑귀 팔랑귀\n콘르티스를 찾아보세요!\n100퍼 당첨 무료 뽑기!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/da65e0ce-8f7b-4d0a-9ab3-6f13051fb6e7.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 210,
+      "boothId": 38,
+      "name": "눈치나 살피기 RED RED",
+      "description": "룰렛아.. 눈치껏 멈춰!!\n부스에 인간룰렛 콘르티스 등장!👯‍",
+      "price": 1000,
+      "imageUrl": "/mock/images/menu/cff50a0f-8f20-45a4-a8e8-2d8c63535a4e.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 208,
+      "boothId": 38,
+      "name": "궁뎅이 가리기 RED RED",
+      "description": "새깅하면 3천원 할인!!(테이블 당 1회)\n트민남/트민녀 되면서 할인까지?!?",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/76cf6921-9dd4-471b-85e6-ae6e4bb37860.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 203,
+      "boothId": 38,
+      "name": "영크크 / 콘크크 / 늙크크 세트",
+      "description": "각 세트별로 주문시 1000원 할인!!",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 118,
+      "boothId": 38,
+      "name": "대패숙주볶음",
+      "description": "건설환경공학과에서 제일가는 \n콘크크 요리사가 볶아주는 대패숙주!🤪",
+      "price": 24000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 119,
+      "boothId": 38,
+      "name": "영 ㅎㅎ 하울정식",
+      "description": "",
+      "price": 18000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 120,
+      "boothId": 38,
+      "name": "RED GREEN 모듬전",
+      "description": "늙크크인 학생회장이 좋아하는 모듬전!\n맛보장! 야르~😋",
+      "price": 19000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 205,
+      "boothId": 38,
+      "name": "영크크 취향저격 짜계치",
+      "description": "",
+      "price": 13000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 204,
+      "boothId": 38,
+      "name": "요를레이히 말고 나쵸",
+      "description": "왕푸짐! 요들송 마스터 국장이 만들어주는 나쵸",
+      "price": 9000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 206,
+      "boothId": 38,
+      "name": "RED RED 김치볶음밥",
+      "description": "",
+      "price": 14000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 207,
+      "boothId": 38,
+      "name": "칵테일",
+      "description": "미숫가루/청포도/레몬에이드",
+      "price": 6000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 11
+    }
+  ],
+  "error": null
+}

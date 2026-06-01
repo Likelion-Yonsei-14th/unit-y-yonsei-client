@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "id": 140,
+    "adminId": 247,
+    "name": "J.M.T 타꼬야끼",
+    "organization": "J.M.T 타꼬야끼",
+    "description": "어디든지 \"Y\"es!\n당신을 위한 \"Y\"ou!\n맛있는 \"Y\"ummy!\nY푸드",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 1,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "타꼬야끼",
+      "소떡소떡"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/9c5e281d-a03e-41fa-ac85-2d9575ecb0f6.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "계좌이체\n카카오뱅크(임*훈) 3333-18-8553221"
+  },
+  "error": null
+}

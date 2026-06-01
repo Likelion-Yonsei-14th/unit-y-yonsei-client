@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 126,
+      "boothId": 40,
+      "name": "복숭용승냥 아이스티",
+      "description": "복숭아 아이스티",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/f1c4b230-099a-488e-9c11-6b18645c58f7.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 127,
+      "boothId": 40,
+      "name": "미야올론 크림뽀또소다",
+      "description": "메론 크림소다",
+      "price": 3500,
+      "imageUrl": "/mock/images/menu/cc7fd296-a31b-4d8e-bfc1-1a72ea1a941a.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 128,
+      "boothId": 40,
+      "name": "공순 미야옭티",
+      "description": "아이스 밀크티",
+      "price": 3500,
+      "imageUrl": "/mock/images/menu/79c7327a-3d98-46f5-a2b5-7d3d12a46267.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 129,
+      "boothId": 40,
+      "name": "흥국이 입가에 묻은 아이스아미야오카노",
+      "description": "아이스 아메리카노",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/04cdac92-1aa0-44bd-9616-aaf73953c989.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    }
+  ],
+  "error": null
+}

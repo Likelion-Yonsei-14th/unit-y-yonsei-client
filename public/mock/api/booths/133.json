@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 133,
+    "adminId": 237,
+    "name": "책이 있는 거리 X 살맛 나는 플로깅",
+    "organization": "책이 있는 거리 X 살맛 나는 플로깅",
+    "description": "백양로 59번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 59,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 115,
+      "locationName": "책이 있는 거리 X 살맛 나는 플로깅",
+      "sector": "백양로",
+      "mapX": 42.0941,
+      "mapY": 63.5474,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T07:25:51.372945",
+      "updatedAt": "2026-05-28T07:25:53.777627"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 68,
+    "adminId": 111,
+    "name": "왕이 머문 주막",
+    "organization": "왕이 머문 주막",
+    "description": "19-22번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 19,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 60,
+      "locationName": "왕이 머문 주막",
+      "sector": "송도",
+      "mapX": 37.497,
+      "mapY": 40.8329,
+      "width": 2.934,
+      "height": 11.133,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:32:35.222112",
+      "updatedAt": "2026-05-27T08:32:42.654348"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

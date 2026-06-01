@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 22,
+    "performanceName": "하스피탈(HASSpital)",
+    "performanceDescription": null,
+    "performanceDate": 2,
+    "startTime": "17:20:00",
+    "endTime": "17:40:00",
+    "performanceCategory": "CLUB",
+    "lineupName": null,
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "SCHEDULED",
+    "locationId": 1,
+    "locationName": "언기도 앞"
+  },
+  "error": null
+}

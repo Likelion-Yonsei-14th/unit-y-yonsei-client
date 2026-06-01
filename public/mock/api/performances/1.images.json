@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "performanceId": 1,
+      "imageUrl": "/mock/images/performance/236d2de7-969d-4a45-8aed-c407084c394c.webp",
+      "imageOrder": 1,
+      "imageType": "PROFILE"
+    }
+  ],
+  "error": null
+}

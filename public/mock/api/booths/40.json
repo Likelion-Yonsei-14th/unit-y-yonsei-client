@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 40,
+    "adminId": 64,
+    "name": "좋은 카페, 위대한 연냥이",
+    "organization": "연냥심",
+    "description": "어서 오세요! 어떤 귀여운 주문을 도와드릴까요?\n\n올해 대동제에서 가장 ’위대한‘ 부스가 찾아옵니다 😼☕️\n\n📍일시: 5/28(목)- 29(금) 13:00-19:00\n\n📍부스 번호: 28일 - 백양로 7번 부스 (대강당 앞) / 29일 - 백양로 27번 부스 (학생회관 앞)\n\n같은 냥이 연결하기 게임을 클리어하고, 시원한 음료 한 잔 마시면 귀여운 연냥이 증명사진도 얻을 수 있어요! 오직 연냥심 부스에서만 즐길 수 있는 여러 특별 레시피와 다양한 이벤트를 즐겨보세요 😻\n\n이번 대동제에서만 만날 수 있는 시즌 후원 굿즈도 놓치지 마세요! 힙한 흥국이 티셔츠👕, 연냥 엽서💌, 냥 아크릴 키링🐾, 그리고 귀여움 폭발 캔뱃지와 스티커✨까지 몽땅 준비 완료!\n\n양일 부스를 방문하고 ⭐연냥이 최강 바이럴 템! 찌라시 스티커⭐ 도 다시 한 번 만나보세요!\n\n놓치면 진짜 냥생의 손해! 다가오는 2026 무악대동제, 연냥심 부스에서 기다리고 있을게요! 🙇‍♀️🐈",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 7,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYwmgtLk_lf/?img_index=1",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "카페",
+      "이벤트",
+      "후원굿즈"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/dd5e8724-3e5d-438e-9ed3-ade8dae25585.webp",
+    "mapLocation": {
+      "id": 26,
+      "locationName": "좋은 카페, 위대한 연냥이",
+      "sector": "백양로",
+      "mapX": 36.3269,
+      "mapY": 10.6725,
+      "width": 4.896,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T06:53:24.852919",
+      "updatedAt": "2026-05-28T06:51:25.930516"
+    },
+    "isFoodTruck": false,
+    "notice": "1. 스토리 태그 이벤트\n인스타그램 스토리에 부스에 방문한 사진과 함께 연냥심 (@yonnyangsim)을 태그해서 업로드해주세요!\n추첨을 통해 두 분께 26SS 아크릴 키링을 드립니다!\n*인스타그램 공개 계정만 참여 가능합니다.\n\n2. 유튜브 구독 이벤트\n연냥심 유튜브를 구독하고 부스 현장에서 인증하면\n음료 할인권과 연냥이 증명사진을 드립니다!"
+  },
+  "error": null
+}

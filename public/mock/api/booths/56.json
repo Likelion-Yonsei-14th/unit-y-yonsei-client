@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 56,
+    "adminId": 84,
+    "name": "알코올림픽",
+    "organization": "체육계열",
+    "description": "🏅 2026 연세대학교 대동제 체육계열 학생회 〈가온〉 주점\n✨ 두근두근 알코올림픽 OPEN ✨\n\n체대의 활기찬 분위기를 느끼고 싶다면?\n<알코올림픽>으로 오세요! 🏃‍♂️🏃‍♀️\n\n다양한 주점 메뉴부터 즐거운 이벤트까지 모두 준비되어 있으니 많은 관심 부탁드립니다🍻💘\n\n📍 일시\n5/29(금)17:00 - 23:00\n\n📍 장소\n연세대학교 21, 22번 부스 (한글탑 근처)\n\n🎟️ 사전예약 안내\n17시 입장 사전예약 시 자릿세 6,000원!\n(현장 입장보다 할인된 가격🔥)\n\n추가 문의 사항은 프로필 링크트리 <가온> 오픈채팅으로 보내주세요!",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 21,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYjmK7kkZZh/?img_index=1",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "사전예약",
+      "소개팅",
+      "매칭"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/0c0e718d-c34c-41c1-afc5-6abf8494320d.webp",
+    "mapLocation": {
+      "id": 44,
+      "locationName": "알코올림픽",
+      "sector": "한글탑",
+      "mapX": 71.0359,
+      "mapY": 52.3293,
+      "width": 9.923,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:21:41.666013",
+      "updatedAt": "2026-05-26T13:21:57.691654"
+    },
+    "isFoodTruck": false,
+    "notice": "💌 특별 이벤트\n- 인연 포스트잇 이벤트\n- 플러팅 쪽지 이벤트"
+  },
+  "error": null
+}

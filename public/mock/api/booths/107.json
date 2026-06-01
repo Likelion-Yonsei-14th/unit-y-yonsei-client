@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 107,
+    "adminId": 206,
+    "name": "환불원정대",
+    "organization": "환불원정대",
+    "description": "한글탑 21번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 21,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 81,
+      "locationName": "환불원정대",
+      "sector": "한글탑",
+      "mapX": 73.4678,
+      "mapY": 52.1817,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:23:17.15769",
+      "updatedAt": "2026-05-28T06:23:19.887585"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

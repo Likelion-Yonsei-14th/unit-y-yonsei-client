@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "data": {
+    "noticeId": 3,
+    "title": "블루런 개최 공고",
+    "content": "[개교 제141주년 무악대동제 UNIT:Y 개막식; 블루런 개최 공고]\n\n안녕하세요, 개교 제141주년 무악대동제 UNIT:Y 기획단, 총학생회 제63대 체육부입니다.\n\n5월 26일(화), 무악대동제의 첫 페이지를 장식할 “ACTIVIT:Y; 하나되는 푸른 발걸음, 블루런”이 개최됩니다.\n\n블루런은 연세대학교 정문을 시작으로 연세의 푸른 기운이 가득한 캠퍼스 사이사이를 가로지르며 달리는 마라톤 행사입니다.\n\n푸른 기운 속에 연세라는 이름으로 하나 될 교정을 여러분의 발걸음으로 완성해 주세요!\n\n길목마다 선명하게 새겨질 우리들의 푸른 궤적과 함께, ACTIVIT:Y; 하나되는 푸른 발걸음, 블루런\n\n개교 제141주년 무악대동제 UNIT:Y 기획단, 연세대학교 총학생회 체육부",
+    "instagramUrl": null,
+    "hasImage": true,
+    "imageUrl": "/mock/images/notice/3f162ea2-eb35-4133-b956-03633233bc7d.webp",
+    "isPinned": false,
+    "category": "BLUERUN",
+    "viewCount": 0,
+    "performanceId": null,
+    "boothId": null,
+    "createdAt": "2026-05-25T10:35:36.548157",
+    "updatedAt": "2026-05-25T10:35:36.548157",
+    "images": [
+      {
+        "id": 2,
+        "imageUrl": "/mock/images/notice/3f162ea2-eb35-4133-b956-03633233bc7d.webp",
+        "displayOrder": 1,
+        "createdAt": "2026-05-25T10:35:36.552079"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 137,
+    "adminId": 244,
+    "name": "사랑은 라디오를 타고",
+    "organization": "사랑은 라디오를 타고",
+    "description": "백양로 67번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 67,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 117,
+      "locationName": "사랑은 라디오를 타고",
+      "sector": "백양로",
+      "mapX": 41.931,
+      "mapY": 70.1097,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T07:26:16.416049",
+      "updatedAt": "2026-05-28T07:26:20.302611"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

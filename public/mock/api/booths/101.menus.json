@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 279,
+      "boothId": 101,
+      "name": "🚨 고자극 뇌사리 불닭게티",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 280,
+      "boothId": 101,
+      "name": "🚨 연구동 비상식량 소세지주먹밥",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 281,
+      "boothId": 101,
+      "name": "🚨 연구소장님이 좋아하시던 프렌치토스트",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 282,
+      "boothId": 101,
+      "name": "🚨 감염급 중독성 소떡소떡",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 283,
+      "boothId": 101,
+      "name": "🚨 생존용 해독제 음료",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    }
+  ],
+  "error": null
+}

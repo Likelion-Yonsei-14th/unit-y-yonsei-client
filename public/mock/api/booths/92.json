@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 92,
+    "adminId": 177,
+    "name": "SoWhat",
+    "organization": "SoWhat",
+    "description": "한글탑 10번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 310,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 73,
+      "locationName": "SoWhat",
+      "sector": "한글탑",
+      "mapX": 28.5425,
+      "mapY": 23.3231,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:19:59.298987",
+      "updatedAt": "2026-05-28T06:20:12.298365"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

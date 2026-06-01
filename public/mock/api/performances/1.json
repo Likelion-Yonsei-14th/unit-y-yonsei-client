@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "performanceName": "츄러스",
+    "performanceDescription": "🩵춤추는 우리들 츄러스!🩵\n\n안녕하세요! 연세대학교 유일무이 중앙 K-pop 댄스 동아리 츄러스입니다!🥨\n\n✨축제의 계절 5월✨드디어 대동제의 막이 오릅니다! 그리고 올해도 어김없이, 츄러스가 노천극장 무대에서 공연을 하게 되었습니다🔥\n역대급 스케일의 인원으로 츄럿들이 땀 흘려 준비한 멋진 퍼포먼스를 선보이려고 합니다. 츄러스의 대동제 무대로 여러분을 초대합니다!🎊🎶",
+    "performanceDate": 3,
+    "startTime": "16:00:00",
+    "endTime": "16:15:00",
+    "performanceCategory": "CLUB",
+    "lineupName": "츄러스 (Churrus)",
+    "hashtag1": "K-pop",
+    "hashtag2": "Dance",
+    "hashtag3": null,
+    "youtubeUrl": "www.youtube.com/@yonseichurrus",
+    "instagramUrl": "https://www.instagram.com/churrus_yonsei?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+    "performanceStatus": "SCHEDULED",
+    "locationId": 2,
+    "locationName": "노천극장"
+  },
+  "error": null
+}

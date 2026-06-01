@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 88,
+    "adminId": 134,
+    "name": "직화염통꼬치",
+    "organization": "직화염통꼬치",
+    "description": "직화 닭! 염통구이",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 7,
+    "status": "CLOSED",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "염통꼬치"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "계좌이체 418 006548 0209\n우리은행 김민상"
+  },
+  "error": null
+}

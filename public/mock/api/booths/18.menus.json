@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 84,
+      "boothId": 18,
+      "name": "🚆 인연의 교차로 두부김치",
+      "description": "",
+      "price": 18000,
+      "imageUrl": "/mock/images/menu/80619f4f-f6e0-41f6-bf98-df7e2e25fc53.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 85,
+      "boothId": 18,
+      "name": "🚆 북적북적 노선 쏘야",
+      "description": "",
+      "price": 18000,
+      "imageUrl": "/mock/images/menu/b88df116-f37b-4b66-ae95-765105b169d4.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 86,
+      "boothId": 18,
+      "name": "🚆 신촌행 직행 닭강정",
+      "description": "",
+      "price": 20000,
+      "imageUrl": "/mock/images/menu/c928bd92-49cd-484b-9ffa-853585a91ea6.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 87,
+      "boothId": 18,
+      "name": "🚆 셔틀버스 대기줄 팝콘만두",
+      "description": "",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/29b8889e-a7a3-422c-8004-c7ad63efc579.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 88,
+      "boothId": 18,
+      "name": "🚆 수인분당선 치즈 나초",
+      "description": "",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/f21e8c22-21ab-4ac1-8aa6-1bbf5132e657.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 89,
+      "boothId": 18,
+      "name": "🚆 열차 바퀴 도는 주먹밥",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/0099c24f-18fb-4fd4-adaa-e61453f73a4b.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 90,
+      "boothId": 18,
+      "name": "🚆 인천행 블루 쿨러",
+      "description": "",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/fc0ca07b-2e29-433d-af0d-a56989f72754.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 91,
+      "boothId": 18,
+      "name": "🚆 신촌행 그린 에너지",
+      "description": "",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/380b5771-175d-4b0a-97a0-b341ab60a244.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 92,
+      "boothId": 18,
+      "name": "🚆 광역 레드 스파클",
+      "description": "",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/fd2a7300-8ae7-436e-bb7f-969bf5b11598.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    }
+  ],
+  "error": null
+}

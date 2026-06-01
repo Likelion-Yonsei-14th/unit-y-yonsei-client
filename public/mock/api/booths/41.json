@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 41,
+    "adminId": 67,
+    "name": "좋은 카페, 위대한 연냥이 (신촌)",
+    "organization": "연냥심",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

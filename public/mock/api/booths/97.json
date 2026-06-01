@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 97,
+    "adminId": 194,
+    "name": "반향 : 반하다, 향기에",
+    "organization": "반향",
+    "description": "한글탑 28번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 28,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 77,
+      "locationName": "반향 : 반하다, 향기에",
+      "sector": "한글탑",
+      "mapX": 38.5701,
+      "mapY": 52.2866,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:21:55.740941",
+      "updatedAt": "2026-05-28T06:21:55.740941"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 44,
+      "boothId": 11,
+      "name": "화산열양전 (김치전)",
+      "description": "화산의 뜨거운 태양열에 담겨 있다.\n섭취 시 양의 내력이 증폭 된다.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/e38772d4-d94f-409e-a705-680135f6f50b.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 45,
+      "boothId": 11,
+      "name": "설산옥륜전 (감자전)",
+      "description": "설산의 맑은 기운과 옥륜의 달빛을 머금었다.\n섭취 시 심신 안정 방어 내공 단단",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/16627466-d2fe-49f7-b35a-9fd48aa9aa27.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 46,
+      "boothId": 11,
+      "name": "황금용암락 (콘치즈)",
+      "description": "황금빛 용암의 농밀한 기운이 녹아 흐른다.\n섭취 시 기력 회복 포만의 진기 충전",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/88622d04-f620-4cb0-b931-64dcb88156dc.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 47,
+      "boothId": 11,
+      "name": "북해풍건태 (먹태)",
+      "description": "북해의 찬 바람으로 말린 강호의 비전 안주다.\n섭취 시 취기 가라앉고 정신 맑음",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/34604877-df4b-4120-b925-25194a364868.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    }
+  ],
+  "error": null
+}

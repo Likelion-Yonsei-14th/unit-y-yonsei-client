@@ -1,0 +1,86 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 154,
+      "boothId": 49,
+      "name": "두부김치 ✌🏻",
+      "description": "옆집 배추농장 할머니가 손수 담근 묵은지로 만든 두부김치",
+      "price": 22000,
+      "imageUrl": "/mock/images/menu/4640e16a-458c-4674-b7ee-a0fb29f07e63.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 155,
+      "boothId": 49,
+      "name": "해물부추전 🦐",
+      "description": "다음 새참 부추기는 해물부추전\n<< 이장님 최애 술안주 👀 콸콸콸 ₩~🍶",
+      "price": 22000,
+      "imageUrl": "/mock/images/menu/9a30d9d6-90a4-4438-8f9a-b00b2606dc72.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 156,
+      "boothId": 49,
+      "name": "옥수수전 🌽",
+      "description": "옥수수 우수수 들어간 달콤 바삭 쫀득 옥수수전",
+      "price": 22000,
+      "imageUrl": "/mock/images/menu/6492443b-ae0b-48a6-9bf6-b3f3548cadbe.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 157,
+      "boothId": 49,
+      "name": "대패삼겹숙주볶음 🥓",
+      "description": "무려 신숙주도 극찬!\n술안주로 딱인 대패삼겹숙주볶음",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/9993d5eb-59ea-45df-8a9f-a7836a174f2c.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 158,
+      "boothId": 49,
+      "name": "옛날소시지 🌭",
+      "description": "시골에서 쓰는 오래된 솥을 다섯 글자로 하면? 옛날소시지 🌭",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 159,
+      "boothId": 49,
+      "name": "제주도, 울릉도, 그리고 황도",
+      "description": "우리나라에는 제주도도 있고,\n울릉도도 있고, 황도도 있다!\n(사전예약 시 제공)",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/1ac9e49e-3810-4275-8177-c666c29844ad.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 160,
+      "boothId": 49,
+      "name": "싴케이도마시고귀농한 식혜",
+      "description": "식케이는 LOV3, 식혜는 LOVE!\n너도 식혜 마시고 귀농 맛 좀 볼래?",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/2abdc1ea-7e60-4f4f-964c-ec647aac644c.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 161,
+      "boothId": 49,
+      "name": "매실매실사람?",
+      "description": "술 마실 때 필수!\n시원~한 매실 매실사람?",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/8bfd4348-beb9-434a-b88f-3f72e792eda7.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 74,
+    "performanceName": "박태모를노천에넣고서내려",
+    "performanceDescription": null,
+    "performanceDate": 4,
+    "startTime": "16:00:00",
+    "endTime": "16:15:00",
+    "performanceCategory": "CLUB",
+    "lineupName": null,
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "ENDED",
+    "locationId": 2,
+    "locationName": "노천극장"
+  },
+  "error": null
+}

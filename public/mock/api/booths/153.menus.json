@@ -1,0 +1,86 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 396,
+      "boothId": 153,
+      "name": "이튼메스",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/9d02b7ec-e60a-43b6-b3f2-401fa5b60af2.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 397,
+      "boothId": 153,
+      "name": "크림브륄레 크레페",
+      "description": "일반/초코/말차",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/8518b396-7dc9-4060-9d8c-995139d78f7d.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 398,
+      "boothId": 153,
+      "name": "콜드브루 아메리카노",
+      "description": "",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/92ea2ef0-590a-4497-b402-7149b2a4e100.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 399,
+      "boothId": 153,
+      "name": "복숭아 아이스티",
+      "description": "",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/4fffd74e-d4b0-4161-ae4d-badd9a667b1b.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 400,
+      "boothId": 153,
+      "name": "레몬에이드",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/ceeb1c90-7ff0-459d-b124-6d6fc12bdeeb.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 401,
+      "boothId": 153,
+      "name": "자몽에이드",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/212ff17c-09f3-4f9d-bad6-665283616b50.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 402,
+      "boothId": 153,
+      "name": "청포도에이드",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/e2645a0f-1b72-4f89-b77e-0d7e0604b5fc.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 403,
+      "boothId": 153,
+      "name": "메론에이드",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/032d8c9a-3842-493d-bc4a-743228e25337.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    }
+  ],
+  "error": null
+}

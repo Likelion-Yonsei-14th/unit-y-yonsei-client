@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 112,
+    "adminId": 211,
+    "name": "타:락",
+    "organization": "타:락",
+    "description": "백양로 12번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 12,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 92,
+      "locationName": "타:락",
+      "sector": "백양로",
+      "mapX": 36.6309,
+      "mapY": 15.0714,
+      "width": 4.663,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:28:56.464124",
+      "updatedAt": "2026-05-28T06:52:08.475515"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

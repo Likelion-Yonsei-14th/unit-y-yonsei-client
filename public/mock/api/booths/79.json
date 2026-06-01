@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "data": {
+    "id": 79,
+    "adminId": 125,
+    "name": "악마는 펜싱복을 입는다",
+    "organization": "연세대학교 펜싱부",
+    "description": "🤺악마는 펜싱복을 입는다 📢 연세 펜싱부 61번 부스 오픈! 📢\n“지루한 소개팅은 이제 그만!” 연세펜싱부가 칼 대신 설렘을 들고 백양로에 상륙했습니다. 💘\n\n📍 위치: 백양로 61번 부스\n⏰ 운영: 5월 29일(금) 16:00 ~ 23:00\n\n‼️ 사전 예약 기간 : 5월 27일 18:00 ~ 5월 29일 14:00 \n* 합석 테이블 신청은 선착순 마감입니다.\n* 자유 테이블 신청은 선착순이며. 현장 상황에 따라 입장 대기가 생길 수 있습니다. \n\n🤺 [게임 운영 규칙]\n\n1️⃣ 자유 테이블\n맛있는 안주와 분위기에 취하고 싶은 사람? 2시간 동안 우리 부스의 주인공은 바로 당신!\n🚨 29일(목) 14시 전, 사전 예약 시 3,000원 할인!\n\n2️⃣ 합석 테이블\n\n당신의 연애 세포를 깨울 운명의 짝꿍을 찾아서!\n사전 구글폼으로 성향 분석 완료! 플러레/에페/사브르 종목별로 정교하게 매칭해 드립니다. 🤺💖\n합석테이블 한정 파스타메뉴와 함께 1시간 동안의 짜릿한 합석!\n대화가 더 필요하다면? 자유 테이블로 연장 가능!\n\n🍽 [펜싱부 특선 메뉴: 승리의 맛]\n펜싱 기술보다 강력한 안주 라인업, 한 입 먹으면 바로 무장해제!\n🔥 심장 저격 팡트 | 육즙 팡팡! 냉동삼겹살\n🍡 네 마음 속으로 플래시 | 겉바속쫄! 가래떡 구이\n🦖 거절 따위 빠라드 | 바삭함에 거절 불가! 용가리\n🍜 너를 휘감을 데가제 | 마성의 단짠 조합! 짜파게티\n\n[예약 및 문의]\n”나의 인연은 어디에?“궁금하다면 고민 말고 아래 링크 클릭!\n사전예약 링크 💘 https://forms.gle/DwaRPzzBvKtr8Xy76\n*18시 이전 답변은 인정되지 않습니다.",
+    "date": 4,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 61,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DY1SFMdk9dj",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "냉삼"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/8bc070d9-2efb-4130-9394-f9f96c5f5aca.webp",
+    "mapLocation": {
+      "id": 120,
+      "locationName": "악마는 펜싱복을 입는다",
+      "sector": "백양로",
+      "mapX": 42.0909,
+      "mapY": 65.1541,
+      "width": 5.609,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-29T04:44:21.260424",
+      "updatedAt": "2026-05-29T04:48:48.869803"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

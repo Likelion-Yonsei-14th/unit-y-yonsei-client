@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "data": {
+    "noticeId": 11,
+    "title": "UNIT:Y 전야제; HARMON:Y 개최 공고",
+    "content": "[개교 제141주년 무악대동제 UNIT:Y 전야제; HARMON:Y 개최 공고]\n\n안녕하세요, 개교 제141주년 무악대동제 UNIT:Y 기획단입니다.\n\n5월 27일, 국제캠퍼스에서 대동의 막을 여는 전야제를 개최합니다.\n\n이번 무악대동제의 전야제 HARMON:Y에서는 다채로운 무대 공연과 각 유닛의 개성이 담긴 부스들, 초여름의 열기를 단번에 식혀줄 워터슬라이드와 시원한 물놀이존, 그리고 다양한 먹거리를 즐길 수 있는 푸드트럭까지 풍성하게 준비되어 있습니다.\n\n축제의 열기와 설렘이 가득한 국제캠퍼스에서,\n여러분의 발걸음이 더해질 그 순간을 기다립니다.\n\n너와 나를 잇는 연세라는 이름 아래,\n제각기 다른 사람들이 모여 같은 공간 속 여러 순간을 함께 만들어가는 시간,\n그 어우러짐이 이 축제를 더욱 빛나게 합니다.\n\n이번 전야제 HARMON:Y에서 우연처럼 시작된 연결이 오래 남는 기억이 되기를.\n\n개교 제141주년 무악대동제 UNIT:Y 기획단",
+    "instagramUrl": null,
+    "hasImage": true,
+    "imageUrl": "/mock/images/notice/fcacc2b0-abb0-4c9c-bf1a-85f4abea35e6.webp",
+    "isPinned": false,
+    "category": "OTHERS",
+    "viewCount": 0,
+    "performanceId": null,
+    "boothId": null,
+    "createdAt": "2026-05-25T15:11:51.528141",
+    "updatedAt": "2026-05-25T15:11:51.528141",
+    "images": [
+      {
+        "id": 27,
+        "imageUrl": "/mock/images/notice/fcacc2b0-abb0-4c9c-bf1a-85f4abea35e6.webp",
+        "displayOrder": 1,
+        "createdAt": "2026-05-25T15:11:51.533272"
+      }
+    ]
+  },
+  "error": null
+}

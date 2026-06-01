@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 157,
+    "adminId": 289,
+    "name": "야끼소바",
+    "organization": "야끼소바",
+    "description": "즉석에서 볶아 더욱 맛있는 야끼소바!\n소고기의 풍미와 특제 소스의 환상적인 맛!",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 4,
+    "status": "OPEN",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "야끼소바"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/0ab7df9b-d879-4267-9227-bb2c4e693cd3.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "입금계좌: 기업은행 010 3322 0953 (예금주: 이미정)"
+  },
+  "error": null
+}

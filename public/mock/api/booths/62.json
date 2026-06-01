@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 62,
+    "adminId": 90,
+    "name": "널힘들게하는것들오리입에넣고서내려",
+    "organization": "워크스테이션 SYMPLE",
+    "description": "🐥 대동제에 고민 파쇄소가 찾아옵니다 🐥\n\n5월 28일 목요일 학생회관 앞 31번 부스!!\n💙🦅널힘들게하는것들오리입에넣고서내려🦅💙\n\n과제, 팀플, 진로, 인간관계처럼\n요즘 나를 슬프게 하는 것들,\n이제 혼자 끌어안고 있지 말고\n오리 입에 넣고 갈갈갈 내려보내세요🚽\n렛츠 고 변기!!🍀\n\n28일 목요일 단 하루! 대동제에서 고민 파쇄 이벤트와 함께\n시원한 논알콜 음료, 반려 오리 오꿈이 굿즈를 준비했습니다💝\n\n🥤 DRINK\n시그니처 커피소다\n근본 레몬 아이스티\n상큼한 청포도에이드\n\n🎁 GOODS\n오꿈이 복숭아 크런치 슬랑이\n퐁신퐁신 오꿈이 헤븐 슬랑이\n미공개 오꿈이 슬랑이\n오꿈이 행운 키링\n오꿈이의 4가지 소확행 엽서\n\n음료만 마셔도 좋고, 굿즈만 데려가도 좋고,\n음료와 오꿈이를 함께 데려가도 좋아요🤍\n\n종이에 고민을 적고, 오리 입에 넣고,\n갈갈갈 내려보내는 순간 오늘의 스트레스 해소 완료!\n\n대동제에서 오꿈이가 기다릴게요.\n지나가다 고민 하나 버리고 가세요 🐥",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 31,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "https://instagram.com/_dr.quack_",
+    "isReservable": true,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "고민 파쇄",
+      "슬랑이 구매",
+      "음료 구매"
+    ],
+    "waitingCount": 3,
+    "thumbnailUrl": "/mock/images/booth/9fc13b2f-c1ec-4c32-bbe4-78d7dd56a0b6.webp",
+    "mapLocation": {
+      "id": 70,
+      "locationName": "널힘들게하는것들오리입에넣고서내려",
+      "sector": "백양로",
+      "mapX": 36.6615,
+      "mapY": 32.1787,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:50:35.001071",
+      "updatedAt": "2026-05-27T08:50:43.908635"
+    },
+    "isFoodTruck": false,
+    "notice": "16시 반~23시 부스 운영합니다!"
+  },
+  "error": null
+}

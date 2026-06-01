@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 28,
+    "adminId": 51,
+    "name": "하랑이네 문방구",
+    "organization": "하랑",
+    "description": "32번 부스",
+    "date": 2,
+    "openTime": "12:00:00",
+    "closeTime": "18:00:00",
+    "sector": "송도",
+    "location": 32,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "instagram.com/harang_yonseiuniv",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 51,
+      "locationName": "하랑이네 문방구",
+      "sector": "송도",
+      "mapX": 69.8822,
+      "mapY": 31.9515,
+      "width": 2.934,
+      "height": 2.818,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:26:32.386588",
+      "updatedAt": "2026-05-27T08:27:00.332135"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

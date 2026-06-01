@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 43,
+    "adminId": 69,
+    "name": "복삼이네 PX",
+    "organization": "복삼이네 PX",
+    "description": "🪖 복삼이네 PX  사전 집결 명부\n인스타: @boksamee / military_px_boksam\n\n🚨 긴급 집합 공지 🚨\n\n제군들.  \n5월 29일 한글탑 2번 부스에 임시 PX가 설치된다.  \n복학생들이 직접 운영하는  \n《복삼이네 PX》에 즉시 집합 바란다.  \n\n미복귀, 노쇼, 물만 마시기는  \n엄중 처벌 대상이다.  \n\n🪖 복삼이네 PX 운영 지침\n\n✔️ 입장 즉시 텐션 장전할 것  \n✔️ 술잔 비우기 전 자리 이탈 금지  \n✔️ 합석 요청 적극 협조  \n✔️ 안 취한 척 가능, 취한 척 불가능  \n\n📍 병력 동원 일시\n\n5/29 (금) 16:00 - 23:00  \n백양로 한글탑 2번 부스 《복삼이네 PX》\n\n“집을 잊어라.  \n오늘은 PX가 집이다.”\n\n📦 전투 식량 보급 현황\n\n🔥 김병장의 황금불닭  \n: 혀가 타들어가도 계속 들어간다.\n\n🔥 윤상병의 간파게티  \n: 군대식 탄수화물 폭격 실시.\n\n🔥 권일병의 군만두  \n: 바삭함으로 적 제압 완료.\n\n🔥 이등병의 스팸  \n: 설명 불필요. GOAT.\n\n🔥 훈련병 튀김 건빵  \n: 식판 냄새까지 떠오르는 맛\n\n🍹 특수 음료 보급\n\n🇰🇷 태극주  \n: 애국심과 숙취 동시 충전.\n\n💣 복소사  \n: 기억 삭제용 화생방 음료.\n\n🟣 보라돌격  \n: 마시는 순간 텐션 특공대 입대.\n\n🎖️ 작전 세트 안내\n\n⭐️⭐️⭐️ 참모총장 세트  \n: “오늘 전역 안 한다.”\n\n⭐️⭐️ 사단장 세트  \n: 술자리 지휘관 패키지.\n\n⭐️ 중대장 세트  \n: 가성비 전투력 MAX.\n\n세트 선택 시 빵빵한 이벤트들이 준비되어있다.\n\n\n⚠️ 최종 명령 ⚠️\n\n지인, 동기, 썸녀, 전우 포함  \n최소 1인 이상 동반 후  \n복삼이네 PX로 즉시 집결하도록.  \n\n복삼이네 PX는 오늘 하루만 운영된다.🪖\n\n※ 부스 규모가 협소한 관계로2인 병력은 자동 합석 체계로 운영된다. 전우애 적극 장착.",
+    "date": 4,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 2,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "@boksamee",
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/a1be2317-c285-49f9-bb2c-5d0a9b3bc503.webp",
+    "mapLocation": {
+      "id": 32,
+      "locationName": "복삼이네 PX",
+      "sector": "한글탑",
+      "mapX": 68.5655,
+      "mapY": 23.2749,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T07:05:06.085677",
+      "updatedAt": "2026-05-26T07:05:08.358089"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,112 @@
+{
+  "success": true,
+  "data": [
+    {
+      "rank": 1,
+      "boothId": 154,
+      "clickCount": 2,
+      "name": "타꼬야끼",
+      "organization": "타꼬야끼",
+      "description": "어디든지 \"Y\"es!\n당신을 위한 \"Y\"ou!\n맛있는 \"Y\"ummy!\nY푸드",
+      "date": 4,
+      "openTime": "17:00:00",
+      "closeTime": "22:00:00",
+      "sector": "백양로",
+      "location": 1,
+      "status": "OPEN",
+      "isFood": true,
+      "isReservable": false,
+      "representativeMenus": [
+        "타꼬야끼",
+        "소떡소떡"
+      ],
+      "waitingCount": 0,
+      "thumbnailUrl": "/mock/images/booth/730a71a6-3d3a-42db-9ddc-69c1c1695ff9.webp"
+    },
+    {
+      "rank": 2,
+      "boothId": 38,
+      "clickCount": 1,
+      "name": "영크크 말고 콘크크(리트)",
+      "organization": "건설환경공학과",
+      "description": "👷공사장X👯‍♂️코르티스\n\n쥬점없냐 쥬점\n재밌는 쥬점 소개시켜줘야쥬🥴\n\n연세대 콘르티스 출몰!\n\n🪏일시\n5/28(목) 17:00~23:00\n\n🪏시간\n점심: 13:00 ~ 16:00 (take-out 부스)\n저녁: 17:00 ~ 23:00 (주점 부스)\n\n🪏장소\n한글탑 37, 38번 부스 \n\n👷영크크 특별 점심 장사❕\n메뉴: 🌭핫도그 & 🌮나쵸\n\n🍛주점 메뉴안내🍛\n👷콘크크가 볶아주는 대패숙주👷\n🍟늙크크를 위한 모듬전\n🍳영 ㅎㅎ 하울정식🥓\n🌮나초\n🍛김치볶음밥\n🍜영크크 짜계치",
+      "date": 3,
+      "openTime": "13:00:00",
+      "closeTime": "23:00:00",
+      "sector": "한글탑",
+      "location": 37,
+      "status": "PREPARING",
+      "isFood": true,
+      "isReservable": false,
+      "representativeMenus": [
+        "영크크",
+        "늙크크",
+        "콘크크"
+      ],
+      "waitingCount": 0,
+      "thumbnailUrl": "/mock/images/booth/543cc973-6f9f-4b3e-8c36-1f5235558966.webp"
+    },
+    {
+      "rank": 3,
+      "boothId": 58,
+      "clickCount": 1,
+      "name": "먹고십다",
+      "organization": "상경10반",
+      "description": null,
+      "date": 4,
+      "openTime": "13:00:00",
+      "closeTime": "18:00:00",
+      "sector": "한글탑",
+      "location": 39,
+      "status": "PREPARING",
+      "isFood": true,
+      "isReservable": true,
+      "representativeMenus": [],
+      "waitingCount": 5,
+      "thumbnailUrl": null
+    },
+    {
+      "rank": 4,
+      "boothId": 64,
+      "clickCount": 1,
+      "name": "Bar Libre2",
+      "organization": "Bar Libre",
+      "description": "7-8번 부스입니다",
+      "date": 2,
+      "openTime": "17:00:00",
+      "closeTime": "22:00:00",
+      "sector": "송도",
+      "location": 7,
+      "status": "PREPARING",
+      "isFood": false,
+      "isReservable": false,
+      "representativeMenus": [],
+      "waitingCount": 0,
+      "thumbnailUrl": null
+    },
+    {
+      "rank": 5,
+      "boothId": 75,
+      "clickCount": 1,
+      "name": "디융의 익힘 정도가 이븐하거덩요",
+      "organization": "디스플레이융합공학과",
+      "description": "연세대학교 디스플레이융합공학과 대동제 부스 안내\n\n👨🏻‍🍳 흑백요리사 👩‍🍳\n📍 연세대학교 디스플레이융합공학과 주점 \n<디융의 익힘 정도가 이븐하거덩요>\n\n🖤흑수저 세트🖤\n중식미녀의 새우계란볶음밥 + 잘 구운 고기 한 점 + 비빔대왕의 비빔국수\n🤍백수저 세트🤍\n백요리사가 된 나폴리 맛피자 + 최현석의 마늘 빠진 알리오올리오\n🍫흑수저 사이드🍫\n“밤티”라미수\n🍦백수저 사이드🍦\n참치카나페\n\n🍻주류 무한제공🍻\n🎪다양한 이벤트 준비🤡\n📍위치: 한글탑 7~9번 부스 \n📍운영시간: 15:00 ~ 23:00\n📍모든 입장객을 대상으로 신분증 확인이 이루어집니다.\n📍한 팀당 이용시간은 1시간 30분입니다.\n\n☎️문의: 학생회장 최현서(010-****-****)",
+      "date": 3,
+      "openTime": "15:00:00",
+      "closeTime": "23:00:00",
+      "sector": "한글탑",
+      "location": 7,
+      "status": "PREPARING",
+      "isFood": true,
+      "isReservable": true,
+      "representativeMenus": [
+        "흑백요리사",
+        "안주맛집",
+        "이벤트많음"
+      ],
+      "waitingCount": 6,
+      "thumbnailUrl": "/mock/images/booth/2cc00311-229f-4c49-98e5-a1c61bd0362f.webp"
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 95,
+    "adminId": 186,
+    "name": "메두사의 뱀술온더락",
+    "organization": "메두사의 뱀술온더락",
+    "description": "한글탑 30번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 30,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 76,
+      "locationName": "메두사의 뱀술온더락",
+      "sector": "한글탑",
+      "mapX": 28.7209,
+      "mapY": 52.3341,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:21:34.707026",
+      "updatedAt": "2026-05-28T06:21:39.698308"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}
