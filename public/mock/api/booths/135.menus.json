@@ -1,0 +1,116 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 316,
+      "boothId": 135,
+      "name": "◻️도스토두부스키",
+      "description": "",
+      "price": 13000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 317,
+      "boothId": 135,
+      "name": "🍳 프롤레타리아 계란볶음밥",
+      "description": "",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 318,
+      "boothId": 135,
+      "name": "🌶️ 볼셰비키 혁명 김치볶음밥",
+      "description": "",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 319,
+      "boothId": 135,
+      "name": "🍢 시베리아 횡단 소떡 열차",
+      "description": "",
+      "price": 10000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 320,
+      "boothId": 135,
+      "name": "🌮카프카의 변신 나쵸타코",
+      "description": "",
+      "price": 7000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 321,
+      "boothId": 135,
+      "name": "🍅홍시와 벌",
+      "description": "",
+      "price": 6000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 322,
+      "boothId": 135,
+      "name": "🍗파블로프의 너겟",
+      "description": "",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 323,
+      "boothId": 135,
+      "name": "🍋 레몬주의 혁명",
+      "description": "",
+      "price": 7000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 324,
+      "boothId": 135,
+      "name": "🍷 붉은 광장",
+      "description": "",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 325,
+      "boothId": 135,
+      "name": "🍸 차르의 매실",
+      "description": "",
+      "price": 7000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 326,
+      "boothId": 135,
+      "name": "🧊 시베리아의 바람",
+      "description": "",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 11
+    }
+  ],
+  "error": null
+}

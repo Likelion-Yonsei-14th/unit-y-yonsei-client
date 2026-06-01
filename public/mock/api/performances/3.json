@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 3,
+    "performanceName": "드래곤포니",
+    "performanceDescription": null,
+    "performanceDate": 3,
+    "startTime": null,
+    "endTime": null,
+    "performanceCategory": "ARTIST",
+    "lineupName": "Dragon Pony",
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "SCHEDULED",
+    "locationId": 2,
+    "locationName": "노천극장"
+  },
+  "error": null
+}

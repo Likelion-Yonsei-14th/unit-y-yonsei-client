@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 129,
+    "adminId": 233,
+    "name": "야(구)장",
+    "organization": "야(구)장",
+    "description": "백양로 48번 부스입니다",
+    "date": 3,
+    "openTime": null,
+    "closeTime": null,
+    "sector": "백양로",
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 112,
+      "locationName": "야(구)장",
+      "sector": "백양로",
+      "mapX": 41.9902,
+      "mapY": 53.5334,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T07:25:12.955906",
+      "updatedAt": "2026-05-28T07:25:18.758808"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

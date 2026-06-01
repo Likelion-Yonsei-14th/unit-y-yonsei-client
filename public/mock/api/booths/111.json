@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 111,
+    "adminId": 210,
+    "name": "해피임팩트",
+    "organization": "해피임팩트",
+    "description": "백양로 10번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 11,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 91,
+      "locationName": "해피임팩트",
+      "sector": "백양로",
+      "mapX": 36.4851,
+      "mapY": 13.3249,
+      "width": 4.663,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:28:45.384984",
+      "updatedAt": "2026-05-28T06:51:50.67785"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

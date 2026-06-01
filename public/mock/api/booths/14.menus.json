@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 62,
+      "boothId": 14,
+      "name": "닭강정 (홀)",
+      "description": "1가지 9.0 / 2가지 16.0",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/ac2e06c3-242a-474c-a7c2-fb2e566c6cb3.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 63,
+      "boothId": 14,
+      "name": "닭강정 (테이크아웃)",
+      "description": "",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/1f6e9c2a-c4df-4c59-8bb1-4b5810c9917b.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 64,
+      "boothId": 14,
+      "name": "불계치 (홀)",
+      "description": "",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/579bd879-2108-493a-aba7-839ff9b13580.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 65,
+      "boothId": 14,
+      "name": "불게치 (테이크아웃)",
+      "description": "",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/fa35a6fd-d563-4191-95f8-e72e45483153.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 66,
+      "boothId": 14,
+      "name": "두부김치 (홀)",
+      "description": "",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/1ec735f9-7861-4e9c-afac-b11059f98082.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 67,
+      "boothId": 14,
+      "name": "황도+망고 (홀)",
+      "description": "",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/4e1a9cb0-d75a-4b56-a55d-29e57c3de359.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 68,
+      "boothId": 14,
+      "name": "나쵸",
+      "description": "",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/2c061565-2a54-4c1a-878b-b9a9244301f1.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    }
+  ],
+  "error": null
+}

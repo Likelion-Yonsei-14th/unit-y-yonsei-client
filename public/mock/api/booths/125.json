@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 125,
+    "adminId": 229,
+    "name": "Bar Libre",
+    "organization": "Bar Libre",
+    "description": "백양로 40번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 40,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 105,
+      "locationName": "Bar Libre",
+      "sector": "백양로",
+      "mapX": 36.6822,
+      "mapY": 39.3463,
+      "width": 5.097,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:32:00.670588",
+      "updatedAt": "2026-05-28T07:23:17.687626"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

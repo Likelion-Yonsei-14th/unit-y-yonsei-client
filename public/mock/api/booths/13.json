@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 13,
+    "adminId": 31,
+    "name": "환연네 미니홈피 주점",
+    "organization": "첨컴 B반",
+    "description": "📢💿 《환연네 미니홈피 주점 OPEN》 💿📢\n“오늘도 파도타기 하다 들렀다가… 술까지 마시게 된 거야…”\n\n2000년대 싸이월드 감성 그대로,\n추억의 미니홈피가 대동제에 돌아왔습니다 🌊\n도토리 대신 술잔 들고 입장해주세요🍺\n\n🩵 메뉴 미리보기\n🍜 (마라) 우삼겹 숙주볶음.exe\n🍳 밀레니엄 짜계치\n🧀 치즈나초 v2.0\n🍓 과일얼먹 부팅중...\n🥖 GBBNG_2026\n\n💌 쪽지팅 이벤트 진행중!\n“혹시 저 기억하시나요…?”\n\n🎵 BGM 들으면서\n🎶 일촌 맺고\n🎶 파도타기 하고\n🎶 술도 타버리는 밤…\n\n📍 장소 : [자유관A 앞 18번 부스]\n📅 일시 : [5/27 17:00~]\n\n“오늘 ㄴr己б ㅎŁ잔 할㉣łı..?“\n\n환연님의 미니홈피에 놀러오세요 💙",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 18,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYqfchxAY7E/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "소개팅",
+      "매칭",
+      "뽑기이벤트"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/92e35dac-7d19-47cc-b74c-2ab0f1256a0e.webp",
+    "mapLocation": {
+      "id": 5,
+      "locationName": "환연네 미니홈피 주점",
+      "sector": "송도",
+      "mapX": 33.127,
+      "mapY": 50.6598,
+      "width": 2.632,
+      "height": 2.287,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:25:46.346647",
+      "updatedAt": "2026-05-27T08:23:28.87372"
+    },
+    "isFoodTruck": false,
+    "notice": "💌 쪽지팅 이벤트 진행중!"
+  },
+  "error": null
+}

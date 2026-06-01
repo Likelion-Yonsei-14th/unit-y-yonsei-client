@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 2,
+    "adminId": 5,
+    "name": "도스토옙스키의 딜레마",
+    "organization": "노어노문학과",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

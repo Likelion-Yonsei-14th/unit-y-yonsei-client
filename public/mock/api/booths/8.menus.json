@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 27,
+      "boothId": 8,
+      "name": "모든 메뉴 테이크아웃 가능",
+      "description": "2000원 할인 받고 Take-Out 가능!",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 26,
+      "boothId": 8,
+      "name": "바삭 치킨 너겟",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/b6e552f8-06a8-442a-b862-cd126684faf8.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 28,
+      "boothId": 8,
+      "name": "콰작나초",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/af166ece-d398-47e4-99d7-0a696fbad0b0.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 29,
+      "boothId": 8,
+      "name": "노릇 김치볶음밥",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/f376390e-94f9-443c-98e0-0ff56b5b8c0c.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 30,
+      "boothId": 8,
+      "name": "불닭볶음면",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/551ed5eb-575f-4ca0-b718-df5fa27b68bb.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 31,
+      "boothId": 8,
+      "name": "계란후라이 & 소세지",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/76933306-c770-4133-ae8e-5d3a1c270a98.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 32,
+      "boothId": 8,
+      "name": "탄산음료",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/af65655a-d6e4-4ad2-a157-7696d5222fe7.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    }
+  ],
+  "error": null
+}

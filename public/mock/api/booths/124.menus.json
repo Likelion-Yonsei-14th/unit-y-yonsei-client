@@ -1,0 +1,106 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 306,
+      "boothId": 124,
+      "name": "🥞엘리자베스의 손맛이 들어간 아이리시 포테이토 팬케이크",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/85406262-50e0-43e7-82e4-076b5c98b7f3.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 307,
+      "boothId": 124,
+      "name": "🌭 루스벨트가 사랑한 핫도그",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/84601e0b-8c94-43ef-ba5d-5610e86bb743.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 308,
+      "boothId": 124,
+      "name": "🧀 링컨의 배고픔 해방 치즈 나쵸",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/8909eaca-d03f-40a8-bcac-6cd1ef83cd58.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 309,
+      "boothId": 124,
+      "name": "🥮 글레이즈드 제국 신사의 에프터눈 글레이즈드 토스트",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/01fc22a2-692a-415b-9190-26deababa15a.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 310,
+      "boothId": 124,
+      "name": "🍖 스피노사우르스가 먹었던 오.숙.볶",
+      "description": "(훈제오리 숙주 볶음)",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/971f5df5-bf75-4173-84c5-320a0c50fe04.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 311,
+      "boothId": 124,
+      "name": "🍷 블러디 메리 드링크",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/30153825-2c64-4075-9d87-372917e5cb9d.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 312,
+      "boothId": 124,
+      "name": "🥂 장영실이 유럽에서 배워온 화이트 상그리아",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/438f014c-fe66-4c1d-8d2f-757e9ffd0cf1.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 313,
+      "boothId": 124,
+      "name": "🫧 산업혁명 스팀 에이드",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/015c1aa5-41e4-439a-9372-4972c2fc5703.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 314,
+      "boothId": 124,
+      "name": "🍺 앵글로색슨족의 소울드링크 버터비어",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/08927657-c16a-475b-a8f7-f7298288ed29.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 315,
+      "boothId": 124,
+      "name": "🍹 보스턴 차 사건 아이스티",
+      "description": "",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/66a517cd-446d-44b6-94d1-a23a642a92b5.webp",
+      "isSoldOut": false,
+      "displayOrder": 10
+    }
+  ],
+  "error": null
+}

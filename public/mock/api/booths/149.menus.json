@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 366,
+      "boothId": 149,
+      "name": "떡볶이",
+      "description": "",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/f62f02f3-2eb3-4f29-bfe1-5be3406b0be9.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    }
+  ],
+  "error": null
+}

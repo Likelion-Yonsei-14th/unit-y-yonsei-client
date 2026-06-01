@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 58,
+    "adminId": 86,
+    "name": "먹고십다",
+    "organization": "상경10반",
+    "description": null,
+    "date": 4,
+    "openTime": "13:00:00",
+    "closeTime": "18:00:00",
+    "sector": "한글탑",
+    "location": 39,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": true,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 5,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 45,
+      "locationName": "먹고십다",
+      "sector": "한글탑",
+      "mapX": 43.709,
+      "mapY": 61.1232,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:22:18.251332",
+      "updatedAt": "2026-05-26T13:22:42.624595"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "id": 147,
+    "adminId": 254,
+    "name": "소고기 불초밥",
+    "organization": "소고기 불초밥",
+    "description": "소고기 불초밥입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 8,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "소고기",
+      "불초밥"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/dfce9b8b-a892-44ac-b8e4-959ac0caedb0.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "신한은행 110-499836-113 배종훈"
+  },
+  "error": null
+}

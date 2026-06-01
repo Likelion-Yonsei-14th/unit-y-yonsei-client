@@ -1,0 +1,99 @@
+{
+  "success": true,
+  "data": {
+    "noticeId": 20,
+    "title": "아티스트 일자별 라인업 공개",
+    "content": "[개교 제141주년 무악대동제 <UNIT:Y> 아티스트 일자별 라인업 공개]\n\n—\n\n연세대학교 개교 제141주년 무악대동제\n\n너와 내가 하나되는 연세의 축제,\nUNIT:Y\n\n2026. 05. 28. Thu.- 29. Fri.\n연세대학교 노천극장\n\n[DAY 1 | 28 Thu.]\nYB | YB\n실리카겔 | Silica Gel\n터치드 | TOUCHED\n윤마치 | MRCH\n드래곤포니 | Dragon Pony\n신인류 | Shin In Ryu\n\n[DAY 2 | 29 Fri.]\n넬 | NELL\n카더가든 | Car, the garden\n데이먼스이어 | DAMONS YEAR\n리도어 | Redoor\n오존 | O3ohn\n민수 | Minsu\n\n—\n\n개교 제141주년 무악대동제 <UNIT:Y> 기획단",
+    "instagramUrl": null,
+    "hasImage": true,
+    "imageUrl": "/mock/images/notice/8d8b6334-c1bb-420a-8275-0c8f494234dc.webp",
+    "isPinned": true,
+    "category": "PERFORMANCE",
+    "viewCount": 0,
+    "performanceId": null,
+    "boothId": null,
+    "createdAt": "2026-05-25T15:26:56.644548",
+    "updatedAt": "2026-05-25T15:26:56.644548",
+    "images": [
+      {
+        "id": 61,
+        "imageUrl": "/mock/images/notice/8d8b6334-c1bb-420a-8275-0c8f494234dc.webp",
+        "displayOrder": 1,
+        "createdAt": "2026-05-25T15:26:56.646393"
+      },
+      {
+        "id": 62,
+        "imageUrl": "/mock/images/notice/7367fb7b-0888-4845-bfb3-cff3029a5f2c.webp",
+        "displayOrder": 2,
+        "createdAt": "2026-05-25T15:26:56.648102"
+      },
+      {
+        "id": 63,
+        "imageUrl": "/mock/images/notice/9e2a8981-068c-4194-b453-c8c2acb21807.webp",
+        "displayOrder": 3,
+        "createdAt": "2026-05-25T15:26:56.649656"
+      },
+      {
+        "id": 64,
+        "imageUrl": "/mock/images/notice/8fd6c2a5-bea1-4636-b46a-73f9fe726778.webp",
+        "displayOrder": 4,
+        "createdAt": "2026-05-25T15:26:56.650690"
+      },
+      {
+        "id": 65,
+        "imageUrl": "/mock/images/notice/8fbb396d-95af-42f1-baa6-f8676d06b60c.webp",
+        "displayOrder": 5,
+        "createdAt": "2026-05-25T15:26:56.651628"
+      },
+      {
+        "id": 66,
+        "imageUrl": "/mock/images/notice/b95c48ef-0936-49f2-8244-7be298ceb287.webp",
+        "displayOrder": 6,
+        "createdAt": "2026-05-25T15:26:56.652602"
+      },
+      {
+        "id": 67,
+        "imageUrl": "/mock/images/notice/ea5201c6-95a7-4bfe-b974-d7dfbb750e47.webp",
+        "displayOrder": 7,
+        "createdAt": "2026-05-25T15:26:56.653860"
+      },
+      {
+        "id": 68,
+        "imageUrl": "/mock/images/notice/83b600db-c316-46dd-803a-7cb2fcd1d760.webp",
+        "displayOrder": 8,
+        "createdAt": "2026-05-25T15:26:56.654927"
+      },
+      {
+        "id": 69,
+        "imageUrl": "/mock/images/notice/e9b6bced-27db-452c-ac55-deff7f8a16a5.webp",
+        "displayOrder": 9,
+        "createdAt": "2026-05-25T15:26:56.655887"
+      },
+      {
+        "id": 70,
+        "imageUrl": "/mock/images/notice/4e7eb9ea-f23c-4bbd-b402-3814c82da495.webp",
+        "displayOrder": 10,
+        "createdAt": "2026-05-25T15:26:56.656820"
+      },
+      {
+        "id": 71,
+        "imageUrl": "/mock/images/notice/29c175c2-bdd2-42fa-83e0-25ebdf50b8d9.webp",
+        "displayOrder": 11,
+        "createdAt": "2026-05-25T15:26:56.659427"
+      },
+      {
+        "id": 72,
+        "imageUrl": "/mock/images/notice/fec42378-5ca3-4ff1-ae0c-c43d7956c4fc.webp",
+        "displayOrder": 12,
+        "createdAt": "2026-05-25T15:26:56.662165"
+      },
+      {
+        "id": 73,
+        "imageUrl": "/mock/images/notice/7a7652db-a16c-4d6f-9b3b-4711b4824957.webp",
+        "displayOrder": 13,
+        "createdAt": "2026-05-25T15:26:56.663464"
+      }
+    ]
+  },
+  "error": null
+}

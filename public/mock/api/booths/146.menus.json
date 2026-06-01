@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 359,
+      "boothId": 146,
+      "name": "야채곱창순대볶음",
+      "description": "",
+      "price": 15000,
+      "imageUrl": "/mock/images/menu/d0e61ffb-13e8-4f6c-b326-b6dcc7bdc9c6.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 360,
+      "boothId": 146,
+      "name": "야채막창곱창순대볶음",
+      "description": "",
+      "price": 20000,
+      "imageUrl": "/mock/images/menu/3c5fe67f-7518-447f-ae7e-9866e7e36ba9.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 361,
+      "boothId": 146,
+      "name": "곱창덮밥",
+      "description": "",
+      "price": 13000,
+      "imageUrl": "/mock/images/menu/c0f684f8-7cb6-4cf5-80f0-368338f4ed23.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    }
+  ],
+  "error": null
+}

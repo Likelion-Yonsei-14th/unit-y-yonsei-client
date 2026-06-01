@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 10,
+    "performanceName": "리도어",
+    "performanceDescription": null,
+    "performanceDate": 4,
+    "startTime": null,
+    "endTime": null,
+    "performanceCategory": "ARTIST",
+    "lineupName": "Redoor",
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "SCHEDULED",
+    "locationId": 2,
+    "locationName": "노천극장"
+  },
+  "error": null
+}

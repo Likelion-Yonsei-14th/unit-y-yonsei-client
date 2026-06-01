@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 48,
+    "adminId": 76,
+    "name": "울라울라 칵테일바: Team 울림터 (신촌)",
+    "organization": "울림터",
+    "description": null,
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 13,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 43,
+      "locationName": "울라울라 칵테일바: Team 울림터 (신촌)",
+      "sector": "한글탑",
+      "mapX": 63.6186,
+      "mapY": 34.2463,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:21:15.705062",
+      "updatedAt": "2026-05-26T13:21:21.19345"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

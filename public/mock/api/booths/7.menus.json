@@ -1,0 +1,116 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 18,
+      "boothId": 7,
+      "name": "칵테일 한 잔 당",
+      "description": "연애 성향 태스트 및 매칭 기회 1회 제공 💓",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 14,
+      "boothId": 7,
+      "name": "Dopalin 칵테일",
+      "description": "금사빠 / 도파민 중독 / 설렘 과다 치료제\n자몽에이드와 이온음료 기반 노을칵테",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/a5422210-c068-4005-b3ad-5f168ae43a44.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 15,
+      "boothId": 7,
+      "name": "Signalex 칵테일",
+      "description": "플러팅 과다 / 여지 주기 증상 치료제\n파인애플과 망고 기반의 상큼한 칵테일",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/af132536-b5ce-437f-baa8-ad0243227edc.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 16,
+      "boothId": 7,
+      "name": "Reactin 칵테일",
+      "description": "연애에 서투른 회피형 증상 치료제\n밀키스와 블루레모네이드 기반의 달달한 칵테일",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/406f4c19-3d12-4591-b8e3-bb11a81b9752.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 17,
+      "boothId": 7,
+      "name": "Kahlúa Milk 칵테일",
+      "description": "새벽에 감수성이 풍부해지는 미련 과다 증상 치료제\n부드러운 커피향이 진한 깔루아",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/30c98bb7-f567-4250-996a-a152cbfc1567.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 19,
+      "boothId": 7,
+      "name": "두부 김치",
+      "description": "",
+      "price": 17000,
+      "imageUrl": "/mock/images/menu/08d9c178-58ec-42cf-b038-fc70b4c100a7.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 20,
+      "boothId": 7,
+      "name": "군만두",
+      "description": "",
+      "price": 13000,
+      "imageUrl": "/mock/images/menu/d53e68f5-3c15-490a-b136-7b75c56dccd9.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 21,
+      "boothId": 7,
+      "name": "콘치즈",
+      "description": "",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/859fb325-4478-445d-b9dc-db2978690183.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 22,
+      "boothId": 7,
+      "name": "나쵸치즈 플래터",
+      "description": "",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/ef751094-ee03-4b4d-99da-33a864c57954.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 23,
+      "boothId": 7,
+      "name": "(세트1) 두부김치 + 칵테일 2잔",
+      "description": "",
+      "price": 31000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 24,
+      "boothId": 7,
+      "name": "(세트2) 군만두 + 칵테일 2잔",
+      "description": "",
+      "price": 27000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 11
+    }
+  ],
+  "error": null
+}

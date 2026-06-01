@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 5,
+    "adminId": 8,
+    "name": "재료연구 Z동 : 감염구역",
+    "organization": "신소재공학과",
+    "description": "안녕하세요, 신소재공학과 18대 학생회 CORE입니다.\n대동제 당일 신소재공학과 부스를 함께 운영하실 스태프 분들을 모집합니다!\n\n💙대동제에서 누구보다 특별한 추억을 만들고 싶다면?\n💙 직접 부스를 운영하며 새로운 경험에 도전하고 싶다면?\n💙 숨겨왔던 끼와 능력을 마음껏 펼치고 싶다면?\n\n❗부스명 : 재료연구 Z동: 감염구역\n\n❗부스 소개 : \n[Web발신] 실험체 통제 실패. \n   현재 감염 확산이 진행 중입니다.\n[Web발신] 감염 경보 발령.\n   당신도 이미 노출되었을 수 이ㅆ,ㅅㅡㅂㄴlㄷ ㅏ.\n         \n❗일시 : 5/28 (목)\n\n❗장소 : 신촌캠퍼스 한글탑 23\n\n❗메뉴 :\n",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "22:30:00",
+    "sector": "한글탑",
+    "location": 23,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": true,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 4,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 22,
+      "locationName": "재료연구 Z동 : 감염구역",
+      "sector": "한글탑",
+      "mapX": 63.6209,
+      "mapY": 52.3977,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T06:15:33.744998",
+      "updatedAt": "2026-05-26T06:15:41.08987"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

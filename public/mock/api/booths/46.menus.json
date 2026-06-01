@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 221,
+      "boothId": 46,
+      "name": "치즈 이불 떡볶이",
+      "description": "매콤한 떡볶이 위에 치즈를 듬뿍 덮은 중독성 강한 시그니처 메뉴",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/688c1e1c-7877-46f1-ad4b-dd40aa52ddde.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 222,
+      "boothId": 46,
+      "name": "랄볶이",
+      "description": "쫄깃한 떡과 라면사리의 조합, 누구나 좋아하는 분식의 정석",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/b822b40a-8482-421f-be71-1fd596860390.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 223,
+      "boothId": 46,
+      "name": "육회알칼면",
+      "description": "매콤한 칼빔면과 고소한 육회의 조합이 매력적인 빌미 메뉴",
+      "price": 13000,
+      "imageUrl": "/mock/images/menu/8fdf046d-813d-437e-a931-0f18ccc76bfa.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 224,
+      "boothId": 46,
+      "name": "알면땅",
+      "description": "바삭하게 구운 라면에 마요소스와 직화 불향을 더한 메뉴",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/6c6bdc05-f7c1-46f7-924a-c6b242ea8731.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 225,
+      "boothId": 46,
+      "name": "주먹밥",
+      "description": "참기름 향 가득한 재료들을 꾹꾹 뭉친 주먹밥 2알",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/1c1f64a0-39e4-4c03-a2b1-3c0512ba4d85.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 226,
+      "boothId": 46,
+      "name": "음료",
+      "description": "달콤하고 시원한 에이드 & 추억의 음료 4종",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/6d2d1a7c-eba8-4c19-aaa0-5a518952308b.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 227,
+      "boothId": 46,
+      "name": "모듬 튀김",
+      "description": "추억의 피카츄와 바삭한 용가리 너겟을 한 번에 즐기는 모둠튀김",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/2160809d-96fe-424d-b816-6d50646e17ca.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    }
+  ],
+  "error": null
+}

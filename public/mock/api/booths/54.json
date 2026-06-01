@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "data": {
+    "id": 54,
+    "adminId": 82,
+    "name": "대학원 총학생회",
+    "organization": "대학원 학생회",
+    "description": "안녕하세요 원우 여러분\n일반대학원 총학생회입니다.\n\n저희 일반대학원 총학생회에서는 연구와 학업에 지친 일상 속, 원우 여러분께 즐거운 시간을 선물하고자 무악대동제 부스를 운영합니다.\n\n스트레스는 해소하고, 즐거움을 채우는 시간! 참여만 해도 푸짐한 선물이 팡팡!🎊🎉🍾\n\n부스에서 원우 여러분들을 기다리고 있겠습니다.\n많은 관심과 참여 바랍니다.\n\n✔️더 자세한 내용은 아래 홈페이지를 참고하시기 바랍니다.\nhttps://ysgsa.yonsei.ac.kr/notice1/?idx=171421214&bmode=view",
+    "date": 3,
+    "openTime": "13:00:00",
+    "closeTime": "17:00:00",
+    "sector": "백양로",
+    "location": 68,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "https://www.instagram.com/p/DYyG4ytEcnC/?img_index=1",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "이벤트",
+      "대학원"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/97ff5b39-8ed5-4e78-a051-9a044ebf2862.webp",
+    "mapLocation": {
+      "id": 35,
+      "locationName": "대학원 총학생회",
+      "sector": "백양로",
+      "mapX": 41.8564,
+      "mapY": 70.9519,
+      "width": 5.375,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:12:35.195355",
+      "updatedAt": "2026-05-26T13:12:46.976372"
+    },
+    "isFoodTruck": false,
+    "notice": "Event 1. 대학원생 핑거펀치 챌린지\n대학원 연구 스트레스, 한 방에 날려보세요! 대학원생 핑거펀치 챌린지에 원우분들을 초대합니다.\n\nEvent 2. 26-1학기 총학생회 사업 만족도 조사\n🎁 꽝 없는 뽑기 이벤트 🎁\n\nEvent 3. 여름맞이 물품 지원 사업\n2026-1학기 학생회비를 납부해주신 원우님들을 대상으로 총학생회가 여름을 맞이하여 물품 지원 사업을 진행합니다!"
+  },
+  "error": null
+}

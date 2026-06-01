@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 356,
+      "boothId": 144,
+      "name": "삼겹살 한판",
+      "description": "",
+      "price": 12000,
+      "imageUrl": "/mock/images/menu/475bce9a-5c99-4c93-8295-45f354ee326e.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 244,
+      "boothId": 82,
+      "name": "블루 레몬에이드",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/16c2ab40-3551-4c6b-b848-d7638db6a306.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 245,
+      "boothId": 82,
+      "name": "청포도 모히토",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/b5d179c3-4070-4e1f-bc7c-85bc3ef976c9.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 246,
+      "boothId": 82,
+      "name": "버진 선라이즈",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/c29ad5b1-6044-42cb-8559-e55393ca7447.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 247,
+      "boothId": 82,
+      "name": "피치 크러쉬",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/aad14e1f-0f14-4656-ab22-df99c23534b6.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 248,
+      "boothId": 82,
+      "name": "신데렐라",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/fdd15095-2287-414f-b205-1ff21ec915f5.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 249,
+      "boothId": 82,
+      "name": "미도리 샤워",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/774f551a-c5b6-466a-972a-fb2b81652265.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    }
+  ],
+  "error": null
+}

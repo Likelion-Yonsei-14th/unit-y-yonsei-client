@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 94,
+    "adminId": 185,
+    "name": "중앙마술동아리 NTIZ",
+    "organization": "중앙마술동아리 NTIZ",
+    "description": "한글탑 31번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 31,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 75,
+      "locationName": "중앙마술동아리 NTIZ",
+      "sector": "한글탑",
+      "mapX": 23.6708,
+      "mapY": 52.3866,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:21:23.952749",
+      "updatedAt": "2026-05-28T06:21:28.238184"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

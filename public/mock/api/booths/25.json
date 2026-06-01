@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 25,
+    "adminId": 47,
+    "name": "응통의 낙원",
+    "organization": "응용통계학과",
+    "description": "[🎡 2026 연세대학교 무악대동제 응용통계학과 주점 <응통의 낙원> 🎡]\n\n잠시 내려놓고 쉬어갈 곳을 찾고 있다면 대동제의 목적지는 바로 여기, 응용통계학과가 준비한 낙원입니다. 🪽\n\n따뜻한 안주와 시원한 주류,\n그리고 웃음이 많아지는 밤.\n응통의 낙원에서 여러분을 기다립니다.\n\n<< 🍽 MENU >>\n🥢대패삼겹 김치볶음\n🔥 육회 불닭볶음면\n🧀 치즈폭포 닭갈비\n🍙 날치알 주먹밥\n🧀 낙원나쵸\n🍊 아이스 홍시\n\n그리고 빠질 수 없는\n🍻 주류 무한제공 🍾\n🎲 다양한 게임과 이벤트까지 준비 완료!\n\n📍 장소\n연세대학교 신촌캠퍼스\n한글탑 3–4번 부스\n\n🕰 운영 시간\n5/29 금요일 17:30 – 23:00\n\n⚠️ 사전예약 시 빠른 입장 가능 ⚠️\n🔗 bit.ly/응통의낙원 <- 클릭!\n\n올해 대동제, 우리가 찾던 낙원은 생각보다 가까이에 있습니다.\n5월 29일, 한글탑 3–4번 부스에서 만나요 🤍\n\n여기는 응통의 낙원입니다 🪽",
+    "date": 4,
+    "openTime": "17:30:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 3,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYwLKujEtmn/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "주류무한",
+      "이벤트",
+      "사전예약"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/8cdd4745-fe4b-4fbb-9c09-e5cb5081e710.webp",
+    "mapLocation": {
+      "id": 17,
+      "locationName": "응통의 낙원",
+      "sector": "한글탑",
+      "mapX": 61.0419,
+      "mapY": 23.2749,
+      "width": 9.817,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T18:10:23.8155",
+      "updatedAt": "2026-05-25T18:10:37.784745"
+    },
+    "isFoodTruck": false,
+    "notice": "따뜻한 안주와 시원한 주류,\n그리고 웃음이 많아지는 밤.\n응통의 낙원에서 여러분을 기다립니다."
+  },
+  "error": null
+}

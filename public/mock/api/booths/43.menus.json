@@ -1,0 +1,86 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 141,
+      "boothId": 43,
+      "name": "김병장의 황금 불닭",
+      "description": "불향 가득 볶음면과 카레볶음밥의 황금 조합",
+      "price": 14000,
+      "imageUrl": "/mock/images/menu/d9a9a281-f259-4844-bf87-2dfdf4432031.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 142,
+      "boothId": 43,
+      "name": "윤상병의 간파게티",
+      "description": "불향 입힌 면발에 해물 토핑을 더한 간파게티",
+      "price": 12000,
+      "imageUrl": "/mock/images/menu/27897287-b84a-43fc-a2ac-4c27e0b0ce33.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 143,
+      "boothId": 43,
+      "name": "권일병의 군만두",
+      "description": "노릇하게 구워낸 바삭한 군만두",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/64f43a6e-84ff-419d-9354-d43992cf8c6d.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 144,
+      "boothId": 43,
+      "name": "이등병의 스팸",
+      "description": "겉은 바삭하고 속은 촉촉한 두툼한 스팸구이",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/6485dcb3-cb81-4a8b-8b10-91c7db543f76.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 145,
+      "boothId": 43,
+      "name": "훈련병의 튀김 건빵",
+      "description": "달콤짭짤하게 튀겨낸 중독성 강한 건빵 간식",
+      "price": 2000,
+      "imageUrl": "/mock/images/menu/4bfafd1c-fe3b-443d-9d33-14ad0405ec37.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 146,
+      "boothId": 43,
+      "name": "태극주",
+      "description": "애국심과 숙취 동시 충전.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/574675bd-7cbb-4024-b4ec-f9780ba5ebda.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 147,
+      "boothId": 43,
+      "name": "복소사",
+      "description": "기억 삭제용 화생방 음료.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/21d3c336-22d3-4cd9-89fc-ed06e9288c2c.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 148,
+      "boothId": 43,
+      "name": "보라돌격",
+      "description": "마시는 순간 텐션 특공대 입대.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/42541337-0995-4b4b-ba96-49e7c563ff5b.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    }
+  ],
+  "error": null
+}

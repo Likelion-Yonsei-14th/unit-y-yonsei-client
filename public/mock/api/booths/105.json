@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 105,
+    "adminId": 204,
+    "name": "타로 학과",
+    "organization": "타로 학과",
+    "description": "한글탑 35번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 35,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 84,
+      "locationName": "타로 학과",
+      "sector": "한글탑",
+      "mapX": 63.5754,
+      "mapY": 61.128,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:24:31.967326",
+      "updatedAt": "2026-05-28T06:24:34.468401"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

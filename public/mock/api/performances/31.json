@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 31,
+    "performanceName": "안어울리지만 어울림",
+    "performanceDescription": null,
+    "performanceDate": 2,
+    "startTime": "21:20:00",
+    "endTime": "21:40:00",
+    "performanceCategory": "CLUB",
+    "lineupName": null,
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "SCHEDULED",
+    "locationId": 1,
+    "locationName": "언기도 앞"
+  },
+  "error": null
+}

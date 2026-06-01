@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 191,
+      "boothId": 57,
+      "name": "파이리의 불꽃세례 딸기에이드",
+      "description": "파이리의 꼬리 불꽃처럼 강렬하고 상큼한 빨강",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/8ed1c97a-e17e-456d-887a-432cb6daa93c.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 192,
+      "boothId": 57,
+      "name": "피카츄의 피카피카 망고 에이드",
+      "description": "피카피카 찌릿찌릿 달콤한 노란 맛",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/44ab4151-0c34-4544-92ac-d839a3bcbbd2.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 193,
+      "boothId": 57,
+      "name": "이상해씨의 덩굴채찍 모히또",
+      "description": "싱그럽고 상쾌한 맛 무알콜 모히또",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/fc8caff4-8703-4371-ad2f-e70b1b0bed93.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 194,
+      "boothId": 57,
+      "name": "꼬부기의 물대포 블루 레몬 에이드",
+      "description": "무더위와 갈증을 한 번에 날려버릴 새콤달콤한 파도",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/b66d8e93-a0aa-42f0-b366-edb75790d491.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 195,
+      "boothId": 57,
+      "name": "몬스터와뿌볼",
+      "description": "넌 내 거야! 트레이너의 필수품 몬스터와뿌볼",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/0ae1f0d7-3182-4db1-8cec-f8bb0e9e6179.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    }
+  ],
+  "error": null
+}

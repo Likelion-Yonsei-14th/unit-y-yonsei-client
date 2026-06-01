@@ -1,0 +1,86 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 327,
+      "boothId": 75,
+      "name": "중식미녀의 새우계란볶음밥",
+      "description": "",
+      "price": 18000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 328,
+      "boothId": 75,
+      "name": "잘 구운 고기 한 점&비빔대왕의 비빔국수",
+      "description": "",
+      "price": 20000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 329,
+      "boothId": 75,
+      "name": "백요리사가 된 나폴리 맛피자",
+      "description": "",
+      "price": 23000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 330,
+      "boothId": 75,
+      "name": "최현석의 마늘빠진 알리오올리오",
+      "description": "",
+      "price": 15000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 331,
+      "boothId": 75,
+      "name": "참치카나페",
+      "description": "",
+      "price": 6000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 332,
+      "boothId": 75,
+      "name": "“밤티”라미수",
+      "description": "",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 333,
+      "boothId": 75,
+      "name": "화이트 or 레드 와인페어링",
+      "description": "",
+      "price": 5000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 334,
+      "boothId": 75,
+      "name": "윤주모의 미숫가루",
+      "description": "",
+      "price": 4000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 8
+    }
+  ],
+  "error": null
+}

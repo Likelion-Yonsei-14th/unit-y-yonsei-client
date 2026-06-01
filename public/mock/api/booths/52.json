@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 52,
+    "adminId": 80,
+    "name": "환연 X 불패 (신촌)",
+    "organization": "환연 X 불패",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

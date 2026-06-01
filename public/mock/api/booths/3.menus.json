@@ -1,0 +1,136 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "boothId": 3,
+      "name": "야르렁한🐯 치즈닭발🌶️",
+      "description": "",
+      "price": 19000,
+      "imageUrl": "/mock/images/menu/674286bf-812a-4dac-a9a9-a9ee9e9500c3.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 2,
+      "boothId": 3,
+      "name": "공룡이 먹다죽은🦖운석이라구☄️",
+      "description": "",
+      "price": 17000,
+      "imageUrl": "/mock/images/menu/eb248674-c432-48ca-a867-03f769a73bdb.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 3,
+      "boothId": 3,
+      "name": "테토 캥거루의🦘눈꽃치즈 김치볶음밥🔥",
+      "description": "",
+      "price": 15000,
+      "imageUrl": "/mock/images/menu/85013cdd-00d4-44cc-86f0-f33fd31b894b.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 4,
+      "boothId": 3,
+      "name": "무엇이든그려드리ZOO🐥 치즈감자전🧀",
+      "description": "주문하시면 서버가 원하는 동물을 케찹으로 그려드립니다 😼",
+      "price": 15000,
+      "imageUrl": "/mock/images/menu/bf12350b-432f-4262-8413-cae825b6c7c5.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 5,
+      "boothId": 3,
+      "name": "늑구같은 매력의🐺전남친 카나페🫐",
+      "description": "블루베리와 크림치즈가 토핑된 칵테일에 걸맞는 메뉴 🍸",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/ddcbf63b-49d4-4a75-98ea-b18ed81a67b8.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 6,
+      "boothId": 3,
+      "name": "하양양은 딸기를 좋아해🍓이튼메스🐑",
+      "description": "‼️한정판매‼️ SNS에서 핫한 그 메뉴! 생크림에 딸기와 머랭이 섞여있어요",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/2a45a1f7-7dd9-4896-bbfd-28238155790b.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 7,
+      "boothId": 3,
+      "name": "카피바라가 사랑에 빠진 날 석양 아래 마신🌅 썸라이즈 칵테일🍹",
+      "description": "💞주문하면 애인ZOO선 무료💞 칵테일도 마시고, 애인도 만들어보자!",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/e3fe90c7-5a4e-4816-b661-b34f9790905b.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 8,
+      "boothId": 3,
+      "name": "비버가 밤새 만든🦫 얼그레이 칵테일🥃",
+      "description": "",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/79c1840d-324e-4cd2-b2b8-fb6135d4f705.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 9,
+      "boothId": 3,
+      "name": "플라밍고가 몰래 마시는🦩 오로라자몽 칵테일🍷",
+      "description": "",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/521f4a99-f2f7-4c22-84ea-5d3819460b83.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 10,
+      "boothId": 3,
+      "name": "SIT팔 주문해 SET",
+      "description": "닭발 / 라구 택 1\n눈꽃치즈김치볶음밥 / 감자전 택 1\n카나페, 칵테일 2잔",
+      "price": 51000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 11,
+      "boothId": 3,
+      "name": "세트1",
+      "description": "닭발, 감자전 SET",
+      "price": 32000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 11
+    },
+    {
+      "id": 12,
+      "boothId": 3,
+      "name": "세트2",
+      "description": "라구, 눈꽃치즈김치볶음밥 SET",
+      "price": 30000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 12
+    },
+    {
+      "id": 13,
+      "boothId": 3,
+      "name": "세트3 (테이크아웃 ONLY)",
+      "description": "썸라이즈 칵테일, 미니 카나페 (3pcs), 애인ZOO선 SET",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 13
+    }
+  ],
+  "error": null
+}

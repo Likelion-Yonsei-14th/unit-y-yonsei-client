@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 26,
+    "adminId": 49,
+    "name": "쿠크다스 주점.",
+    "organization": "쿠크다스",
+    "description": "🎾상경•경영대 테니스 동아리 쿠크다스 대동제 주점 부스🎾\n\n드디어 돌아온 대동제🎉\n술, 안주, 친구, 분위기!\n이 모든 걸 제대로 즐기고 싶다면?\n쿠크다스 주점으로 오세요!\n\n📍운영 일시 및 위치\n🗓 5월 28일 (목) | 15:00 – 23:00 | 백양로 65번 부스\n🗓 5월 29일 (금) | 13:00 – 23:00 | 백양로 52번 부스\n\n📣MENU 안내📣\n🍗 치킨너겟\n🔥 불닭볶음면\n🌮 나초\n🍳 비엔나소세지 + 계란후라이\n🍛 김치볶음밥\n\n🌟Take-Out🌟\n모든 메뉴 2000원 할인 받고 Take-Out 가능!\n친구와 백양누리에서, 대동제 공연에서 즐겨요✌🏻\n\n🌟이용시간 및 사전예약🌟\n한 테이블 당 최대 이용 시간은 1시간입니다.\n사전예약은 아래 부회장 허재민 연락처로 연락해 주세요.\n예약하신 시간대만 부스 이용이 가능하고, 늦게 오셔도 끝나는 시간은 동일한 점 참고 부탁드립니다.\n\n🔥 올해 대동제는 재미 가득한 쿠크다스주점에서!\n먹고! 마시고! 테니스공으로 놀고! 웃고!\n\n📞예약 및 문의사항은 인스타DM 혹은 아래로 연락 주세요!\n010-****-****",
+    "date": 4,
+    "openTime": "13:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 52,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYuFyCGEhI3/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "테이크아웃",
+      "치킨너겟",
+      "불닭볶음면"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/58870437-15fe-4629-b3a1-d78a189e51d3.webp",
+    "mapLocation": {
+      "id": 21,
+      "locationName": "쿠크다스 주점.",
+      "sector": "백양로",
+      "mapX": 41.9896,
+      "mapY": 57.0737,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T19:32:18.643384",
+      "updatedAt": "2026-05-25T19:32:29.439706"
+    },
+    "isFoodTruck": false,
+    "notice": "🎾쿠크다스 주점예약🎾\n이름/시간/인원을 적어 010-****-****로 문자 보내주세요.\nex. 노유진 / 14:00 / 4명\n\n* 예약하신 시간대만 부스 이용이 가능하며\n늦게 오셔도 끝나는 시간은 동일한 점 참고 부탁드립니다.\n* 인원 수와 신청 현황에 따라 시간 등이 조정될 수 있습니다.\n(선착순으로 시간 우선권을 드립니다)"
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 138,
+    "adminId": 245,
+    "name": "미소를 전하는 연세 구강검진",
+    "organization": "구강검진",
+    "description": "백양로 69-74번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 69,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 118,
+      "locationName": "미소를 전하는 연세 구강검진",
+      "sector": "백양로",
+      "mapX": 41.8152,
+      "mapY": 74.2448,
+      "width": 4.376,
+      "height": 4.684,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T07:26:49.371991",
+      "updatedAt": "2026-05-28T07:27:12.282298"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

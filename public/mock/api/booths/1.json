@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "adminId": 4,
+    "name": "바플라이 생과대점",
+    "organization": "생활과학대학",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

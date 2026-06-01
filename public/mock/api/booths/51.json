@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 51,
+    "adminId": 79,
+    "name": "환연 X 불패",
+    "organization": "환연 X 불패",
+    "description": "💙🦅연세대학교 경영 4반 불패 X 첨단컴퓨팅학부 B반 환연 대동제 부스🦅💙\n\n🕵️《환불원정대 : CODE 007》🔫\n\n🕶️ 오늘 밤, 비밀요원들의 은밀한 접선이 시작됩니다.\n\n숨겨진 암호, 아슬아슬한 거리감,\n그리고 예상 못 한 짜릿한 만남까지…🍸✨\nMISSION START. 🎯\n\n⏰일시: 5/28(목) 16~23 | 5/29(금) 14~23\n📍장소: 한글탑 부스 21-22번(목) | 25-26번(금)\n\n🔥 작전 메뉴 공개\n▪ 우삼겹숙주볶음\n▪ 마라우삼겹숙주볶음\n▪ 불닭타코야끼\n▪ 뿌링카레치킨\n▪ 깐풍치킨\n▪ 치즈나쵸\n▪ 그 외에도 다양한 논알콜 칵테일까지!\n\n🚔 당일날 입장 후 음주 시 “실물 신분증”을 반드시 지참해주세요 (사진, 학생증 불가)\n🚔 08년생 이하 손님분들께는 입장은 가능하시나 주류제공이 불가능합니다!\n🚔 음식이 너무 맛있어, 요원활동 재개 불가시에도 본 매장은 책임지지 않습니다.\n\n기타 문의사항은 하기 연락처로 부탁드립니다.\n\n불패 학생회장 김미진 (010-****-****)\n환연 학생회장 조신우 (010-****-****)",
+    "date": 3,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 18,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYy8jUfCRnd/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "이벤트",
+      "소개팅",
+      "매칭"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/ce6efed6-42c2-4118-be11-9bcbb99de23e.webp",
+    "mapLocation": {
+      "id": 39,
+      "locationName": "환연 X 불패",
+      "sector": "한글탑",
+      "mapX": 68.5432,
+      "mapY": 52.2866,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:17:36.652885",
+      "updatedAt": "2026-05-28T06:23:08.562785"
+    },
+    "isFoodTruck": false,
+    "notice": "🎯 EVENT 1. 스토리 홍보 이벤트\n인스타에 환연(@yonsei_ai_official) 과 불패(@undefe4ted_yonsei) 태그 후 스토리 업로드 시\n\n🥤 음료수 or 미니 치즈나쵸 서비스!\n\n📦 포장 손님 추가 할인까지!\n(총 5,000원 할인 가능✨)\n\n🎯 EVENT 2. 요원소개팅\n입장시 이름 / 나이 / 인스타 등을 적은\n‘요원증’을 작성하면 비밀 접선 시작🕵️‍♀️💌"
+  },
+  "error": null
+}

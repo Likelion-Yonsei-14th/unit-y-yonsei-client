@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 76,
+    "adminId": 119,
+    "name": "황궁연회",
+    "organization": "중어중문학과 연중",
+    "description": "🏮✨ 황궁연회 OPEN ✨🏮\n귀한 손님들께 아뢰옵니다…\n연세대학교 중어중문학과 동아리 연중 X 중독 부스가 백양로에 찾아옵니다 🐼❤️‍🔥\n\n붉게 물든 황궁의 불빛 아래,\n맛있는 음식과 특별한 연회가 준비되어 있사옵니다 👑✨\n\n🍽️ 식사 메뉴\n🌶️ 마라샹궈\n🍤 새우계란 볶음밥\n🥟 군만두\n\n🥤 음료 메뉴\n🧋 밀크티\n🍑 빙홍차\n\n📅 일시\n5월 29일\n\n📍 장소\n백양로 59, 60번 부스\n\n📞 문의\n조윤서 010-****-****\n\n붉게 물든 자리를 따라 찾아와 주시옵소서 🏮🐉\n👑 황궁연회에서 기다리고 있겠습니다 👑\n많관부 부탁드리옵니다 🐼🍽️✨",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 59,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/yonsei_cll_magazine?igsh=dnZkM2FkYWQxZmg4&utm_source=qr",
+    "isReservable": true,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "마라샹궈",
+      "새우볶음밥",
+      "군만두"
+    ],
+    "waitingCount": 7,
+    "thumbnailUrl": "/mock/images/booth/37a22d5d-32e8-48d0-afac-f260bc873dea.webp",
+    "mapLocation": {
+      "id": 119,
+      "locationName": "황궁연회",
+      "sector": "백양로",
+      "mapX": 42.0149,
+      "mapY": 64.0197,
+      "width": 5.152,
+      "height": 1.728,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-29T04:43:32.917956",
+      "updatedAt": "2026-05-29T04:48:29.9661"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

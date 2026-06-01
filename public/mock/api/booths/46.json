@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 46,
+    "adminId": 73,
+    "name": "RRe:Cord (신촌)",
+    "organization": "RRC",
+    "description": "추억 속 학교 앞 분식집 감성에 Z세대의 취향을 한 스푼...아니 세 스푼을 담아보았습니다.\n한 입 먹으면 \"아...이 맛..(감동)\" 싶은 익숙함, 하지만 또 사진 찍고 싶을 만큼 힙한 비주얼까지!\n떡볶이, 튀김, 쿨피스 그 시절 조합을 그대로 요즘 감성으로 다시 끓였습니다.\n\n또한, 오시는 분들 모두 좋은 추억을 남기고 갈 수 있도록 카운터 옆에 \"한정판 RRC 인생네컷 포토부스\"를 거치해 둘 예정입니다. 인생네컷을 찍으면 경품 추첨까지 할 수 있다고요?!! ><\n\n추억은 그대로 느끼고, 유일무이 레크리에이션 동아리의 텐션도 느낄 수 있는 \"RRe:Cord\"로 여러분을 초대합니다!",
+    "date": 4,
+    "openTime": "14:00:00",
+    "closeTime": "23:00:00",
+    "sector": "백양로",
+    "location": 10,
+    "status": "OPEN",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": true,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "#떡볶이",
+      "#에이드",
+      "#분식집"
+    ],
+    "waitingCount": 7,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 40,
+      "locationName": "RRe:Cord (신촌)",
+      "sector": "백양로",
+      "mapX": 36.5543,
+      "mapY": 13.3772,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:18:55.972294",
+      "updatedAt": "2026-05-26T13:19:16.923462"
+    },
+    "isFoodTruck": false,
+    "notice": "부스 사전 예약 공지\n\n1. 작성 방법: 인스타그램 @yonsei._.rrc에 올라와 있는 구글 독스 작성 \n\n2. [필독] 어드민 '예약 관리'로 사전 예약할 경우, 문자로 대기 번호를 보내드립니다. 대기가 빠지고 부스에 자리가 생겨 입장이 가능할 경우,\n '10분 내 오실 경우 입장 가능합니다' 문자를 보내드리고 10분 내에 부스에 도착하시면 입장 가능합니다. \n\n3. 부스는 총 4부제로 운영합니다. \n- 1타임: 5:00~6:30\n-2타임: 6:30~8:00\n-3타임: 8:00~9:30\n-4타임: 9;30~10:00"
+  },
+  "error": null
+}

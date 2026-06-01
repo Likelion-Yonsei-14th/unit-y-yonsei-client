@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 346,
+      "boothId": 98,
+      "name": "양념순대곱창볶음",
+      "description": "대동제에도 맛있는 음식 먹고 싶지 않아?\n대동제는 즐기고 음료도 무제한으로!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/5ee7312e-1bb9-44ef-968d-4c71d15e24d1.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 347,
+      "boothId": 98,
+      "name": "마라샹궈",
+      "description": "대동제에도 맛있는 음식 먹고 싶지 않아?\n대동제는 즐기고 음료도 무제한으로!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/00b71f43-14cb-4754-8cec-1017ce3633c4.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    }
+  ],
+  "error": null
+}

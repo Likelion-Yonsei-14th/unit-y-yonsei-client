@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "id": 83,
+    "adminId": 129,
+    "name": "케밥",
+    "organization": "케밥",
+    "description": "현장에서 썬 고기로 만든 케밥과\n쫀득쫀득 터키아이스크림",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 1,
+    "status": "CLOSED",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "케밥",
+      "아이스크림"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "터키 현지의 맛!"
+  },
+  "error": null
+}

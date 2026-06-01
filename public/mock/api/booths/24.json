@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 24,
+    "adminId": 46,
+    "name": "연세대학교 학생홍보대사 인연",
+    "organization": "인연",
+    "description": "다음 정차역은, Fall I.N. 延 💙\n\n연세대학교 학생홍보대사 인연이 준비한 특별한 대동제 부스! 투어 컨셉 가득 담은 메뉴들과 함께 여러분을 기다립니다✨\n\n📍 연세대학교 신촌캠퍼스 한글탑 16번 부스\n\n📅 5/29 금요일 16:00 - 23:00",
+    "date": 4,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 16,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/reel/DYvsNlXzxuk/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 16,
+      "locationName": "연세대학교 학생홍보대사 인연",
+      "sector": "한글탑",
+      "mapX": 48.5256,
+      "mapY": 34.2004,
+      "width": 4.922,
+      "height": 6.101,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T18:10:02.404359",
+      "updatedAt": "2026-05-29T04:34:43.680875"
+    },
+    "isFoodTruck": false,
+    "notice": "투어 컨셉 가득 담은 메뉴들과 함께 여러분을 기다립니다✨"
+  },
+  "error": null
+}

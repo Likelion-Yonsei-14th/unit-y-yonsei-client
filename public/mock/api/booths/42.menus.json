@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 130,
+      "boothId": 42,
+      "name": "🥓<마라우삽겹 숙주볶음>",
+      "description": "라이스도 밥 찾게 되는 마라샹궈 : 경기 보다가 열🔥받을 때, 이열치열!💃",
+      "price": 17900,
+      "imageUrl": "/mock/images/menu/ff115714-095d-4222-a4be-ab181ab724b6.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 131,
+      "boothId": 42,
+      "name": "🍲<파김치 짜파게티>",
+      "description": "손흥민 케인보다 파김치짜파게티 : 그냥 그런 콤비들은 이제 그만🙅🏼‍♀️",
+      "price": 8900,
+      "imageUrl": "/mock/images/menu/b14e8ecf-7b46-4c76-8ef3-6aeb4f6add26.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 132,
+      "boothId": 42,
+      "name": "🍗<치킨+제로콜라> ❗️불닭마요소스 추가 1,000원❗️",
+      "description": "사카도 한입 먹으면 붐사카라카 추게 되는 치킨&제로콜라",
+      "price": 15900,
+      "imageUrl": "/mock/images/menu/354ace43-104e-4bc4-97bd-c2124efc727d.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 133,
+      "boothId": 42,
+      "name": "🦑<버터 오징어 구이>",
+      "description": "이강인 탁구채도 부러뜨리는 빠다오징어&땅콩",
+      "price": 8900,
+      "imageUrl": "/mock/images/menu/3c6c5827-613e-40c3-a289-09e05e2748cc.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 134,
+      "boothId": 42,
+      "name": "🍒<오미자> ❗️소주 추가 무료❗️",
+      "description": "베컴 감차급으로 싹~감기는 오미자",
+      "price": 7900,
+      "imageUrl": "/mock/images/menu/e8061e0e-b9f6-49dc-b2a8-405b8a079d42.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 135,
+      "boothId": 42,
+      "name": "🍷<포도주스> ❗️소주 추가 무료❗️",
+      "description": "에타를 떠들썩하게 만든 손동훈의 포도주스 : 그🧒🏻는 문제아지만 최강😎🤑",
+      "price": 7900,
+      "imageUrl": "/mock/images/menu/ff3f72a8-0107-4b1b-8d2e-7a9c1473dbc4.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    }
+  ],
+  "error": null
+}

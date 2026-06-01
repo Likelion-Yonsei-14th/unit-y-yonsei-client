@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 145,
+    "adminId": 252,
+    "name": "닭강정맛집",
+    "organization": "닭강정맛집",
+    "description": "SWEET & HOT FRIED CHICKEN",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 6,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "닭강정"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/2d36d3cd-29a0-4388-9994-7d1ffd82bfe4.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "입금계좌: 우리은행 1002 034 950788 예금주 이미정"
+  },
+  "error": null
+}

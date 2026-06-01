@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 155,
+    "adminId": 286,
+    "name": "칵테일팩토리",
+    "organization": "칵테일",
+    "description": "시원한 칵테일 마시고 가세요!",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 2,
+    "status": "OPEN",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "칵테일"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/c01afccc-7d47-44b4-96a2-737a4661e467.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "임금계좌: 카카오뱅크 3333-0124-81748\n<예금주:김0영>"
+  },
+  "error": null
+}

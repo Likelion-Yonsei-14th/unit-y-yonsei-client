@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 117,
+    "adminId": 216,
+    "name": "월간연정(恋情)",
+    "organization": "정치외교학과",
+    "description": "🌸 개교 제 141주년 무악대동제 정치외교학과 주점 월간연정 🌸\n\n안녕하세요, 연세대학교 정치외교학과입니다 🩷\n여러분들의 마음을 catch catch 할 일일남친과 일일여친들을 소개합니다!\n\n너무 외롭다고? CC를 하고 싶다고? 여친과 남친이 꼭 필요하다고?\n딱 하루만! 월간연정에 와서 💕설레는 마음💕을 느껴보세요\n\n여러분의 이상형은 누구일까요? 원하는 이상형에 맞춰 메뉴를 주문하세요!\n\n🩷 불도저 연하남 제육\n🥔 무심다정 츤데레 감자전\n🥵 유죄인간 짜파게티 + 치즈\n🍑 취한밤 그 선배 황도…\n🍮 탕탕탕! 청량남의 복숭아 하이볼\n🍇 과즙남의 상큼😉 청포도 하이볼\n\n💘 일시: 2026.05.28(목) 15:00–23:00\n💘 장소: 연세대학교 신촌캠퍼스 백양로 21, 22, 23번 부스\n\n💘 문의사항: 연정 25학번 대표 정태호 (010-****-****) / 연정 25학번 부대표 성민호 (010-****-****)",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 21,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DY1vL9zzh8W/?igsh=NzZjM2wzM3BiYzBr",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "이상형",
+      "제육",
+      "감자전"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/08a6e822-fc94-4028-b10e-8902bfa7afa8.webp",
+    "mapLocation": {
+      "id": 97,
+      "locationName": "월간연정(恋情)",
+      "sector": "백양로",
+      "mapX": 36.5567,
+      "mapY": 24.891,
+      "width": 4.071,
+      "height": 2.219,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:30:08.5397",
+      "updatedAt": "2026-05-28T06:52:49.814399"
+    },
+    "isFoodTruck": false,
+    "notice": "여러분의 이상형은 누구일까요? 원하는 이상형에 맞춰 메뉴를 주문하세요!"
+  },
+  "error": null
+}

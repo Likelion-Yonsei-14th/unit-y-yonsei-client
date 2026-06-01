@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 14,
+    "adminId": 32,
+    "name": "구강을 여는 사람들",
+    "organization": "치과대학",
+    "description": "🦷2026 연세대학교 치과대학 주점🪥\n〈구강을 여는 사람들〉\n맛있는 안주랑 시원한 술, 편하게 이야기할 자리 준비했습니다 🍻\n\n메뉴\n🍗 닭강정\n🌶🧀 불계치\n🥢 두부김치\n🍑🥭 황도망고\n🌽 나쵸\n\n가볍게 놀러 와서 맛있는 거 먹고 가세요.\n예과학생회가 직접 열심히 준비했습니다 :)",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 28,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYvtahuk8Gw/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "닭강정",
+      "불계치",
+      "두부김치"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/2fb8d07c-3b66-4309-8f30-a85a257dcd73.webp",
+    "mapLocation": {
+      "id": 10,
+      "locationName": "구강을 여는 사람들",
+      "sector": "백양로",
+      "mapX": 36.4497,
+      "mapY": 30.6009,
+      "width": 5.0,
+      "height": 2.433,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:27:35.948999",
+      "updatedAt": "2026-05-25T17:27:54.231997"
+    },
+    "isFoodTruck": false,
+    "notice": "〈 안내사항 〉\n* 테이크아웃 메뉴는 테이크아웃 전용입니다.\n* 홀 메뉴는 1인1메뉴 원칙으로, 주문시 주류가 무상 제공됩니다.\n* 홀 만석 시, 이용시간이 90분으로 제한됩니다.\n* 현장 예약만 가능하며, 만석 시 전화번호로 대기가 가능합니다.\n* 타인에게 피해를 주는 경우 운영진의 판단하에 강제 이용 중단 될 수 있습니다."
+  },
+  "error": null
+}

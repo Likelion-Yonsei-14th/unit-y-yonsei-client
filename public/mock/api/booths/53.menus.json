@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 173,
+      "boothId": 53,
+      "name": "두부김치",
+      "description": "두부는 순한데 먹는 사람은 안 순함",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 174,
+      "boothId": 53,
+      "name": "육전",
+      "description": "교수님도 몰래 줄 서는 메뉴",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 175,
+      "boothId": 53,
+      "name": "치킨",
+      "description": "치킨 없이 축제? 그건 apoptosis",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 176,
+      "boothId": 53,
+      "name": "쏘야",
+      "description": "소시지 야채볶음",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 177,
+      "boothId": 53,
+      "name": "짜계치",
+      "description": "탄수화물 긴급수혈",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 178,
+      "boothId": 53,
+      "name": "콘치즈",
+      "description": "늘어나요…치즈도 행복도",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 179,
+      "boothId": 53,
+      "name": "마른안주",
+      "description": "실험보다 더 오래 붙잡는 안주",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 180,
+      "boothId": 53,
+      "name": "볶음밥",
+      "description": "마무리 충전 엔딩요정",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 181,
+      "boothId": 53,
+      "name": "주문 안내",
+      "description": "! 첫 주문은 인원수에 맞춰서 세트 필수 !",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 182,
+      "boothId": 53,
+      "name": "2인 세트",
+      "description": "메인1, 사이드1, 칵테일1\n세트할인 1천원",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 183,
+      "boothId": 53,
+      "name": "3인 세트",
+      "description": "메인1, 사이드2, 칵테일1 or 메인2, 사이드1, 칵테일1\n세트할인 1천원",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 11
+    },
+    {
+      "id": 184,
+      "boothId": 53,
+      "name": "4인 세트",
+      "description": "메인2, 사이드2, 칵테일2\n세트할인 2천원",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 12
+    }
+  ],
+  "error": null
+}

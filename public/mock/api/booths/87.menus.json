@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 271,
+      "boothId": 87,
+      "name": "닭강정 M",
+      "description": "",
+      "price": 11000,
+      "imageUrl": "/mock/images/menu/fe2b6719-a9ff-4241-bade-288136be94b7.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 272,
+      "boothId": 87,
+      "name": "닭강정 L",
+      "description": "",
+      "price": 18000,
+      "imageUrl": "/mock/images/menu/e2cc2638-1df8-444c-9754-3f9fb5f74c0c.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 67,
+    "adminId": 110,
+    "name": "Maifest",
+    "organization": "Maifest",
+    "description": "17번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 17,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 59,
+      "locationName": "Maifest",
+      "sector": "송도",
+      "mapX": 33.1689,
+      "mapY": 47.9509,
+      "width": 2.934,
+      "height": 2.188,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:32:11.334183",
+      "updatedAt": "2026-05-27T08:32:17.784382"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

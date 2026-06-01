@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 120,
+    "adminId": 219,
+    "name": "니78러마 (너 밥 먹었니?)",
+    "organization": "니78러마",
+    "description": "백양로 26-27번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 26,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 100,
+      "locationName": "니78러마 (너 밥 먹었니?)",
+      "sector": "백양로",
+      "mapX": 36.4211,
+      "mapY": 28.5261,
+      "width": 4.722,
+      "height": 1.543,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:30:49.065613",
+      "updatedAt": "2026-05-28T06:53:37.772323"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

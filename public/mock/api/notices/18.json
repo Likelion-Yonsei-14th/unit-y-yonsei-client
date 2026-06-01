@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "noticeId": 18,
+    "title": "아티스트 공연 안내",
+    "content": "[개교 제141주년 무악대동제 <UNIT:Y> 아티스트 공연 안내]\n\n안녕하세요, 개교 제141주년 무악대동제 <UNIT:Y> 기획단입니다.\n\n오월의 짙은 열기를 머금은 채 차오르는 함성과\n푸른 조명 아래 투명하게 비치는 청춘의 얼굴들.\n\n너라는 청춘과 나라는 청춘이 교차하며 그려내는\n너울거리는 하나의 물결, UNIT:Y\n\n너의 떨림이 나의 환희로 번져가고,\n나의 외침이 너의 노래가 되어 완성되는\n우리라는 이름의 서사.\n\n경계를 허물고 함께 호흡하는 이 찰나,\n세상을 푸르게 물들일 우리만의 시간이 시작될 지금.\n\n——\n\n연세대학교 개교 제141주년 무악대동제\n\n너와 내가 하나되는 연세의 축제,\nUNIT:Y\n\n2026.05.28 Thu. - 29 Fri.\n연세대학교 노천극장\n\nYB | @yb_official_insta\n넬 | @spacebohemians\n카더가든 | @carthegarden\n실리카겔 | @silicagel.official\n터치드 | @touched_official\n데이먼스 이어 | @littlemushydickens\n리도어 | @band_redoor\n드래곤포니 | @dragonpony_\n오존 | @o3ohn\n윤마치 | @yooonmarch\n신인류 | @shin_in_ryu\n민수 | @ineed_water\n\n——\n\n축제의 열기와 서로의 울림이 겹쳐져 흩어지지 않고 이어진 이 순간이,\n조금 더 오래, 각자의 기억 속에 머무는 하나의 시간으로 남기를 바랍니다.\n\n* 일자별 공연 아티스트는 추후 공지됩니다.",
+    "instagramUrl": null,
+    "hasImage": true,
+    "imageUrl": "/mock/images/notice/93c6edbb-159e-4781-b61b-243b16935b6a.webp",
+    "isPinned": false,
+    "category": "PERFORMANCE",
+    "viewCount": 0,
+    "performanceId": null,
+    "boothId": null,
+    "createdAt": "2026-05-25T15:22:58.767047",
+    "updatedAt": "2026-05-25T15:22:58.767047",
+    "images": [
+      {
+        "id": 57,
+        "imageUrl": "/mock/images/notice/93c6edbb-159e-4781-b61b-243b16935b6a.webp",
+        "displayOrder": 1,
+        "createdAt": "2026-05-25T15:22:58.769043"
+      },
+      {
+        "id": 58,
+        "imageUrl": "/mock/images/notice/3dca2fec-92b0-4d80-86af-353bf7504dc2.webp",
+        "displayOrder": 2,
+        "createdAt": "2026-05-25T15:22:58.770844"
+      }
+    ]
+  },
+  "error": null
+}

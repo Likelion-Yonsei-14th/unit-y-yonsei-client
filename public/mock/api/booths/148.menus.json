@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 363,
+      "boothId": 148,
+      "name": "염통꼬치 10개",
+      "description": "소금맛/데리야끼/닭강정/매운맛",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/f6a2ac32-fd73-46f1-9614-cd5777d6dc68.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 364,
+      "boothId": 148,
+      "name": "염통꼬치 20개",
+      "description": "소금맛/데리야끼/닭강정/매운맛",
+      "price": 20000,
+      "imageUrl": "/mock/images/menu/391f88f7-07c4-41fe-b0cb-5712536a3b80.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 365,
+      "boothId": 148,
+      "name": "염통꼬치 33개",
+      "description": "소금맛/데리야끼/닭강정/매운맛",
+      "price": 30000,
+      "imageUrl": "/mock/images/menu/3f5ff9dd-5bcc-4344-9ae0-d2476b894d8c.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 99,
+      "boothId": 29,
+      "name": "10AM: 과일치즈 플레터",
+      "description": "불포화 지방산을 함유한 견과류가\n조화를 이룬 메뉴",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/d273db04-fcda-4d35-bdbf-c39212ba6be9.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 100,
+      "boothId": 29,
+      "name": "3PM: 토달볶(토마토달걀볶음)",
+      "description": "비교적 가볍지만 영양적인 균형을 고려한 메뉴",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/2a63be58-5a04-4a71-825d-fef2f138c402.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 101,
+      "boothId": 29,
+      "name": "미소가 나오는 미숫가루",
+      "description": "에너지 보충과 포만감을 함께 고려한 메뉴",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/6896d028-3503-483f-9168-ec2b5f16bf30.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 102,
+      "boothId": 29,
+      "name": "정신체리에이드",
+      "description": "당류 보충과 청량감을 더한 메뉴",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/580fdbc8-fd5c-4a57-b3ad-d1110649b886.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    }
+  ],
+  "error": null
+}

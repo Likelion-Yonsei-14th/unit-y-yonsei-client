@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 39,
+    "adminId": 63,
+    "name": "산전수전",
+    "organization": "산하사랑",
+    "description": "대동제에서 뭐먹을래? 🔥불닭계란전🔥\n🎪 산하사랑 국제캠 대동제 주점🎪\n<⛰️산전수전⛰️>\n안녕하세요! 개교 제141년 무악대동제 국제캠퍼스에서 30번 부스를 운영하는 연세대학교 중앙 역사기행동아리 산하사랑입니다.\n\n🏔 부스명: 산전수전\n🏔 부스번호: 30번(진A 가장 안쪽‼️ 진B 바로 앞)\n\n산전수전은 알찬 모둠전부터 매콤한 볶음라면까지, 대동제에서 절대 빠질 수 없는 안주들로 구성된 🇰🇷한식주점🇰🇷입니다🍶\n\n✨ 메뉴 ✨\n🥢 모둠전\n🔥 불닭계란전\n🦐 새우전과 볶음라면\n🍳 산해진미 2인세트\n(테이크아웃 환영!)\n\n대동제에서 뭐 먹을지 고민된다면?\n🫶산전수전으로 오세요🫶 학우분들의 많은 관심과 방문 부탁드립니다 ❤️‍🔥",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 30,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/sanhasarang_yonsei/",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "불닭계란전",
+      "모둠전",
+      "볶음라면"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/cecec858-cd86-49a1-a744-a25c54dab3c3.webp",
+    "mapLocation": {
+      "id": 54,
+      "locationName": "산전수전",
+      "sector": "송도",
+      "mapX": 69.876,
+      "mapY": 26.2227,
+      "width": 2.934,
+      "height": 2.566,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:29:09.969373",
+      "updatedAt": "2026-05-27T08:29:22.65226"
+    },
+    "isFoodTruck": false,
+    "notice": "테이크아웃 환영!"
+  },
+  "error": null
+}

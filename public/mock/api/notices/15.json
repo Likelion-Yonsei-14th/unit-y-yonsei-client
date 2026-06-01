@@ -1,0 +1,63 @@
+{
+  "success": true,
+  "data": {
+    "noticeId": 15,
+    "title": "대동제 연세 굿즈 한정 판매",
+    "content": "[개교 제141주년 무악대동제 <UNIT:Y> 대동제 연세 굿즈 한정 판매]\n\n안녕하세요, 개교 제141주년 무악대동제 <UNIT:Y> 기획단입니다.\n\n141년의 시간 속에서 이어져 온 연세의 소중한 순간들을 담은 <UNIT:Y> 굿즈가 무악대동제 기간 동안 한정 판매됩니다! ✨\n🌀이번 무악대동제, 연세의 추억을 간직할 굿즈와 함께 더욱 특별하게 즐겨보세요!💙\n\n<신청 및 입금 안내>\n✨ 신청 기간: 공고 일시 ~ 5월 8일(금) 11:59\n✨ 신청 방법: 하단 구글폼 제출 후 입금\n* 여러 벌 혹은 여러 세트 구매 시 구매 수량만큼 폼을 작성해 주시기를 바랍니다.\n✨ 신청 링크: https://forms.gle/3a3ybHqpXs2TYXym8 (프로필 링크트리 참조)\n✨ 납부 금액\n⚽️축구복: 33,000원\n🔹굿즈세트(짐색+타투스티커): 18,000원\n✨ 납부 계좌: 우리은행 1005-703-871377 (연세대학교 총학생회)\n✨ 입금 방법 : 기재된 납부 계좌로 입금자명 [이름+핸드폰 뒷자리(예: 김연세1234)]로 변경하여 입금\n✨ 문의: 개교 제141주년 무악대동제 <UNIT:Y> 기획단 이메일 (***@yonsei.ac.kr)\n\n* 입금 후 어떠한 경우에도 취소 및 환불은 불가합니다.\n* 기간 내 입금 미확인 시 예약이 자동 취소됩니다. (입금자명 오기재 등으로 인하여 본인 확인이 불가할 시, 본인에게 책임이 존재합니다.)\n\n<굿즈 수령 안내>\n✨ 수령 방법: 현장 수령 (혹은 대리 수령)\n✨ 수령 날짜: 5월 22일(금)\n✨ 수령 장소: 연세대학교 신촌캠퍼스 및 국제캠퍼스\n\n* 구체적인 시간 및 장소는 추후에 공지됩니다.\n\n💙대동제 연세 굿즈 한정 판매에 많은 관심과 신청 부탁드립니다!💙\n\n콘텐츠 제작자: 개교 제141주년 무악대동제 기획단 브랜딩팀원 김도원, 브랜딩팀원 김태희, 브랜딩팀장 정희원\n게시물 담당자: 개교 제141주년 무악대동제 기획단 브랜딩팀장 정희원\n게시물 책임자: 개교 제141주년 무악대동제 기획단장 이수빈",
+    "instagramUrl": null,
+    "hasImage": true,
+    "imageUrl": "/mock/images/notice/75cc3f7c-4c3a-4e5c-a244-c596ac54783d.webp",
+    "isPinned": false,
+    "category": "OTHERS",
+    "viewCount": 0,
+    "performanceId": null,
+    "boothId": null,
+    "createdAt": "2026-05-25T15:19:45.326522",
+    "updatedAt": "2026-05-25T15:19:45.326522",
+    "images": [
+      {
+        "id": 44,
+        "imageUrl": "/mock/images/notice/75cc3f7c-4c3a-4e5c-a244-c596ac54783d.webp",
+        "displayOrder": 1,
+        "createdAt": "2026-05-25T15:19:45.329389"
+      },
+      {
+        "id": 45,
+        "imageUrl": "/mock/images/notice/23ecc932-82a6-4445-9193-f5509808d122.webp",
+        "displayOrder": 2,
+        "createdAt": "2026-05-25T15:19:45.331106"
+      },
+      {
+        "id": 46,
+        "imageUrl": "/mock/images/notice/8413a282-77dc-4246-820a-1debd4f6d3b7.webp",
+        "displayOrder": 3,
+        "createdAt": "2026-05-25T15:19:45.332578"
+      },
+      {
+        "id": 47,
+        "imageUrl": "/mock/images/notice/8d9180a1-7345-48ac-afdd-c9b4979e76d6.webp",
+        "displayOrder": 4,
+        "createdAt": "2026-05-25T15:19:45.333967"
+      },
+      {
+        "id": 48,
+        "imageUrl": "/mock/images/notice/0cd278f9-90a9-46d5-97a9-0047c432127e.webp",
+        "displayOrder": 5,
+        "createdAt": "2026-05-25T15:19:45.335702"
+      },
+      {
+        "id": 49,
+        "imageUrl": "/mock/images/notice/7c087aa4-1163-479a-87b6-9084b1bf8460.webp",
+        "displayOrder": 6,
+        "createdAt": "2026-05-25T15:19:45.338207"
+      },
+      {
+        "id": 50,
+        "imageUrl": "/mock/images/notice/ba12c270-3768-4311-aa08-1e7727983ded.webp",
+        "displayOrder": 7,
+        "createdAt": "2026-05-25T15:19:45.340914"
+      }
+    ]
+  },
+  "error": null
+}

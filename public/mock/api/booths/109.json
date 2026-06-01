@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 109,
+    "adminId": 208,
+    "name": "연세환경단체연합회의 다회용기 피크닉",
+    "organization": "연세환경단체연합회",
+    "description": "백양로 8번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 8,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 89,
+      "locationName": "연세환경단체연합회의 다회용기 피크닉",
+      "sector": "백양로",
+      "mapX": 36.4471,
+      "mapY": 11.6496,
+      "width": 4.663,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:26:48.920624",
+      "updatedAt": "2026-05-28T06:50:38.601112"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

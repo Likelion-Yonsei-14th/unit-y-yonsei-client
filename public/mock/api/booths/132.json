@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 132,
+    "adminId": 236,
+    "name": "모쿠모쿠: 모눈종이에 도파민을 와르르",
+    "organization": "모쿠모쿠: 모눈종이에 도파민을 와르르",
+    "description": "백양로 55번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 55,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 114,
+      "locationName": "모쿠모쿠: 모눈종이에 도파민을 와르르",
+      "sector": "백양로",
+      "mapX": 41.9902,
+      "mapY": 60.2585,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T07:25:35.413842",
+      "updatedAt": "2026-05-28T07:25:39.228504"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

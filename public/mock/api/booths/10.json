@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 10,
+    "adminId": 28,
+    "name": "무아를 변기에 넣고 내려",
+    "organization": "버스킹 무아",
+    "description": "안녕하세요! 버스킹 무아입니다 ♪\n무아는 대동제 양일 동일 위치에서 오픈마이크 공연 부스를 진행합니다! 낮부터 늦은 밤까지 노래하고 공연할 예정이니 많은 관심 부탁드립니다! 🫧",
+    "date": 3,
+    "openTime": "14:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 1,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": "https://instagram.com/busking_mua",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/ebb32add-36b7-49f4-bb1f-f255bddb8908.webp",
+    "mapLocation": {
+      "id": 14,
+      "locationName": "무아를 변기에 넣고 내려",
+      "sector": "한글탑",
+      "mapX": 73.5033,
+      "mapY": 23.141,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:44:48.009536",
+      "updatedAt": "2026-05-25T17:45:04.996218"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}
