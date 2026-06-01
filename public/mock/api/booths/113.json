@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 113,
+    "adminId": 212,
+    "name": "간호대 부스 오지 마…",
+    "organization": "간호대학",
+    "description": "┏━━━━━━━━━━━━┓\n♡ ゜・。。・゜゜・。。・゜　 ♡\n　　간호ㄷH 부th 오ㅈiㅁr…\n　그거 어떻게 ㅎr는 건데…☆\n♡　 ゜・。。・゜゜・。。・゜ ♡\n┗━━━━━━━━━━━━┛\n\n개교 제141주년 무악대동제 UNIT:Y에서 간호대학이 🩷간호ㄷH 부th 오지ㅁr… 그거 어떻게 ㅎr는 건데…🩷 부스를 운영합니다!\n\n〃☆〃─── 일시 ───〃☆〃\n| 5월 28일(목) - 29일(금)\n| ⊂17:00 - 23:00⊃\n\n〃☆〃─── 위치 ───〃☆〃\n| 백양로 13 - 14번 부스\n\n그때 그 시절 감성 가득한 프로그램과 추억의 행운뽑기부터、、♡ 침 고이는 음식🍞이랑 음료🍹까지 완전 Y2K감성으로 준비했으니까! 꼭 와줘야ㅎH。。\n\n이래도 간호대 부스를 안 오면 난。。ㄱr끔。。눈물😢을 흘린ㄷr。。 OTL。。。\n\n자세한 사항은 카드뉴스를 참고해 주세요!",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 13,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYn439rE5xY/?img_index=1",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "이벤트",
+      "김치전",
+      "라면땅"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/a0a2b9f4-3a33-4d03-a25b-f4d63f318431.webp",
+    "mapLocation": {
+      "id": 93,
+      "locationName": "간호대 부스 오지 마…",
+      "sector": "백양로",
+      "mapX": 36.6064,
+      "mapY": 16.4469,
+      "width": 4.673,
+      "height": 1.584,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:29:02.926044",
+      "updatedAt": "2026-05-28T07:27:36.463063"
+    },
+    "isFoodTruck": false,
+    "notice": "ㅍ프로그램\n\n1. 행운은 8282 온다💚\n    1회: 500원 / 3회: 1,000원\n    오늘의 운세를 뽑아보세요!\n2. 그 시절 삐삐 암호\n    그시절 삐삐 숫자 암호 맞히기\n    맞히고 추억의 간식도 받아가자 ~\n3. 미니게임도 있다고요?\n    테이블에서만 진행되는\n    난이도 극상 @_@ 틀린 그림 찾기 게임까지!"
+  },
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 61,
+    "performanceName": "우리가게정상영업합니다",
+    "performanceDescription": null,
+    "performanceDate": 3,
+    "startTime": "17:15:00",
+    "endTime": "17:30:00",
+    "performanceCategory": "CLUB",
+    "lineupName": null,
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "SCHEDULED",
+    "locationId": 3,
+    "locationName": "동문광장"
+  },
+  "error": null
+}

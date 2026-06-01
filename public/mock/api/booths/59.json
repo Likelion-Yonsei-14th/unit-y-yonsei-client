@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 59,
+    "adminId": 87,
+    "name": "박물관이 살아있다",
+    "organization": "사학과",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

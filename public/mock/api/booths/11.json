@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 11,
+    "adminId": 29,
+    "name": "신촌골 이글객잔",
+    "organization": "이글이글",
+    "description": "중앙볼링동아리 이글이글🎳에서 대동제 부스 <신촌골 이글객잔>이라는 이름으로 여러분을 찾아갑니다! 🎉🎉\n\n”무협지의 협객들이 쉬어가는 객잔“이라는 컨셉으로 진행될 예정이며, 대동제를 즐기며 간단한 요깃거리와 음료를 함께 제공하여 축제를 더욱 풍성하게 즐기실 수 있는 특별한 경험을 선사해드릴 예정입니다.\n\n대동제에서도 이글이글은 여러분을 기다리고 있습니다 🩷\n\n여러분의 많은 관심 부탁드립니다!\n\n📌일시: 5/28(목) 16:00~23:00\n📌장소: 신촌캠퍼스 한글탑 33번 부스\n📌메인메뉴: 화산열양전 / 설산옥륜전\n📌사이드메뉴: 황금용암락 / 북해풍건태\n\n- 신분증을 꼭 지참해 주세요! (학생증 / 신분증 사진 X) 일행 중 한 분이라도 신분증이 없으시면 입장이 어렵습니다🥺\n- 테이블당 2인은 메인 안주 1가지 이상, 3인 이상은 메인 안주 1가지, 사이드메뉴 1가지 이상 주문해 주셔야 합니다.\n- 피크 시간의 경우 테이블은 1시간 이용시간 제한이 있습니다.\n- 테이블 자리가 없는 경우, 예약제로 운영됩니다.",
+    "date": 3,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 33,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYoBS7dmbsz/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "김치전",
+      "감자전",
+      "콘치즈"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/5c444cec-e5ae-4851-b730-01f4ede504eb.webp",
+    "mapLocation": {
+      "id": 8,
+      "locationName": "신촌골 이글객잔",
+      "sector": "한글탑",
+      "mapX": 73.6033,
+      "mapY": 61.1696,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:26:50.353466",
+      "updatedAt": "2026-05-25T17:26:53.860088"
+    },
+    "isFoodTruck": false,
+    "notice": "- 신분증을 꼭 지참해 주세요! (학생증 / 신분증 사진 X) 일행 중 한 분이라도 신분증이 없으시면 입장이 어렵습니다🥺\n- 테이블당 2인은 메인 안주 1가지 이상, 3인 이상은 메인 안주 1가지, 사이드메뉴 1가지 이상 주문해 주셔야 합니다.\n- 피크 시간의 경우 테이블은 1시간 이용시간 제한이 있습니다.\n- 테이블 자리가 없는 경우, 예약제로 운영됩니다."
+  },
+  "error": null
+}

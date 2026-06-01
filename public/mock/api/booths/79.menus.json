@@ -1,0 +1,106 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 228,
+      "boothId": 79,
+      "name": "냉삼",
+      "description": "",
+      "price": 23000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 229,
+      "boothId": 79,
+      "name": "가래떡버터구이",
+      "description": "",
+      "price": 12000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 230,
+      "boothId": 79,
+      "name": "용가리치킨",
+      "description": "",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 231,
+      "boothId": 79,
+      "name": "짜파게티",
+      "description": "",
+      "price": 9000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 232,
+      "boothId": 79,
+      "name": "제육 고추장 크림 파스타 (합석테이블전용)",
+      "description": "합석테이블전용",
+      "price": 20000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 233,
+      "boothId": 79,
+      "name": "나초",
+      "description": "",
+      "price": 6000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 234,
+      "boothId": 79,
+      "name": "물",
+      "description": "",
+      "price": 1500,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 235,
+      "boothId": 79,
+      "name": "플러레 브리즈 (씨브리즈)",
+      "description": "논알콜 칵테일",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 236,
+      "boothId": 79,
+      "name": "에페 선라이즈 (오렌지에이드)",
+      "description": "논알콜 칵테일",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 237,
+      "boothId": 79,
+      "name": "사브르 스트라이크 (마드라스)",
+      "description": "논알콜 칵테일",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 10
+    }
+  ],
+  "error": null
+}

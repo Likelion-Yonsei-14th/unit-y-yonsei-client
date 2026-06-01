@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 66,
+    "adminId": 109,
+    "name": "인포머시의 건강충전소",
+    "organization": "인포머시의 건강충전소",
+    "description": "16번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 16,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 58,
+      "locationName": "인포머시의 건강충전소",
+      "sector": "송도",
+      "mapX": 33.1104,
+      "mapY": 45.0533,
+      "width": 2.934,
+      "height": 2.188,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:32:01.339408",
+      "updatedAt": "2026-05-27T08:32:04.790331"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

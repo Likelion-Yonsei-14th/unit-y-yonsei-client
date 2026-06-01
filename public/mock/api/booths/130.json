@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 130,
+    "adminId": 234,
+    "name": "호이기획",
+    "organization": "호이기획",
+    "description": "백양로 53번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 53,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 109,
+      "locationName": "호이기획",
+      "sector": "백양로",
+      "mapX": 41.8378,
+      "mapY": 58.0026,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:40:12.117081",
+      "updatedAt": "2026-05-28T07:24:05.262146"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

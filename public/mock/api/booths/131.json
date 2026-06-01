@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 131,
+    "adminId": 235,
+    "name": "Hola~~아미고, 진모!!",
+    "organization": "Hola~~아미고, 진모!!",
+    "description": "백양로 54번 부스입니다",
+    "date": 3,
+    "openTime": null,
+    "closeTime": null,
+    "sector": "백양로",
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 113,
+      "locationName": "Hola~~아미고, 진모!!",
+      "sector": "백양로",
+      "mapX": 41.8862,
+      "mapY": 58.8258,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T07:25:23.637007",
+      "updatedAt": "2026-05-28T07:25:31.197356"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

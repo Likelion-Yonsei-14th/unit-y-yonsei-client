@@ -1,0 +1,56 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 121,
+      "boothId": 39,
+      "name": "🔥 불닭계란전",
+      "description": "당신의 1학년 대동제\n산사가 책임진다!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/e19a4f80-d274-4c7b-a979-082c148e4060.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 122,
+      "boothId": 39,
+      "name": "🥢 모둠전",
+      "description": "한입만 먹어봐!!\n정성으로 부쳤습니다!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/d359e2e8-406d-4bfd-8c35-a37fc7e526f7.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 123,
+      "boothId": 39,
+      "name": "🦐 새우전과 볶음라면",
+      "description": "",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 124,
+      "boothId": 39,
+      "name": "🍳 산해진미 2인세트",
+      "description": "미니 모둠전과 불닭\n계란후라이 그리고 너",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/39f39336-553b-4d55-9d6f-b9ff85590099.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 125,
+      "boothId": 39,
+      "name": "참이슬 무제한",
+      "description": "얼음처럼 시원~하게!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/16a1ffd3-1f93-464f-b364-a3dab5c7582a.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    }
+  ],
+  "error": null
+}

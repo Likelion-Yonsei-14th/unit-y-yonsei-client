@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 119,
+    "adminId": 218,
+    "name": "아자스 야타이",
+    "organization": "아자스 야타이",
+    "description": "백양로 25번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 25,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 99,
+      "locationName": "아자스 야타이",
+      "sector": "백양로",
+      "mapX": 36.5883,
+      "mapY": 27.4084,
+      "width": 3.985,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:30:40.804203",
+      "updatedAt": "2026-05-28T06:53:14.6004"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

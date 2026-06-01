@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 3,
+    "adminId": 6,
+    "name": "SIT크릿 ZOOZOO",
+    "organization": "첨단융합공학부",
+    "description": "🐾🦁 어서오세요, 여러분! 🦒🐰\n연세대학교 첨단융합공학부 주점 「SIT크릿 ZOOZOO」 입니다! 🎪\n\n⏳ 일정 : 5월 29일 (금) 17:00 ~ 23:00\n📍 장소 : 연세대학교 신촌캠퍼스 한글탑 부스 34~35번 부스\n\n<ZOO 메인 메뉴>\n\n- 야르렁한🐯치즈닭발 🌶️ \n- 공룡이 먹다죽은🦖운석이라구☄️\n- 테토 캥거루의🦘눈꽃치즈 김치볶음밥🔥\n- 무엇이든그려드리ZOO🐧치즈감자전🧀\n\n<ZOO 사이드 메뉴>\n\n- 늑구같은 매력의🐺전남친 카나페💘 \n- 하양양은 딸기를 좋아해🍓이튼메스🐑\n\n<ZOO 칵테일 메뉴> (논알콜)\n\n- 카피바라가 사랑에 빠진🌅썸라이즈 칵테일🍹\n- 비버가 밤새 만든🦫얼그레이 칵테일🥃\n- 플라밍고가 몰래 마시는🦩오로라자몽 칵테일🍷\n\n<TAKE OUT 전용>\n\n미니 카나페(3pcs) + 썸라이즈 칵테일\n\n\n🎁 SIT크릿 이벤트 🎁\n\n🩷 애인ZOO선\n🏀 ZOO 농구왕 챌린지\n🎲 동물들과의 랜덤 게임!\n\n🦁 오늘 하루만 열리는 비밀 동물원,\n「SIT크릿 ZOOZOO」에서\n먹고, 마시고, 사랑하고\n야생 같은 축제의 추억을 남겨보세요 🐾✨\n\n문의: 부스 대표자 최연우(010-****-****)",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 34,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/reel/DY1VxGESZ2F/?igsh=OHR5bjNvM2xzb2N1",
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "주점",
+      "칵테일",
+      "소개팅"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/a2002f1b-f495-4876-befb-0d457eb04a69.webp",
+    "mapLocation": {
+      "id": 23,
+      "locationName": "SIT크릿 ZOOZOO",
+      "sector": "한글탑",
+      "mapX": 66.1865,
+      "mapY": 61.2187,
+      "width": 9.749,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T06:15:48.393102",
+      "updatedAt": "2026-05-29T06:50:18.837025"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

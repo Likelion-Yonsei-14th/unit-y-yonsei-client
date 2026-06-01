@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 38,
+    "adminId": 62,
+    "name": "영크크 말고 콘크크(리트)",
+    "organization": "건설환경공학과",
+    "description": "👷공사장X👯‍♂️코르티스\n\n쥬점없냐 쥬점\n재밌는 쥬점 소개시켜줘야쥬🥴\n\n연세대 콘르티스 출몰!\n\n🪏일시\n5/28(목) 17:00~23:00\n\n🪏시간\n점심: 13:00 ~ 16:00 (take-out 부스)\n저녁: 17:00 ~ 23:00 (주점 부스)\n\n🪏장소\n한글탑 37, 38번 부스 \n\n👷영크크 특별 점심 장사❕\n메뉴: 🌭핫도그 & 🌮나쵸\n\n🍛주점 메뉴안내🍛\n👷콘크크가 볶아주는 대패숙주👷\n🍟늙크크를 위한 모듬전\n🍳영 ㅎㅎ 하울정식🥓\n🌮나초\n🍛김치볶음밥\n🍜영크크 짜계치",
+    "date": 3,
+    "openTime": "13:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 37,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/yonsei_cee?igsh=ZzNvbjJrbTNlano5",
+    "isReservable": false,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "영크크",
+      "늙크크",
+      "콘크크"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/543cc973-6f9f-4b3e-8c36-1f5235558966.webp",
+    "mapLocation": {
+      "id": 30,
+      "locationName": "영크크 말고 콘크크(리트)",
+      "sector": "한글탑",
+      "mapX": 51.2061,
+      "mapY": 61.2035,
+      "width": 10.284,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T07:03:50.614844",
+      "updatedAt": "2026-05-26T07:04:07.548175"
+    },
+    "isFoodTruck": false,
+    "notice": "포장도 해 줘야쥬🥴\n모든 메뉴 Take-out시 2천원 할인!!\n\n술은❗️무제한 제공❗️예정이니, 많은 관심 부탁드립니다!\n\n📍안내사항\n*테이블당 이용시간은 1시간 30분입니다.\n* 문의는 학생회장 임기주(010-****-****)로 연락주세요!"
+  },
+  "error": null
+}

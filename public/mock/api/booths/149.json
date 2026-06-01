@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "data": {
+    "id": 149,
+    "adminId": 256,
+    "name": "분식의 정식",
+    "organization": "분식의 정식",
+    "description": "매일 먹어도 질리지 않는 그 맛\n#떡볶이 #순대 #모둠튀김 #어묵",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 10,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "떡볶이",
+      "순대",
+      "튀김"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/64390350-d07f-45a5-9894-8477418673aa.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "떡+튀+순+어set 주문시\n₩2,000원 할인됩니다\n\n농협 356-1065-4110-43\n입금 후 확인 부탁드립니다"
+  },
+  "error": null
+}

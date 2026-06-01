@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "id": 2,
+    "performanceName": "신인류",
+    "performanceDescription": null,
+    "performanceDate": 3,
+    "startTime": null,
+    "endTime": null,
+    "performanceCategory": "ARTIST",
+    "lineupName": "Shin In Ryu",
+    "hashtag1": null,
+    "hashtag2": null,
+    "hashtag3": null,
+    "youtubeUrl": null,
+    "instagramUrl": null,
+    "performanceStatus": "SCHEDULED",
+    "locationId": 2,
+    "locationName": "노천극장"
+  },
+  "error": null
+}

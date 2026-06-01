@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 85,
+    "adminId": 131,
+    "name": "야끼소바",
+    "organization": "야끼소바",
+    "description": "즉석에서 볶아 더욱 맛있는 야끼소바!\n소고기의 풍미와 특제 소스의 환상적인 맛!",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 6,
+    "status": "CLOSED",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "야끼소바"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "입금계좌: 기업은행 010 3322 0953 (예금주: 이미정)"
+  },
+  "error": null
+}

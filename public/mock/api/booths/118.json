@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 118,
+    "adminId": 217,
+    "name": "크보시그널:1루에서 만나요",
+    "organization": "크보시그널 : 1루에서 만나요",
+    "description": "백양로 24번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 24,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 98,
+      "locationName": "크보시그널:1루에서 만나요",
+      "sector": "백양로",
+      "mapX": 36.5126,
+      "mapY": 26.5739,
+      "width": 4.504,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:30:20.46668",
+      "updatedAt": "2026-05-28T06:53:04.939262"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

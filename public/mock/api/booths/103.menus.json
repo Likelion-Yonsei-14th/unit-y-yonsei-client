@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 284,
+      "boothId": 103,
+      "name": "타 K.O 밤 스낵",
+      "description": "나초에 매콤 짭잘 타코가 올라간 메가밤",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 285,
+      "boothId": 103,
+      "name": "브루스 펀치",
+      "description": "청포도 에이드",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 286,
+      "boothId": 103,
+      "name": "청코너 펀치",
+      "description": "블루레몬 에이드",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 287,
+      "boothId": 103,
+      "name": "홍코너 펀치",
+      "description": "자몽 에이드",
+      "price": 0,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    }
+  ],
+  "error": null
+}

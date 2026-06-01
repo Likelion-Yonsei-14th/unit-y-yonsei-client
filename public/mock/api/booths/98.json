@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 98,
+    "adminId": 195,
+    "name": "리턴잇의 다회용기 피크닉",
+    "organization": "리턴잇",
+    "description": "[28일 한글탑 27번] !! 대동제에서 순대곱창볶음을 먹을 수 있다고?!!\n<무료 기본 안주 및 음료 무제한 제공🍻>\n\n혹시 대동제에 비싸지만 맛없는 주점에 실망하신 적 있나요?\n\n저희는 단가에 가까운 가격으로 식당에서 음식을 가져와 맛의 퀄리티를 보장합니다!😲\n\n한글탑 27번에서 다회용기와 함께 따끈따끈한 순대곱창볶음을 <무제한 기본 안주와 음료>랑 같이 즐기실 수 있습니다!!\n부스에서 17시~23시까지 운영할 예정입니다. 많은 관심 부탁드려요!!",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 27,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "순대곱창",
+      "마라샹궈",
+      "무료안주"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/c79171cf-a4c5-4881-af97-33c7ab8adb91.webp",
+    "mapLocation": {
+      "id": 78,
+      "locationName": "리턴잇의 다회용기 피크닉",
+      "sector": "한글탑",
+      "mapX": 43.7123,
+      "mapY": 52.3341,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:22:09.314149",
+      "updatedAt": "2026-05-28T06:22:13.027363"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

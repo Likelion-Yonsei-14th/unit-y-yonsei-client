@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 288,
+      "boothId": 113,
+      "name": "전_안에_김치있다..☆",
+      "description": "take-out 12,000원",
+      "price": 13000,
+      "imageUrl": "/mock/images/menu/a042a022-66bf-4755-92ce-a691c3479989.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 289,
+      "boothId": 113,
+      "name": "옥수수전 ^○^ [불닭마요 소스 500원]",
+      "description": "take-out 9,900원",
+      "price": 11000,
+      "imageUrl": "/mock/images/menu/28171a9b-acfa-49d2-bd37-a6e7b192377f.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 290,
+      "boothId": 113,
+      "name": "설렘주의_오무라이쮸~3",
+      "description": "take-out 8,000원",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/169556f8-4a65-4983-8bbd-5ea6419ce733.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 291,
+      "boothId": 113,
+      "name": "라면땅_따라_땅땅♬",
+      "description": "take-out 4,500원",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/769f5598-ab4b-4382-9846-353a4292dde6.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 292,
+      "boothId": 113,
+      "name": "설탕코팅 완료!★! 토마토",
+      "description": "take-out 4,500원",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/1c19d6c8-7421-49a9-b0ff-d37e34d72bed.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 293,
+      "boothId": 113,
+      "name": "추억의_간모아_토스트💙",
+      "description": "take-out 4,500원",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/29e33d0d-9679-4063-94db-da9202c8be92.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 294,
+      "boothId": 113,
+      "name": "밑KiSS 블루레모네이드♡",
+      "description": "달콤한 밀키스와 시원한 블루레몬의 환상 조합!",
+      "price": 6500,
+      "imageUrl": "/mock/images/menu/4ded5edc-ee87-4679-ad4b-0d9c89e8bb25.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 295,
+      "boothId": 113,
+      "name": "청량과다주의_메론소다☆",
+      "description": "톡 쏘는 탄산과 메론의 달달함",
+      "price": 6500,
+      "imageUrl": "/mock/images/menu/0b14b678-a6c0-4779-b19d-aa42b7f35e73.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 296,
+      "boothId": 113,
+      "name": "오늘도_맑음_해삿한잔☀",
+      "description": "전과 차떼미 고소한 아침햇살의 반전 모습",
+      "price": 6500,
+      "imageUrl": "/mock/images/menu/7bbdcf7e-9888-4ebc-9f6d-a37ccbd5f29f.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 297,
+      "boothId": 113,
+      "name": "피치모히코코<3",
+      "description": "코코넛 향에 감미가 씌워진 복숭아 아이스T",
+      "price": 6500,
+      "imageUrl": "/mock/images/menu/b4d3783f-f999-415c-9f0d-ca63d0d0d393.webp",
+      "isSoldOut": false,
+      "displayOrder": 10
+    },
+    {
+      "id": 298,
+      "boothId": 113,
+      "name": "팽팽_호죠_싱그리아^^b",
+      "description": "음료가 투명해질 때까지 @@ [1L 용기에 제공됩니다.]",
+      "price": 12000,
+      "imageUrl": "/mock/images/menu/e3fec9d9-60ba-4de8-aea2-6548bb6ec9ea.webp",
+      "isSoldOut": false,
+      "displayOrder": 11
+    },
+    {
+      "id": 299,
+      "boothId": 113,
+      "name": "기본음료: 물",
+      "description": "",
+      "price": 1496,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 12
+    }
+  ],
+  "error": null
+}

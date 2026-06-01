@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 57,
+    "adminId": 85,
+    "name": "포켓몬센터:HP 회복중",
+    "organization": "교육계열",
+    "description": "🍹 포켓몬센터:HP 회복중 🍹\n⠀\n우리가 누구냐고 물어보신다면 대답해드리는게 인지상정‼️\n이 세계의 더위🥵를 물리치기 위해, 이 세계의 최강부스🔥가 되기 위해\n사랑💘과 칵테일🍸, 왁뿌볼💊을 뿌리고 다니는\n우리는 교육계열 학생회 비상대책위원회 대동제 기획단❣️\n난 듀곰이다아곰🐻\n\n✔️ 일시 및 장소\n\n📍 2026년 5월 29일 (금) 13:00 ~ 22:00\n📍 연세대학교 신촌캠퍼스 백양로 44번 부스\n⠀\n⠀\n✔️ 메뉴 소개\n\n🔥 파이리의 불꽃세례 딸기 에이드 - 파이리의 꼬리 불꽃처럼 강렬하고 상큼한 빨강\n⚡ 피카츄의 피카피카 망고 에이드 - 피카피카 찌릿찌릿 달콤한 노란 맛\n🌿 이상해씨의 덩굴채찍 모히또 - 싱그럽고 상쾌한 맛 무알콜 모히또\n💦 꼬부기의 물대포 블루 레몬 에이드 - 무더위와 갈증을 한 번에 날려버릴 새콤달콤한 파도\n💊 몬스터왁뿌볼 - 넌 내 거야! 트레이너의 필수품 몬스터왁뿌볼 (한정 수량 50개!!)",
+    "date": 4,
+    "openTime": "13:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 44,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYuM1frmqLe/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "포켓몬카드",
+      "이벤트",
+      "왁뿌볼"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/cf6cc7f7-0fc8-4391-b7fa-b72f9dff2bb1.webp",
+    "mapLocation": {
+      "id": 42,
+      "locationName": "포켓몬센터:HP 회복중",
+      "sector": "백양로",
+      "mapX": 41.9304,
+      "mapY": 49.9021,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T13:19:56.840708",
+      "updatedAt": "2026-05-26T13:20:06.89519"
+    },
+    "isFoodTruck": false,
+    "notice": "✔️ 이벤트 소개\n\n🔹 포켓몬 카드 뽑기 - 칵테일 포켓몬 등장 시 칵테일과 교환 가능"
+  },
+  "error": null
+}

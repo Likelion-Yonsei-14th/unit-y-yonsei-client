@@ -1,0 +1,106 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 435,
+      "boothId": 156,
+      "name": "시나몬츄러스",
+      "description": "BEST!",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/9f34a8b5-f854-4438-9f66-cb4ff7c09df8.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 436,
+      "boothId": 156,
+      "name": "눈꽃츄러스",
+      "description": "BEST!",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/a2bc9027-43e5-42cf-9560-b07b5001ffab.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 437,
+      "boothId": 156,
+      "name": "플레인츄러스",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/e55de5f9-ad86-42ee-97ca-12ef438d5966.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 438,
+      "boothId": 156,
+      "name": "멀티츄러스",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/e7016aff-01b5-4a35-91b0-b8ea7a9029c7.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 439,
+      "boothId": 156,
+      "name": "오레오츄러스",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/ccec0fab-b267-43a7-8aab-b1cfa0fae8ad.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 440,
+      "boothId": 156,
+      "name": "만원의 행복",
+      "description": "찹쌀수제츄러스\n3가지 맛 선택",
+      "price": 10000,
+      "imageUrl": "/mock/images/menu/893e56d0-7262-488e-b4f0-62a8139c0fb3.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 441,
+      "boothId": 156,
+      "name": "초코퐁듀",
+      "description": "눈꽃/시나몬/오레오",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/e5a46a06-2c2d-4e32-888c-a0c0229c6602.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 442,
+      "boothId": 156,
+      "name": "회오리생감자",
+      "description": "48cm 롱~~ 회오리\n감자의 고소함이 가득~",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/f5c5927b-0d0c-44da-86cb-2be6232b915d.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 443,
+      "boothId": 156,
+      "name": "아츄",
+      "description": "시나몬/눈꽃/오레오\n맛 선택 가능",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/d9958739-86f3-40d9-aefc-880bb969d3c4.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 444,
+      "boothId": 156,
+      "name": "소프트 아이스크림",
+      "description": "",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/350066c5-6650-4717-bea8-0ba7fc93d57c.webp",
+      "isSoldOut": false,
+      "displayOrder": 10
+    }
+  ],
+  "error": null
+}

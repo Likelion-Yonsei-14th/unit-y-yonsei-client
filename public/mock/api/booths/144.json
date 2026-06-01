@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": {
+    "id": 144,
+    "adminId": 251,
+    "name": "삼겹살 한판",
+    "organization": "삼겹살 한판",
+    "description": "KOREAN PORK BBQ",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 2,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "삼겹살"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/c8a9f16b-7a6b-47e8-8be0-751dfe95b4b3.webp",
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "입금계좌: 카카오뱅크 3333-0124-8748 (예금주: 김0영)"
+  },
+  "error": null
+}

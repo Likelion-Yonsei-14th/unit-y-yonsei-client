@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 115,
+    "adminId": 214,
+    "name": "STFU(StopThinking,FeastUP!)",
+    "organization": "STFU (Stop Thinking, Feast UP!)",
+    "description": "백양로 16번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 16,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 95,
+      "locationName": "STFU(StopThinking,FeastUP!)",
+      "sector": "백양로",
+      "mapX": 36.6435,
+      "mapY": 18.7643,
+      "width": 4.351,
+      "height": 1.029,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:29:33.161011",
+      "updatedAt": "2026-05-28T06:52:34.385606"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

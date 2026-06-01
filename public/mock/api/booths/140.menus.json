@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 348,
+      "boothId": 140,
+      "name": "타꼬야끼(8알)",
+      "description": "오리지널/치즈맛/갈릭마요/매운맛",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/637186f2-4d34-4100-8d0b-94e11c04b034.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 349,
+      "boothId": 140,
+      "name": "소떡소떡",
+      "description": "",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/3c453478-aa92-457a-b34a-cb6adb76dbe6.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    }
+  ],
+  "error": null
+}

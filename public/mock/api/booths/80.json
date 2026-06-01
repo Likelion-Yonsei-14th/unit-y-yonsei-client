@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "id": 80,
+    "adminId": 126,
+    "name": "J.M.T 타꼬야끼",
+    "organization": "J.M.T 타꼬야끼",
+    "description": "어디든지 \"Y\"es!\n당신을 위한 \"Y\"ou!\n맛있는 \"Y\"ummy!\nY푸드",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 1,
+    "status": "CLOSED",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "타코야끼",
+      "소떡소떡"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "계좌이체\n카카오뱅크(임*훈) 3333-18-8553221"
+  },
+  "error": null
+}

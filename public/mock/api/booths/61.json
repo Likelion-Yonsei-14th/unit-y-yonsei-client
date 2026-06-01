@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 61,
+    "adminId": 89,
+    "name": "중독",
+    "organization": "중어중문학과",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

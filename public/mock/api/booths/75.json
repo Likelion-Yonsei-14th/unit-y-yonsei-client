@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 75,
+    "adminId": 118,
+    "name": "디융의 익힘 정도가 이븐하거덩요",
+    "organization": "디스플레이융합공학과",
+    "description": "연세대학교 디스플레이융합공학과 대동제 부스 안내\n\n👨🏻‍🍳 흑백요리사 👩‍🍳\n📍 연세대학교 디스플레이융합공학과 주점 \n<디융의 익힘 정도가 이븐하거덩요>\n\n🖤흑수저 세트🖤\n중식미녀의 새우계란볶음밥 + 잘 구운 고기 한 점 + 비빔대왕의 비빔국수\n🤍백수저 세트🤍\n백요리사가 된 나폴리 맛피자 + 최현석의 마늘 빠진 알리오올리오\n🍫흑수저 사이드🍫\n“밤티”라미수\n🍦백수저 사이드🍦\n참치카나페\n\n🍻주류 무한제공🍻\n🎪다양한 이벤트 준비🤡\n📍위치: 한글탑 7~9번 부스 \n📍운영시간: 15:00 ~ 23:00\n📍모든 입장객을 대상으로 신분증 확인이 이루어집니다.\n📍한 팀당 이용시간은 1시간 30분입니다.\n\n☎️문의: 학생회장 최현서(010-****-****)",
+    "date": 3,
+    "openTime": "15:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 7,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/yonsei_display?igsh=ZWF3NHVuN3Joa3dv",
+    "isReservable": true,
+    "account": "토스뱅크 1000-0000-0000 (테스트)",
+    "profileComplete": true,
+    "representativeMenus": [
+      "흑백요리사",
+      "안주맛집",
+      "이벤트많음"
+    ],
+    "waitingCount": 6,
+    "thumbnailUrl": "/mock/images/booth/2cc00311-229f-4c49-98e5-a1c61bd0362f.webp",
+    "mapLocation": {
+      "id": 68,
+      "locationName": "디융의 익힘 정도가 이븐하거덩요",
+      "sector": "한글탑",
+      "mapX": 38.6828,
+      "mapY": 23.1707,
+      "width": 15.108,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:49:29.782376",
+      "updatedAt": "2026-05-27T08:49:44.117003"
+    },
+    "isFoodTruck": false,
+    "notice": "세트+단품 메뉴 구매 시 단품 -2000원!\n세트+사이드 메뉴 구매 시 사이드 -1000원!"
+  },
+  "error": null
+}

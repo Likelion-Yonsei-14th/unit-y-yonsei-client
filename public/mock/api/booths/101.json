@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 101,
+    "adminId": 200,
+    "name": "⚠️ 재료연구 Z동: 감염구역 ⚠️",
+    "organization": "신소재공학과",
+    "description": "⚠️ 재료연구 Z동: 감염구역 ⚠️\n\n5/28 (목) 신촌캠퍼스 한글탑 23\n\n[Web발신] 실험체 통제 실패.\n현재 감염 확산이 진행 중입니다.\n[Web발신] 감염 경보 발령.\n당신도 이미 노출되었을 수 이ㅆ,ㅅㅡㅂㄴlㄷ ㅏ.\n[Web발신] 신소재 연구소 통제 실패.\n감염 ㄱㅜ여ㄱ이 ㄱHㅂ6도ㅣ어ㅆ,스#*&@ㄷ.\n\n“야… 방금 사람 지나간 거 맞아?”\n“아니 근데 왜 절뚝거리는데…”\n\n웅성웅성…👥👥\n신소재가 만들어낸 감염체들이\n오늘 밤 연구동을 점령했습니다.\n\n🧟‍♂️ 현재 감염 확산 진행 중.\n생존을 원한다면\n놈들 사이에 숨어 있는 감염자를 찾아내세요.\n\n☣️ 연구 일지01\n🩸 혈액형 소개팅\n\n“당신의 혈액형…\n정말 인간의 것 맞습니까?”\n\n운명의 상대를 만날 수도,\n감염체와 눈이 마주칠 수도 있습니다.\n\n☣️ 연구 일지02\n🧟 감염자 추적 프로젝트\n\n연구동 내부에 숨어든 감염자를 찾아라.\n하지만 조심하세요.\n\n가장 멀쩡해 보이는 사람이\n이미 감염됐을지도 모릅니다…\n\n☣️ 생존 기록 보관소\n📸 폴라로이드 촬영\n\n오늘 밤 살아남은 증거를 남기십시오.\n감염체와 함께 찍힌 사진은\n예상치 못한 결과를 초래할 수 있습니다.\n\n🧪 긴급 비상식량 배급 시작\n\n🚨 고자극 뇌사리 불닭게티\n🚨 연구동 비상식량 소세지주먹밥\n🚨 연구소장님이 좋아하시던 프렌치토스트\n🚨 감염급 중독성 소떡소떡\n🚨 생존용 해독제 음료\n\n“한 입만 먹었는데…”\n“왜 자꾸 또 먹고 싶지…?”\n\n☣️ 오늘 밤,\n신소재가 만든 좀비들과 함께\n감염구역이 개방됩니다.\n\n당신도 이미 노출되었을 수 있습니다 ─\n\n5/28 (목) 신촌캠퍼스 한글탑 23\n\n🩸생존 실험에 참여하시겠습니ㄲㅏ?\n\n—\n신소재공학과 제18대 학생회\n소통의 중심, 변화의 시작 <CORE>",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 23,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYzdKVcDymc/?img_index=1",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "소개팅",
+      "이벤트",
+      "폴라로이드"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/362794cd-111f-4473-9cf6-1c843fe5d457.webp",
+    "mapLocation": {
+      "id": 82,
+      "locationName": "⚠️ 재료연구 Z동: 감염구역 ⚠️",
+      "sector": "한글탑",
+      "mapX": 63.4538,
+      "mapY": 52.3341,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:24:00.868272",
+      "updatedAt": "2026-05-28T06:24:04.335938"
+    },
+    "isFoodTruck": false,
+    "notice": "🩸생존 실험에 참여하시겠습니ㄲㅏ?"
+  },
+  "error": null
+}

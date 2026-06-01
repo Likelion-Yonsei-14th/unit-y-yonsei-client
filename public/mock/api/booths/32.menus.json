@@ -1,0 +1,106 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 211,
+      "boothId": 32,
+      "name": "육해공 빠에야",
+      "description": "육 해 공의 재료가 모든 들어간 고급 빠에야 ~ !",
+      "price": 16000,
+      "imageUrl": "/mock/images/menu/06e850de-ebd6-4efc-b726-0545fc4b529c.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 212,
+      "boothId": 32,
+      "name": "푸른 바다의 골뱅이 비빔면",
+      "description": "바다에서 갓잡은 골뱅이가 듬뿍 들어가있는 비빔면 ! (2인분입니다)",
+      "price": 15000,
+      "imageUrl": "/mock/images/menu/ee18ac3c-5e21-4939-8c2a-1932a7730268.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 213,
+      "boothId": 32,
+      "name": "문어 선장과 감자튀김",
+      "description": "문어 모양의 소세지와 감자튀김을 동시에 ~",
+      "price": 14000,
+      "imageUrl": "/mock/images/menu/d36a1a61-b258-46d9-a1bd-ef253a87371d.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 214,
+      "boothId": 32,
+      "name": "땅콩을 곁들인 프리미엄 버터 오징어",
+      "description": "땅콩과 함께 부드러운 오징어를 즐겨보세요",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/923095a2-d78f-4c47-ac3d-ca674a95de4e.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 215,
+      "boothId": 32,
+      "name": "디렉션 시그니처 단짠 토스트",
+      "description": "UIC 학생회의 시그니처 메뉴 놓치면 손해랍니다",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/6556f129-95dc-405a-9f0c-3e8576e0359f.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 216,
+      "boothId": 32,
+      "name": "후크 선장의 타코 나쵸",
+      "description": "믿거나 말거나 후크 선장이 즐겨먹었다는 소문이...",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/3ed846b2-4d77-4182-a244-b34cc4fb9d2d.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 217,
+      "boothId": 32,
+      "name": "내 귀에 캔디",
+      "description": "귀를 녹이는 듯한 달달함 !",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/44c03138-4d70-4b00-972f-00f30d05f031.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 218,
+      "boothId": 32,
+      "name": "모구모구 스파클링",
+      "description": "씹는 맛과 톡톡 쏘는 탄산의 맛",
+      "price": 6000,
+      "imageUrl": "/mock/images/menu/3efd671d-67c2-4950-9a41-54ad6f107bf9.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 219,
+      "boothId": 32,
+      "name": "노을 에이드",
+      "description": "붉은 노을처럼 영원히 사랑할 듯한 맛",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/1b068cc1-3155-4c21-b546-a541f62f7584.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    },
+    {
+      "id": 220,
+      "boothId": 32,
+      "name": "블루레몬에이드",
+      "description": "시원한 레몬에이드 한잔하고 가세요 ~",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/6517a881-546b-495f-968f-bda2b00f76d0.webp",
+      "isSoldOut": false,
+      "displayOrder": 10
+    }
+  ],
+  "error": null
+}

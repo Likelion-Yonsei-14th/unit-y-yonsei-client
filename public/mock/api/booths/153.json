@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 153,
+    "adminId": 275,
+    "name": "호이",
+    "organization": "호이",
+    "description": "🖤🤍 대동제 부스 | 평범한 대학생이던 내가… 알고 보니 메이드?! 🎀\n평범한 대학생이던 내가… 알고 보니 메이드?! 🖤🤍\n\n연세대학교 대동제에 등장한\n메이드 디저트 카페가 여러분을 기다립니다 🍽️✨\n\n쫀득한 크레페 위에 달콤하게 올라간 크림브륄레크레페부터,\n폭신한 생크림과 상큼한 과일이 어우러진 이튼메스,\n그리고 디저트와 함께 즐기기 좋은 시원한 음료까지 준비했어요 🍮🥤\n\n올여름 축제의 가장 달콤한 순간,\n저희 메이드들과 함께해 주세요 🫶\n\n[🍰 메뉴]\n\n🍮 디저트\n• 크림브륄레크레페\n기본 / 말차 / 초코\n• 이튼메스\n\n🫧 음료\n• 콜드브루 아메리카노\n• 복숭아 아이스티\n• 자몽 에이드\n• 레몬 에이드\n• 청포도 에이드\n• 메론 에이드\n\n🎀 세트메뉴\n\n🐱 냥냥호이의 달콤 폭신 이튼메스 SET\n이튼메스 + 음료 1잔\n\n🥄 냠냠호이의 상콤 달콤 크레페 SET\n크림브륄레크레페 + 음료 1잔\n\n📸 깜찍호이의 메이드 폴라로이드 SET\n크림브륄레크레페 + 이튼메스 + 음료 2잔 + 폴라로이드 사진\n\n맛있는 디저트와 시원한 음료로\n여러분의 축제를 더 즐겁게 만들어드릴게요 🎀\n\n[📍 위치]\n5/28(목) 백양로 53번 (독수리상 앞)\n5/29(금) 백양로 26번 (백양관 앞)\n\n[⏰ 운영 시간]\n13:00 ~ 18:00\n\n[🏷 부스명]\n호이기획",
+    "date": 4,
+    "openTime": "13:00:00",
+    "closeTime": "18:00:00",
+    "sector": "백양로",
+    "location": 26,
+    "status": "OPEN",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "메이드카페",
+      "디저트",
+      "크레페"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/ed8f539c-ebe7-4595-882d-cc01a169c438.webp",
+    "mapLocation": {
+      "id": 122,
+      "locationName": "호이",
+      "sector": "백양로",
+      "mapX": 36.7348,
+      "mapY": 28.1648,
+      "width": 1.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-29T06:41:17.862974",
+      "updatedAt": "2026-05-29T06:41:29.300001"
+    },
+    "isFoodTruck": false,
+    "notice": "맛있는 디저트와 시원한 음료로\n여러분의 축제를 더 즐겁게 만들어드릴게요 🎀"
+  },
+  "error": null
+}

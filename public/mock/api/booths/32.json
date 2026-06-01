@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 32,
+    "adminId": 56,
+    "name": "CATCH! CATCH! U&I CRUISE",
+    "organization": "UIC",
+    "description": "[개교 제141주년 무악대동제 UIC 부스 안내 🚢]\n\n안녕하세요, UIC 학우 여러분! 제17대 언더우드국제대학 학생회 <DIRECTION>입니다.\n\n🌊 파도가 출항을 알리고 있습니다 🌊\n\n이번 무악대동제에서\nUIC가 여러분을 특별한 크루즈 파티로 초대합니다.\n\n🚢 Catch! Catch! U&I Cruise 🚢\n\n반짝이는 조명 아래,\n새로운 인연과 웃음, 그리고 도파민 가득한 밤.\n\n술만 마시는 주점이 아니라,\n직접 참여하고 즐기는 “항해형 부스”를 준비했습니다 💙\n\n‼ 백양로 41~45번 부스에서\n여러분만의 항해를 시작해보세요‼\n\n| 부스 소개 |\n⚓ 다양한 크루즈 컨셉 안주 & 시그니처 음료\n⚓ 테이블 간 자연스럽게 어울릴 수 있는 참여형 이벤트\n⚓ 바다와 항해를 테마로 한 몰입형 공간 구성\n⚓ 함께 웃고 즐길 수 있는 UIC만의 크루즈 분위기\n\n| 메뉴 소개 |\n🍜 푸른 바다의 골뱅이 비빔면\n🥘 육해공 빠에야\n🦑 땅콩을 곁들인 프리미엄 버터 오징어\n🌮 캡틴의 타코 나쵸\n🍞 DIRECTION 시그니쳐 단짠 토스트\n🐙 문어 선장과 감자튀김\n\n🍹 내 귀에 캔디\n🥥 모구모구 스파클링\n🌅 노을 에이드\n💙 블루레몬에이드 (논알코올)\n\n| 메인 이벤트 |\n🎣 운명의 낚싯대 : Love Fishing\n직접 캡슐을 낚아 새로운 인연을 만나는 참여형 번호팅 이벤트 💘\n“오늘 내 낚싯대엔 누가 걸릴까…?”\n\n🪙 영크크 말고 코인크크\n안주를 주문하고 코인을 모아보세요!\n테이블끼리 게임과 내기를 통해 코인을 교환하며\n자연스럽게 친해질 수 있는 특별 시스템이 준비되어 있습니다 🎲\n\n| 사전 예약 안내 |\n📌 사전 예약 링크:\nhttps://forms.gle/HxGUTVLjuAQ7PrxP7\n\n📌 사전 예약 기간: ~ 5월 27일 (수) 22:00까지\n📌 구글폼 제출 시 사전 예약이 완료됩니다.\n📌 사전 예약자 혜택: 음료 1잔 무료 제공 🍹\n📌 사전 예약 링크는 인스타그램 바이오에서도 확인 가능합니다.\n\n| 안내사항 |\n📍 일부 이벤트는 현장 상황에 따라 조기 마감될 수 있습니다.\n📍 원활한 운영을 위해 크루의 안내에 따라주시기 바랍니다.\n📍 지나친 음주 및 타인에게 불편을 주는 행동은 제한될 수 있습니다.\n\n💙 새로운 인연을 낚을 준비 되셨나요?\n💙 여러분의 도파민 풀충전 항해가 곧 시작됩니다.\n\nUIC 학우 여러분의 많은 관심과 참여 부탁드립니다!\n\n문의: 010-****-**** (부기획단장 김종욱)\n\n감사합니다.",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 41,
+    "status": "OPEN",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/50813dbc-d948-4195-b8ae-68659920e685.webp",
+    "mapLocation": {
+      "id": 24,
+      "locationName": "CATCH! CATCH! U&I CRUISE",
+      "sector": "백양로",
+      "mapX": 41.9454,
+      "mapY": 49.0935,
+      "width": 5.104,
+      "height": 4.304,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-26T06:52:12.549148",
+      "updatedAt": "2026-05-26T06:52:25.815159"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

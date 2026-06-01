@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 74,
+    "adminId": 117,
+    "name": "Yon애 온Sei",
+    "organization": "Yon애 온Sei",
+    "description": "33번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 33,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 66,
+      "locationName": "Yon애 온Sei",
+      "sector": "송도",
+      "mapX": 69.8056,
+      "mapY": 56.5721,
+      "width": 2.934,
+      "height": 2.44,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:34:45.26818",
+      "updatedAt": "2026-05-27T08:34:50.581273"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,96 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 56,
+      "boothId": 12,
+      "name": "따로따로 미니 매칭",
+      "description": "간단 영화 취향 매칭",
+      "price": 2000,
+      "imageUrl": "/mock/images/menu/cb321f3f-edf6-40f6-a3cf-0a7141af5b9d.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 54,
+      "boothId": 12,
+      "name": "띠링띠링 아바타 소개팅",
+      "description": "*사전예약 시 음료 무료",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/b9d1f167-94e9-49d3-a10c-2e4892f54904.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 55,
+      "boothId": 12,
+      "name": "띠링띠링 아바타 소개팅 + 음료 SET",
+      "description": "음료 종류 무관 가격 동일한 할인형 세트 상품",
+      "price": 6500,
+      "imageUrl": "/mock/images/menu/9072fb18-cefc-4fc2-88c2-14ebba741aef.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 48,
+      "boothId": 12,
+      "name": "첫눈에 퐁당 쿠키 파르페",
+      "description": "쿠키 파르페",
+      "price": 4000,
+      "imageUrl": "/mock/images/menu/2005441f-abf6-4dc3-b0c8-62fcdf48ac93.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 49,
+      "boothId": 12,
+      "name": "우리 사이 green green",
+      "description": "청포도 아이스티",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/a16d9b8e-e9bc-4194-84a7-4609892daf96.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 50,
+      "boothId": 12,
+      "name": "숨 참고 아이스티 DIVE",
+      "description": "복숭아 아이스티",
+      "price": 3000,
+      "imageUrl": "/mock/images/menu/0b5fb97b-aeb9-4fb1-b0d9-15a9039fef7d.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 51,
+      "boothId": 12,
+      "name": "내가 딸기면 넌 나의 라떼가 되어줘",
+      "description": "딸기 라떼",
+      "price": 3500,
+      "imageUrl": "/mock/images/menu/ae0c7c1a-28ef-49fe-b3a8-8d725d4a9320.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    },
+    {
+      "id": 52,
+      "boothId": 12,
+      "name": "조리퐁, IT’S ME!",
+      "description": "조리퐁 라떼",
+      "price": 3500,
+      "imageUrl": "/mock/images/menu/8c032144-bd8e-41c3-90f7-008a0d8e9590.webp",
+      "isSoldOut": false,
+      "displayOrder": 8
+    },
+    {
+      "id": 53,
+      "boothId": 12,
+      "name": "망설이지 망고 아이스티",
+      "description": "아이스티 망고 추가",
+      "price": 3500,
+      "imageUrl": "/mock/images/menu/d614fba3-d036-423b-935a-e7c546c7f54e.webp",
+      "isSoldOut": false,
+      "displayOrder": 9
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 12,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/3a3ee1c7-0100-4687-9e00-be3b44e110c2.webp",
+      "displayOrder": 1
+    },
+    {
+      "id": 230,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/54153eaa-d3d9-44f4-9f7f-f8a9f91384ef.webp",
+      "displayOrder": 2
+    },
+    {
+      "id": 231,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/22024cba-cb96-4b74-ae9d-2a59ca41dbc7.webp",
+      "displayOrder": 3
+    },
+    {
+      "id": 232,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/a6e55035-9fb1-4a33-9fef-7e536dc58935.webp",
+      "displayOrder": 4
+    },
+    {
+      "id": 233,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/7a0dd646-2212-40ba-94d8-14f5d6b1677b.webp",
+      "displayOrder": 5
+    },
+    {
+      "id": 234,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/8e47b347-04cc-4df4-97f1-c947b1331138.webp",
+      "displayOrder": 6
+    },
+    {
+      "id": 235,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/577dec71-0833-435d-8d1b-8c79c1b7c152.webp",
+      "displayOrder": 7
+    },
+    {
+      "id": 236,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/a07a90ce-8b1a-4a4a-9170-5575c09e705e.webp",
+      "displayOrder": 8
+    },
+    {
+      "id": 237,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/0376d491-4717-4e56-88fd-66eabae997ef.webp",
+      "displayOrder": 9
+    },
+    {
+      "id": 238,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/809f85fa-a185-4a99-af67-57ef34d003a5.webp",
+      "displayOrder": 10
+    },
+    {
+      "id": 239,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/20b27751-0d45-4f85-b311-a542f9126872.webp",
+      "displayOrder": 11
+    },
+    {
+      "id": 240,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/e90cdf6d-e87f-4b3e-a074-35cbf6f42b1f.webp",
+      "displayOrder": 12
+    },
+    {
+      "id": 241,
+      "boothId": 12,
+      "imageUrl": "/mock/images/booth/c04088bc-7f48-4207-bb52-f8bed199a4db.webp",
+      "displayOrder": 13
+    }
+  ],
+  "error": null
+}

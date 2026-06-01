@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "id": 84,
+    "adminId": 130,
+    "name": "찹쌀수제츄러스",
+    "organization": "찹쌀수제츄러스",
+    "description": "💓 마이츄 💓\n대한민국 1등 찹쌀수제츄러스",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 5,
+    "status": "CLOSED",
+    "isFood": true,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "츄러스",
+      "아이스크림"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": true,
+    "notice": "하나은행 472-91000-730-307 최용\n(계좌이체는 사랑입니다.)"
+  },
+  "error": null
+}

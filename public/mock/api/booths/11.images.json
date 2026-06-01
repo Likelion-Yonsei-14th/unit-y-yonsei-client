@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 80,
+      "boothId": 11,
+      "imageUrl": "/mock/images/booth/5c444cec-e5ae-4851-b730-01f4ede504eb.webp",
+      "displayOrder": 1
+    },
+    {
+      "id": 81,
+      "boothId": 11,
+      "imageUrl": "/mock/images/booth/191a83c1-0cfb-4733-9357-83b157b986c4.webp",
+      "displayOrder": 2
+    }
+  ],
+  "error": null
+}

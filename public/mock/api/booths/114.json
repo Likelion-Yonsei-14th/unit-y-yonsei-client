@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 114,
+    "adminId": 213,
+    "name": "만취산장",
+    "organization": "만취산장",
+    "description": "백양로 15번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 15,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 94,
+      "locationName": "만취산장",
+      "sector": "백양로",
+      "mapX": 36.6663,
+      "mapY": 17.8113,
+      "width": 4.664,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:29:08.692349",
+      "updatedAt": "2026-05-28T06:52:32.483917"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

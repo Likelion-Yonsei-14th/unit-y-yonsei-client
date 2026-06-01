@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 71,
+    "adminId": 114,
+    "name": "송로지옥",
+    "organization": "송로지옥",
+    "description": "27-28번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 27,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 63,
+      "locationName": "송로지옥",
+      "sector": "송도",
+      "mapX": 69.9163,
+      "mapY": 19.1746,
+      "width": 2.934,
+      "height": 5.401,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:33:28.290979",
+      "updatedAt": "2026-05-27T08:33:30.776876"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

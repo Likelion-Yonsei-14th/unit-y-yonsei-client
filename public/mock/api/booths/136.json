@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 136,
+    "adminId": 243,
+    "name": "밤티말Bar",
+    "organization": "밤티말Bar",
+    "description": "백양로 66번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 66,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 110,
+      "locationName": "밤티말Bar",
+      "sector": "백양로",
+      "mapX": 42.1064,
+      "mapY": 69.1575,
+      "width": 5.0,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:40:14.951417",
+      "updatedAt": "2026-05-28T07:24:32.027563"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 196,
+      "boothId": 45,
+      "name": "치즈 이불 알볶이",
+      "description": "“직화 치즈 토핑”이 듬~뿍 올라간, 아랄씨만의 특제 비법이 담긴 수제 떡볶이",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/8fab1dd1-473a-4fba-b229-8a5f3cb24c36.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 197,
+      "boothId": 45,
+      "name": "랄볶이",
+      "description": "쫄깃한 떡과 라면사리의 조합, 누구나 좋아하는 분식의 정석",
+      "price": 9000,
+      "imageUrl": "/mock/images/menu/51da1ffd-1824-4690-970f-7ecd5194b1c8.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 198,
+      "boothId": 45,
+      "name": "육회 알칼면",
+      "description": "매콤한 칼빔면과 고소한 육회의 조합이 매력적인 별미메뉴",
+      "price": 13000,
+      "imageUrl": "/mock/images/menu/500c3c99-a17c-4c6b-a537-d5b6274bf70f.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 199,
+      "boothId": 45,
+      "name": "알면땅",
+      "description": "바삭하게 구운 라면땅에 마요소스와 직화 불향을 더한 메뉴",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/c97faa2d-6628-4f76-a6a6-f7a00a7412af.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 200,
+      "boothId": 45,
+      "name": "주먹밥",
+      "description": "참기름 향 가득한 재료들을 꾹꾹 뭉친 주먹밥 2알",
+      "price": 5000,
+      "imageUrl": "/mock/images/menu/e1cec622-c1b9-4629-99b9-896af738d059.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 201,
+      "boothId": 45,
+      "name": "모듬 튀김",
+      "description": "추억의 피카츄와 바삭한 용가리 너겟을 한 번에 즐길 수 있는 모둠튀김",
+      "price": 8000,
+      "imageUrl": "/mock/images/menu/dab5b49d-02b8-469a-af8a-b1a21e456ed4.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 202,
+      "boothId": 45,
+      "name": "음료",
+      "description": "달콤하고 시원한 에이드 & 추억의 음료 4종",
+      "price": 7000,
+      "imageUrl": "/mock/images/menu/4211dd00-69a0-46ab-aa64-0a6d97eb2964.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    }
+  ],
+  "error": null
+}

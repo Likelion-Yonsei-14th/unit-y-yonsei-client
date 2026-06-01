@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 9,
+    "adminId": 27,
+    "name": "공오친의 SOOL-AM DUNK!!",
+    "organization": "공오친",
+    "description": "<🏀공오친 대동제 주점🍻: 술램덩크>\n\n술.. 아니아니 농구… 좋아하세요?\n안주파, 주류파, 농구파 다 모이자!\n\n📍연세대 한글탑앞 5번 부스📍\n🕔 28일 목요일 16:00 ~",
+    "date": 3,
+    "openTime": "16:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 5,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYjW5AKEw2e/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "닭껍질튀김",
+      "짜파게티",
+      "두부김치"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/c2bd910f-3316-4453-8cfd-959693f3fc49.webp",
+    "mapLocation": {
+      "id": 7,
+      "locationName": "공오친의 SOOL-AM DUNK!!",
+      "sector": "한글탑",
+      "mapX": 53.6452,
+      "mapY": 23.2918,
+      "width": 5.059,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:26:35.73792",
+      "updatedAt": "2026-05-25T17:44:58.345121"
+    },
+    "isFoodTruck": false,
+    "notice": "안주파, 주류파, 농구파 다 모이자!"
+  },
+  "error": null
+}

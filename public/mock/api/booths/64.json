@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 64,
+    "adminId": 107,
+    "name": "Bar Libre2",
+    "organization": "Bar Libre",
+    "description": "7-8번 부스입니다",
+    "date": 2,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "송도",
+    "location": 7,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 56,
+      "locationName": "Bar Libre2",
+      "sector": "송도",
+      "mapX": 19.3073,
+      "mapY": 37.9668,
+      "width": 2.934,
+      "height": 5.527,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-27T08:30:51.650518",
+      "updatedAt": "2026-05-27T08:30:57.838836"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

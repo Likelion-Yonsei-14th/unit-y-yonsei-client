@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 404,
+      "boothId": 152,
+      "name": "오꼬노미야끼",
+      "description": "은하계 오꼬노미 협회장도 인정함",
+      "price": 13000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 405,
+      "boothId": 152,
+      "name": "성운볶음밥",
+      "description": "밤하늘 성운처럼 고슬고슬,\n불향 가득 햄야채 볶음밥!",
+      "price": 8000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 406,
+      "boothId": 152,
+      "name": "모모토리야키 (닭다리구이)",
+      "description": "백색왜성(소금) 14000원\n갈색왜성(데리) 15000원",
+      "price": 14000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 407,
+      "boothId": 152,
+      "name": "만두칠성",
+      "description": "북두칠성처럼 영롱하고 바삭 촉촉한 군만두!",
+      "price": 4000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 408,
+      "boothId": 152,
+      "name": "토성의 위성",
+      "description": "토성고리처럼 끊임없이 늘어나는 고소한 콘치즈!",
+      "price": 4000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 409,
+      "boothId": 152,
+      "name": "성간얼음토닉",
+      "description": "너무 시원해서 한 입 마시면\n정신줄 안드로메다로 가는 얼음토닉!",
+      "price": 3000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 6
+    }
+  ],
+  "error": null
+}

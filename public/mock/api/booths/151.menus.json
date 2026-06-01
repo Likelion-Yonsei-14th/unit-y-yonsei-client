@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 410,
+      "boothId": 151,
+      "name": "(안정형) 흡수! 돌진! 가라 모부기!",
+      "description": "상쾌하고 밸런스 좋은\n청포도에이드처럼\n편안한 매력을 가진 당신에게 추천!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/067be447-ba8e-4490-99ef-9017d7626e74.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 411,
+      "boothId": 151,
+      "name": "(불안형) 나만 봐, 깝질무!",
+      "description": "사랑을 듬뿍 확인하고 싶을 때\n마시는 달콤하고\n진한 복숭아 아이스티",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/eedfeda9-d657-4213-8e52-5a2e532e9588.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 412,
+      "boothId": 151,
+      "name": "(회피형) 대타출동, 꼬부기",
+      "description": "시원하지만 은근히 새콤한\n블루레몬에이드처럼\n차가운 듯 깊은 매력을 가진 유형.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/df8354bf-07ad-4cc3-9ef3-4fc577141d8c.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 413,
+      "boothId": 151,
+      "name": "(공포형) 껍질에 숨기, 어니부기ㅠ",
+      "description": "다가가고 싶지만 두려운\n묘한 매력을 가진,\n오묘하고 신비로운\n보라빛 파워에이드.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/f281d8cf-482d-4be5-8840-c782e775ac3f.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    }
+  ],
+  "error": null
+}

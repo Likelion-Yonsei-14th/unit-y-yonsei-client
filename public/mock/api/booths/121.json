@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 121,
+    "adminId": 220,
+    "name": "중앙교지연세쫀득모찌말랑떡",
+    "organization": "중앙교지위원회",
+    "description": "백양로 28번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 28,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 101,
+      "locationName": "중앙교지연세쫀득모찌말랑떡",
+      "sector": "백양로",
+      "mapX": 36.5858,
+      "mapY": 29.723,
+      "width": 4.058,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:30:59.529731",
+      "updatedAt": "2026-05-28T06:53:32.525877"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

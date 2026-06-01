@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 268,
+      "boothId": 86,
+      "name": "삼겹살 한판",
+      "description": "",
+      "price": 12000,
+      "imageUrl": "/mock/images/menu/79a1f389-a24a-4b9b-8421-7f4d95661abd.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 269,
+      "boothId": 86,
+      "name": "김치볶음밥 추가",
+      "description": "",
+      "price": 1000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 270,
+      "boothId": 86,
+      "name": "고기 추가",
+      "description": "",
+      "price": 2000,
+      "imageUrl": null,
+      "isSoldOut": false,
+      "displayOrder": 3
+    }
+  ],
+  "error": null
+}

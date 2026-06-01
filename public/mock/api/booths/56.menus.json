@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 185,
+      "boothId": 56,
+      "name": "두부김치",
+      "description": "선수분들 사진 찍겠습니다\n두부김치~",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/50c7cc93-53ed-49aa-b91b-ac6251f008c5.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 186,
+      "boothId": 56,
+      "name": "치킨너겟",
+      "description": "경기 MVP 너겟!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/331d2eea-cbaa-4e78-bcd5-6eab204594d3.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 187,
+      "boothId": 56,
+      "name": "주먹밥",
+      "description": "음바페 얼른 와서\n주먹바페",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/22a6338a-bf91-436a-a647-66afebfe1a3a.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 188,
+      "boothId": 56,
+      "name": "과자세트",
+      "description": "술안주\n국대 라인업",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/2240**-****-****-4761-bb75-53b1e5b8cdaa.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 189,
+      "boothId": 56,
+      "name": "나쵸치즈",
+      "description": "경기 이기고 싶으면\n나초럼 해봐~!",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/c165bace-454a-49b4-8953-2d11fb6e9e4b.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 190,
+      "boothId": 56,
+      "name": "꿀토마토",
+      "description": "꿀메달\n토마토",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/418eadde-fa79-4c9e-88f1-efb73082baf1.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "id": 55,
+    "adminId": 83,
+    "name": "대학원 총학생회 (신촌)",
+    "organization": "대학원 학생회",
+    "description": null,
+    "date": null,
+    "openTime": null,
+    "closeTime": null,
+    "sector": null,
+    "location": null,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": false,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": null,
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

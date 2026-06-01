@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 103,
+    "adminId": 202,
+    "name": "연세복서",
+    "organization": "연세복서",
+    "description": "🥊YONSEI BOXER 대동제 부스🥊\n\n날짜: 5월 29일(금) 16:00~23:00\n장소: 한글탑 옆 37번 부스\n\n연.빡.부스에서 대동제를 불태울 준비 됐나요?🔥\n링 위의 열기를 그대로, 외로움 K.O🔥🔥\n\n🌮메인 메뉴\n타 K.O 밤 스낵\n\n🍹드링크 메뉴\n브루스 펀치 (청포도 에이드)\n청코너 펀치 (블루레몬 에이드)\n홍코너 펀치 (석류 에이드)\n\n- 기타 문의 사항은 DM으로 부탁드립니다!",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "한글탑",
+    "location": 37,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DY1de8EjwN_/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ%3D%3D",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "소개팅",
+      "매칭",
+      "이벤트"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/c684998a-b800-431e-86d6-b95661d5b4f9.webp",
+    "mapLocation": {
+      "id": 85,
+      "locationName": "연세복서",
+      "sector": "한글탑",
+      "mapX": 43.7771,
+      "mapY": 61.028,
+      "width": 5.181,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:24:46.506601",
+      "updatedAt": "2026-05-28T06:24:53.49456"
+    },
+    "isFoodTruck": false,
+    "notice": "이상형을 찾아드립니다 🥊\n간단한 본인 소개 내용이 적힌 이성의 포스트잇을 통해\n이상형과 매칭 및 합석 시켜드립니다"
+  },
+  "error": null
+}

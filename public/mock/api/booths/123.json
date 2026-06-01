@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "data": {
+    "id": 123,
+    "adminId": 227,
+    "name": "행운 공방: 양말목 키링 만들기 체험",
+    "organization": "행운 공방",
+    "description": "백양로 35번 부스입니다",
+    "date": 3,
+    "openTime": "17:00:00",
+    "closeTime": "22:00:00",
+    "sector": "백양로",
+    "location": 35,
+    "status": "PREPARING",
+    "isFood": false,
+    "instagram": null,
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [],
+    "waitingCount": 0,
+    "thumbnailUrl": null,
+    "mapLocation": {
+      "id": 103,
+      "locationName": "행운 공방: 양말목 키링 만들기 체험",
+      "sector": "백양로",
+      "mapX": 36.3519,
+      "mapY": 35.4581,
+      "width": 4.327,
+      "height": 1.0,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-28T06:31:34.294439",
+      "updatedAt": "2026-05-28T06:54:04.650248"
+    },
+    "isFoodTruck": false,
+    "notice": null
+  },
+  "error": null
+}

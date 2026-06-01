@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "id": 15,
+    "adminId": 33,
+    "name": "한여름밤의 산공클로스",
+    "organization": "산업공학과",
+    "description": "안녕하세요, 제33대 산업공학과 학생회 <루프>입니다!\n\n이번주 진행되는 개교 141주년 무악대동제 <UNIT:Y>에서 산업공학과 주점이 운영될 예정입니다!\n\n올해 산업공학과는 ‘♾️ 한여름밤의 산공클로스 🍻’ 컨셉으로 여러분을 찾아갑니다.맛있는 음식과 함께 즐겁고 특별한 추억을 만들 수 있도록 열심히 준비했으니 많은 관심과 방문 부탁드립니다!\n\n✅ 운영 일시\n- 5월 29일(금) 17:00 ~ 23:00\n\n✅ 운영 장소\n- 연세대학교 한글탑 6~10번 부스(※ 위치는 첨부된 사진 참고)\n\n학우 여러분뿐만 아니라 함께 오시는 모든 분들 환영합니다☺️\n많은 방문 부탁드립니다!\n\n문의: 학생회장 김민재 (010-****-****)",
+    "date": 4,
+    "openTime": "17:00:00",
+    "closeTime": "23:00:00",
+    "sector": "한글탑",
+    "location": 6,
+    "status": "PREPARING",
+    "isFood": true,
+    "instagram": "https://www.instagram.com/p/DYwrYRomVTd/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "isReservable": false,
+    "account": null,
+    "profileComplete": true,
+    "representativeMenus": [
+      "김치볶음밥",
+      "나쵸플래터",
+      "파스타"
+    ],
+    "waitingCount": 0,
+    "thumbnailUrl": "/mock/images/booth/dbd0fa2a-2848-4bf1-bbcf-3805abef6e1e.webp",
+    "mapLocation": {
+      "id": 12,
+      "locationName": "한여름밤의 산공클로스",
+      "sector": "한글탑",
+      "mapX": 38.7115,
+      "mapY": 23.2409,
+      "width": 24.837,
+      "height": 6.272,
+      "locationType": "BOOTH",
+      "displayOrder": 0,
+      "displayStatus": "VISIBLE",
+      "createdAt": "2026-05-25T17:34:34.935911",
+      "updatedAt": "2026-05-25T17:34:51.17012"
+    },
+    "isFoodTruck": false,
+    "notice": "♾️ 한여름밤의 산공클로스 🍻"
+  },
+  "error": null
+}

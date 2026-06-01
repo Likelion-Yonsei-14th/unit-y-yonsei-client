@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 385,
+      "boothId": 60,
+      "name": "노아의 방주",
+      "description": "본 안건은 과제 대홍수 속에 표류하는 주주님들의 멘탈 구원을 위해 상정되었습니다",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/b2e57247-a96c-43b1-978c-5abd2b893f75.webp",
+      "isSoldOut": false,
+      "displayOrder": 1
+    },
+    {
+      "id": 386,
+      "boothId": 60,
+      "name": "알렐루야",
+      "description": "부드럽게 말아 올린 계란의 안정적인 수익 구조 위에, 짭짤하고 풍미를 더했습니다",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/0e5ce60a-090b-4327-9c5f-cc9cfe83a48b.webp",
+      "isSoldOut": false,
+      "displayOrder": 2
+    },
+    {
+      "id": 387,
+      "boothId": 60,
+      "name": "이 볶음밥 누가복음? 내가복음",
+      "description": "본 안건은 출석 주주 과반수 찬성으로 통과된, 거부할 수 없는 맛의 상품입니다.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/bfd78629-5d7a-4406-9371-d40f00bf7068.webp",
+      "isSoldOut": false,
+      "displayOrder": 3
+    },
+    {
+      "id": 388,
+      "boothId": 60,
+      "name": "아멘입니까나페",
+      "description": "한 입 먹는 순간 자연스럽게 “(영탄적어조로)아멘…!”이 나오게 됩니다.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/811776b3-650e-464b-b25a-3381c9e699ed.webp",
+      "isSoldOut": false,
+      "displayOrder": 4
+    },
+    {
+      "id": 389,
+      "boothId": 60,
+      "name": "하나님 저 콜팝 먹어도 되나요? ㄴ콜",
+      "description": "바삭한 치킨팝과 청량한 콜라가 제공됩니다.\n“먹어라. 오늘은 대동제니라.”",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/f1bdc9d7-3dec-407d-a076-180f00621128.webp",
+      "isSoldOut": false,
+      "displayOrder": 5
+    },
+    {
+      "id": 390,
+      "boothId": 60,
+      "name": "하나님: 나쵸타코 조타코!!",
+      "description": "저희의 대주주 하나님도 절로 ‘나쵸타코 조타고~~’라는 말이  나오게 합니다.",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/ed910bdc-04db-428b-b468-6d6acb72313a.webp",
+      "isSoldOut": false,
+      "displayOrder": 6
+    },
+    {
+      "id": 391,
+      "boothId": 60,
+      "name": "복숭아멘",
+      "description": "영양, 달콤함, 부드러움 삼위일체의 가치를 추구하는 주주님을 위해 상정되었습니다",
+      "price": 0,
+      "imageUrl": "/mock/images/menu/cda75f0d-a890-421c-8076-01f72a22b76a.webp",
+      "isSoldOut": false,
+      "displayOrder": 7
+    }
+  ],
+  "error": null
+}
